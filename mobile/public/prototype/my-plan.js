@@ -40,6 +40,20 @@ validateState = function (data, options) {
   if (Array.isArray(data.planHistory)) {
     try { const text = JSON.stringify(data.planHistory.slice(0, 60)); if (text.length <= 800000) out.planHistory = JSON.parse(text); } catch (error) {}
   }
+  if (data.analyticsMeasurements && typeof data.analyticsMeasurements === "object" && !Array.isArray(data.analyticsMeasurements)) {
+    const clean = {};
+    for (const [date, entry] of Object.entries(data.analyticsMeasurements).slice(0, 400)) {
+      if (!entry || typeof entry !== "object") continue;
+      if (typeof validDate === "function" && !validDate(date)) continue;
+      const row = {};
+      for (const key of ["weight", "chest", "waist", "hips", "thigh", "arm"]) {
+        const value = Number(entry[key]);
+        if (Number.isFinite(value) && value > 0 && value <= 500) row[key] = Math.round(value * 10) / 10;
+      }
+      if (Object.keys(row).length) clean[date] = row;
+    }
+    try { const text = JSON.stringify(clean); if (text.length <= 200000) out.analyticsMeasurements = JSON.parse(text); } catch (error) {}
+  }
   if (data.startDraft && typeof data.startDraft === "object" && data.startDraft.answers) {
     try { const text = JSON.stringify(data.startDraft); if (text.length <= 200000) out.startDraft = JSON.parse(text); } catch (error) {}
   }
