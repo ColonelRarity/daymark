@@ -74,12 +74,80 @@
 
   function intent(text) {
     if (isOffTopic(text)) return "off";
+    if (/закресл|познач(ити)? день|відміть день/i.test(text)) return "stamp";
+    if (/достатньо|наївся|наїлась|наїлася|фул-?стоп|більше не їм/i.test(text)) return "enough";
     if (/медитац|заспок|афірмац/i.test(text)) return "meditation";
-    if (/тренув|прогулян|зал\b|розмин/i.test(text)) return "workout";
+    if (/тренув|прогулян|зал\b|розмин|крок/i.test(text)) return "workout";
     if (/порадь|що з['’]?їсти|вкласт|доїсти|залишил/i.test(text)) return "advice";
     if (mealType(text) || items(text).length) return "log";
     if (/сумно|устал|злю|не можу|сором|молодец|тривог|настрій|важко/i.test(text)) return "emotion";
     return "chat";
+  }
+
+  function dayLine(context) {
+    const day = context || {};
+    const left = day.left;
+    if (day.target && left !== null && left !== undefined && left <= 80) {
+      return day.stamped
+        ? "На сьогодні достатньо їсти. Кухня зачинена, навіть якщо печиво проситься."
+        : "На сьогодні достатньо їсти. Закресли день і відійди від холодильника.";
+    }
+    if (left !== null && left !== undefined && left < -120) {
+      return "Орієнтир уже позаду на " + Math.abs(Math.round(left)) + " ккал. Далі сьогодні чай, не другий раунд.";
+    }
+    if (day.carbTarget && day.carbs > day.carbTarget) {
+      return "Вуглеводів уже " + Math.round(day.carbs) + " г при орієнтирі " + Math.round(day.carbTarget) + ". Далі білок і овоч, хліб хай посидитиме.";
+    }
+    if ((day.hour === null || day.hour === undefined || day.hour >= 16) && (day.steps || 0) < 3000 && day.meals > 0) {
+      return "Кроків " + (day.steps || 0) + ". Диван сьогодні у виграші. Десять хвилин пішки це виправляють.";
+    }
+    if (day.meals > 0 && left !== null && left !== undefined && left < 220 && !day.stamped) {
+      return "День майже зібраний, а в календарі порожньо. Закресли його.";
+    }
+    return "";
+  }
+
+  function mealLine(meal) {
+    const unit = meal.unit === "ml" ? " мл" : " г";
+    const kcal = meal.kcal === null || meal.kcal === undefined || meal.kcal === "" ? "" : " · ≈ " + Math.round(Number(meal.kcal)) + " ккал";
+    return meal.name + " " + meal.grams + unit + kcal;
+  }
+
+  function speak(input) {
+    const bag = input || {};
+    const parsed = bag.parsed || {};
+    const day = bag.context || {};
+    const saved = bag.saved || [];
+    const missing = bag.missing || [];
+    const nudge = dayLine(day);
+    if (parsed.offTopic || parsed.intent === "off") return "Я не синоптик і не стиліст. Я той, хто пам’ятає тарілку. Що сьогодні з’їв або з’їла?";
+    if (parsed.intent === "stamp") {
+      if (day.stamped && !day.stampDone) return "День уже закреслений. Другий раз він від цього смачнішим не стане.";
+      if (day.stampDone) return "Закреслив. День тепер у календарі, навіть якщо компот ще шукає привід.";
+      return "Сьогодні поза ціллю, тож хрестик не ставиться. Повернись до дня, який у плані.";
+    }
+    if (parsed.intent === "enough") {
+      if (day.left !== null && day.left !== undefined && day.left > 250) return "Рано кричати «досить». До орієнтира ще близько " + Math.round(day.left) + " ккал. Доїж, потім уже геройствуй.";
+      return "Так, на сьогодні їжі достатньо." + (day.stamped ? " День уже закреслений, можеш відпускати холодильник." : " Закресли день, поки рука не потягнулась до печива.");
+    }
+    if (parsed.intent === "meditation") return "Важкий день не лікується ще одним печивом. Видихни і скажи, що в тарілці.";
+    if (parsed.intent === "emotion") return "Чую. Зривати день через це не будемо. Один чесний запис їжі, і їдемо далі.";
+    if (parsed.intent === "workout") {
+      const steps = day.steps || 0;
+      return steps < 4000
+        ? "Кроків " + steps + ". Цього мало для дня, який щось обіцяв. Десять хвилин пішки зараз корисніші за промову."
+        : "Рух уже є: " + steps + " кроків. Якщо лишились сили, додай прогулянку, не подвиг.";
+    }
+    if (saved.length) {
+      const where = { breakfast: "Сніданок", lunch: "Ланч", dinner: "Вечеря", snack: "Перекус", drink: "Напій" }[saved[0].type] || "щоденник";
+      let line = "Записав у «" + where + "»: " + saved.map(mealLine).join("; ") + ".";
+      if (missing.length) line += " Не спіймав у базі: " + missing.join(", ") + ".";
+      const after = day.left === null || day.left === undefined ? "" : " До орієнтира лишається близько " + Math.max(0, Math.round(day.left)) + " ккал.";
+      return line + after + (nudge ? " " + nudge : "");
+    }
+    if (missing.length) return "«" + missing.join(", ") + "» у базі немає однією стравою. Назви складовими: курка, салат, соус, грінки. Калорії візьму з продуктів.";
+    if (parsed.intent === "advice") return nudge || "Назви страву і прийом. Я порахую з бази, а не з настрою.";
+    return nudge || "Кинь їжу прямо: «вечеря, борщ, половина тарілки». Грами й калорії візьму з бази.";
   }
 
   function parseMealUtterance(text) {
@@ -105,6 +173,6 @@
     return "motivate";
   }
 
-  const api = { parseMealUtterance: parseMealUtterance, isOffTopic: isOffTopic, toneFor: toneFor, mealType: mealType, cleanSpeech: cleanSpeech };
+  const api = { parseMealUtterance: parseMealUtterance, isOffTopic: isOffTopic, toneFor: toneFor, mealType: mealType, cleanSpeech: cleanSpeech, speak: speak, dayLine: dayLine };
   root.MarkParse = api;
 })(typeof window !== "undefined" ? window : globalThis);

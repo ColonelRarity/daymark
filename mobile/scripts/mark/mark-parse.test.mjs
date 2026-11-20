@@ -28,6 +28,29 @@ test("a phrase names the meal, the plate share and the food", () => {
   assert.ok(noisy.items.some(item => /хліб/.test(item)));
   assert.ok(noisy.items.some(item => /крем/.test(item) && /сир/.test(item)));
   assert.equal(noisy.items.some(item => /алло|точка|привіт|відсотків|біло/i.test(item)), false);
+  assert.equal(sandbox.window.MarkParse.parseMealUtterance("на сьогодні достатньо").intent, "enough");
+  assert.equal(sandbox.window.MarkParse.parseMealUtterance("закресли день").intent, "stamp");
+  const full = sandbox.window.MarkParse.speak({
+    parsed: { intent: "chat", offTopic: false, items: [] },
+    context: { target: 1800, left: 40, eaten: 1760, steps: 1200, meals: 3, carbs: 40, carbTarget: 180, stamped: false, hour: 19 }
+  });
+  assert.match(full, /достатньо/);
+  assert.match(full, /Закресли день/);
+  const carbs = sandbox.window.MarkParse.speak({
+    parsed: { intent: "chat", offTopic: false, items: [] },
+    context: { target: 1800, left: 600, eaten: 1200, steps: 8000, meals: 2, carbs: 240, carbTarget: 160, stamped: true, hour: 14 }
+  });
+  assert.match(carbs, /Вуглевод/);
+  const aside = sandbox.window.MarkParse.speak({
+    parsed: { intent: "off", offTopic: true, items: [] },
+    context: {}
+  });
+  assert.match(aside, /тарілк/);
+  const early = sandbox.window.MarkParse.speak({
+    parsed: { intent: "enough", items: [] },
+    context: { target: 1800, left: 900, stamped: false }
+  });
+  assert.match(early, /Рано/);
 });
 
 function storeEnvelope(revision, mealName) {

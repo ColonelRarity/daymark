@@ -17,7 +17,11 @@ function markContext() {
     steps: entry.steps || 0,
     workouts: (entry.workouts || []).map(item => item.name),
     checkIn: entry.checkIn || null,
-    meals: (entry.meals || []).filter(item => item.source !== "demo").length
+    meals: (entry.meals || []).filter(item => item.source !== "demo").length,
+    carbs: Math.round(eaten.c || 0),
+    carbTarget: typeof macroTargets === "function" ? Number(macroTargets().c) || 0 : 0,
+    stamped: typeof goal === "function" ? !!goal().checks[today()] : false,
+    hour: new Date().getHours()
   };
 }
 
@@ -32,19 +36,70 @@ function markTone(context) {
 function markPlateGrams(food, parsed) {
   if (parsed.grams) return Math.round(parsed.grams);
   const base = Number(food && (food.serving || food.grams)) || (parsed.unit === "ml" ? 250 : 350);
-  const fraction = parsed.fraction || 0.7;
+  const fraction = parsed.fraction || 1;
   return Math.max(1, Math.round(base * fraction));
 }
 
-function markMealFromFood(food, parsed, type) {
-  const grams = markPlateGrams(food, parsed);
-  const factor = grams / 100;
+function markIsSide(food) {
+  const name = typeof diaryNormalize === "function" ? diaryNormalize(food.name) : String(food.name || "");
+  if (/сирник|борщ|котлет|піц|паста|суп|каша|плов/.test(name)) return false;
+  return /хліб|батон|булоч|лаваш|шинк|ковбас|бекон|масло|помідор|огір|соус|майонез|сметан/.test(name) || /(^| )сир( |$)/.test(name);
+}
+
+function markFind(query) {
+  if (typeof diarySearch !== "function" || !query) return null;
+  const found = diarySearch(query, 4);
+  const hit = found.list && found.list[0];
+  if (!hit) return null;
+  const hay = markHay(hit);
+  const first = String(query).split(/\s+/).find(Boolean) || query;
+  const stem = markStem(first);
+  if (stem.length >= 3 && !hay.includes(stem.slice(0, Math.min(5, stem.length)))) return null;
+  return hit;
+}
+
+function markBuild(parsed) {
+  const type = parsed.type || (typeof diaryTypeForNow === "function" ? diaryTypeForNow() : "snack");
+  const found = [];
+  const missing = [];
+  for (const query of parsed.items || []) {
+    const food = markFind(query);
+    if (food) found.push(food);
+    else missing.push(query);
+  }
+  const unique = [];
+  const seen = new Set();
+  for (const food of found) {
+    if (seen.has(food.id)) continue;
+    seen.add(food.id);
+    unique.push(food);
+  }
+  const plates = unique.filter(food => !markIsSide(food));
+  const sides = unique.filter(markIsSide);
+  const meals = [];
+  plates.forEach((food, index) => {
+    let grams;
+    if (parsed.grams && index === 0) grams = parsed.grams;
+    else if (parsed.fraction) grams = Math.round((Number(food.serving) || 350) * parsed.fraction);
+    else grams = Math.round(Number(food.serving) || 250);
+    meals.push(markMealFromFood(food, parsed, type, grams));
+  });
+  sides.forEach(food => {
+    const grams = parsed.grams && !plates.length && sides.length === 1 ? parsed.grams : snapPieceGrams(food);
+    meals.push(markMealFromFood(food, parsed, type, grams));
+  });
+  return { meals: meals, missing: missing };
+}
+
+function markMealFromFood(food, parsed, type, grams) {
+  const amount = grams || markPlateGrams(food, parsed);
+  const factor = amount / 100;
   const numOrNull = value => value === null || value === undefined || value === "" ? null : Math.round(Number(value) * factor * 10) / 10;
   return {
     id: uid(),
     name: food.name,
     type: type,
-    grams: grams,
+    grams: amount,
     unit: food.unit === "ml" || parsed.unit === "ml" ? "ml" : "g",
     kcal: numOrNull(food.kcal),
     p: numOrNull(food.p),
@@ -67,9 +122,11 @@ function markSaveMeal(meal) {
 }
 
 function markStem(word) {
-  const w = typeof diaryNormalize === "function" ? diaryNormalize(word) : String(word || "").toLocaleLowerCase("uk");
-  if (w.length < 5) return w;
-  return w.replace(/(ами|ями|ою|ею|ому|ему|ові|еві|ах|ях|ів|їв|ий|ій|им|ім|ом|ем|ам|ям)$/u, "") || w;
+  let w = typeof diaryNormalize === "function" ? diaryNormalize(word) : String(word || "").toLocaleLowerCase("uk");
+  if (w.length < 4) return w;
+  w = w.replace(/(ами|ями|ою|ею|ому|ему|ові|еві|ах|ях|ів|їв|ий|ій|им|ім|ом|ем|ам|ям)$/u, "") || w;
+  if (w.length >= 5) w = w.replace(/[уіюаяеєоиі]$/u, "") || w;
+  return w;
 }
 
 function markHay(food) {
@@ -121,26 +178,51 @@ function markSuggestions(context) {
   });
 }
 
-function markLocalReply(parsed, context, saved) {
-  if (parsed.offTopic) return "Я про день у Daymark: їжа, рух, сон і як ти себе почуваєш. Моду, погоду й новини лишимо за дверима. Що сьогодні з тарілкою або з тренуванням?";
-  const tone = markTone(context);
-  const opener = tone === "support" ? "Бачу, що день важкий. Це не провал." : tone === "steady" ? "Орієнтир уже позаду. Наступний крок — спокійніший, не покарання." : tone === "praise" ? "Добре, що це вже в щоденнику." : "Почнемо з одного запису. Цього достатньо.";
-  if (parsed.intent === "meditation") return opener + " Для цього стану є коротка практика в розділі «Медитації»: важкий день — «Видихнути», якщо бракує сил — «Підтримати себе».";
-  if (parsed.intent === "workout") {
-    const gentle = tone === "support" || (context.checkIn && context.checkIn.energy === "low");
-    return opener + (gentle ? " Сьогодні краще прогулянка 15–20 хвилин, без стрибків." : " Можу відкрити тренування під твій план: сила, якщо є сили, або прогулянка, якщо день уже щільний.") + (context.steps ? " Кроків сьогодні: " + context.steps + "." : "");
-  }
-  if (saved.length) {
-    const line = saved.map(meal => meal.name + " · " + meal.grams + (meal.unit === "ml" ? " мл" : " г") + (meal.kcal === null ? "" : " · ≈ " + Math.round(meal.kcal) + " ккал")).join("; ");
-    const left = context.left === null ? "" : " Після цього запису до орієнтира лишається близько " + Math.max(0, Math.round(context.left - saved.reduce((sum, meal) => sum + (Number(meal.kcal) || 0), 0))) + " ккал.";
-    return opener + " Записав у «" + (MARK_NAMES[saved[0].type] || "щоденник") + "»: " + line + "." + left;
-  }
-  if (parsed.intent === "advice" || parsed.intent === "log") {
-    const ideas = markSuggestions(Object.assign({}, context, { left: context.left }));
-    const menu = ideas.length ? " Можу запропонувати: " + ideas.map(item => item.title + " ≈ " + item.kcal + " ккал").join(", ") + "." : "";
-    return opener + (parsed.items.length ? " Не знайшов точної страви в базі. Назви продукт інакше або скажи грами." : " Скажи прийом і страву, наприклад: «Вечеря, половина тарілки борщу».") + menu;
-  }
-  return opener + " Можу записати сніданок, ланч, вечерю чи перекус, запропонувати страву під залишок калорій або коротку практику.";
+function markSpeakContext(extra) {
+  const context = markContext();
+  return Object.assign({
+    left: context.left,
+    target: context.target,
+    eaten: context.eaten,
+    steps: context.steps,
+    meals: context.meals,
+    carbs: context.carbs,
+    carbTarget: context.carbTarget,
+    stamped: context.stamped,
+    hour: context.hour
+  }, extra || {});
+}
+
+function markLocalReply(parsed, context, saved, missing) {
+  return MarkParse.speak({
+    parsed: parsed,
+    saved: saved || [],
+    missing: missing || [],
+    context: {
+      left: context.left,
+      target: context.target,
+      eaten: context.eaten,
+      steps: context.steps,
+      meals: context.meals,
+      carbs: context.carbs,
+      carbTarget: context.carbTarget,
+      stamped: context.stamped,
+      hour: context.hour,
+      stampDone: context.stampDone
+    }
+  });
+}
+
+function markStampToday() {
+  if (typeof goal !== "function" || typeof today !== "function" || typeof persist !== "function") return false;
+  const plan = goal();
+  const day = today();
+  if (!plan || day < plan.start || day > plan.end) return false;
+  if (plan.checks[day]) return false;
+  plan.checks[day] = "full";
+  persist();
+  try { render(); } catch (error) {}
+  return true;
 }
 
 let markBusy = false;
@@ -166,26 +248,79 @@ async function markModelReply(parsed, context) {
   }
 }
 
+function markUserId() {
+  const key = "daymark-mark-user";
+  try {
+    let id = localStorage.getItem(key);
+    if (!/^[A-Za-z0-9_-]{8,80}$/.test(id || "")) {
+      id = "ios" + Math.random().toString(36).slice(2, 12) + Date.now().toString(36);
+      localStorage.setItem(key, id);
+    }
+    return id;
+  } catch (error) {
+    return "ioslocal1";
+  }
+}
+
+async function markRemoteTurn(text, image) {
+  const remote = window.MARK_REMOTE || {};
+  if (!remote.url) return null;
+  const response = await fetch(String(remote.url).replace(/\/$/, "") + "/v1/turn", {
+    method: "POST",
+    headers: { "Content-Type": "application/json", "Authorization": "Bearer " + (remote.secret || "") },
+    body: JSON.stringify({ user: markUserId(), text: String(text || "").slice(0, 400), image: image || null, context: markSpeakContext() })
+  });
+  return response.json();
+}
+
+function markApplyAgent(actions) {
+  const saved = [];
+  for (const action of actions || []) {
+    if (action.type === "stamp") markStampToday();
+    if (action.type !== "log" || !action.query) continue;
+    const built = markBuild({ type: action.meal, items: [action.query], grams: action.grams, unit: action.unit || "g", fraction: null });
+    const meal = built.meals[0];
+    if (meal && markSaveMeal(meal)) saved.push(meal);
+  }
+  return saved;
+}
+
 async function markHandle(text) {
-  const parsed = MarkParse.parseMealUtterance(text);
-  const context = markContext();
   markPush("user", text);
-  if (parsed.offTopic) {
-    markPush("mark", markLocalReply(parsed, context, []));
+  let remote = null;
+  try { remote = await markRemoteTurn(text, null); } catch (error) { remote = null; }
+  if (remote && remote.ok) {
+    const saved = markApplyAgent(remote.actions);
+    markPush("mark", remote.reply);
+    markPaint();
+    if (saved.length) { try { render(); } catch (error) {} markPaint(); }
+    return;
+  }
+  if (remote && remote.reason === "quota") {
+    markPush("mark", "На сьогодні ліміт Марка вичерпано: 6 фото або 40 розмов. Записати страву руками все ще можна.");
+    markPaint();
+    return;
+  }
+  const parsed = MarkParse.parseMealUtterance(text);
+  if (parsed.intent === "stamp") {
+    const done = markStampToday();
+    markPush("mark", markLocalReply(parsed, markSpeakContext({ stampDone: done }), []));
     markPaint();
     return;
   }
   const saved = [];
-  if (parsed.intent === "log" || parsed.type) {
-    const type = parsed.type || (typeof diaryTypeForNow === "function" ? diaryTypeForNow() : "snack");
-    for (const food of markMatchFoods(parsed)) {
-      const meal = markMealFromFood(food, parsed, type);
+  let missing = [];
+  if (parsed.intent === "log" && parsed.items.length) {
+    const built = markBuild(parsed);
+    missing = built.missing;
+    for (const meal of built.meals) {
       if (markSaveMeal(meal)) saved.push(meal);
     }
   }
   const fresh = markContext();
-  const local = markLocalReply(parsed, fresh, saved);
-  const model = parsed.offTopic ? "" : await markModelReply(parsed, fresh);
+  const local = markLocalReply(parsed, fresh, saved, missing);
+  const factual = parsed.offTopic || parsed.intent === "log" || parsed.intent === "enough" || parsed.intent === "stamp";
+  const model = factual ? "" : await markModelReply(parsed, fresh);
   markPush("mark", model || local);
   markPaint();
   if (saved.length) { try { render(); } catch (error) {} markPaint(); }
@@ -196,7 +331,7 @@ function markPaint() {
   const markBox = $("markLog");
   const snapBox = $("snapLog");
   if (markBox) {
-    markBox.innerHTML = html || '<div class="mark-bubble mark">Я Марк. Скажи «Вечеря, половина тарілки борщу» — запишу це в той самий щоденник, що й кнопка плюс.</div>';
+    markBox.innerHTML = html || '<div class="mark-bubble mark">Я Марк. Скажи «вечеря, борщ, половина тарілки» — запишу грами й калорії з бази, а не з повітря.</div>';
     markBox.scrollTop = markBox.scrollHeight;
   }
   if (snapBox) {
@@ -211,6 +346,7 @@ function markPaint() {
 function markOpen() {
   const context = markContext();
   openModal("МАРК", '<div class="mark-sheet"><div class="mark-log" id="markLog"></div><div class="mark-suggestions" id="markIdeas"></div><form class="mark-compose" id="markForm"><button class="mark-mic" type="button" id="markMic" aria-label="Сказати Марку">🎤</button><input name="text" maxlength="400" placeholder="Вечеря, половина тарілки…" autocomplete="off"><button class="mark-send" type="submit" aria-label="Надіслати">↗</button></form><p class="small muted">Голос і текст пишуться в щоденник як ручний запис. У модель, якщо вона увімкнена, іде лише ця фраза і короткий підсумок дня, не весь архів. ' + (context.left === null ? "Орієнтир калорій ще не порахований." : "Зараз з’їдено " + context.eaten + " ккал, лишається " + context.left + ".") + '</p><details class="mark-key"><summary>Ключ ChatGPT для відповідей Марка</summary><p class="small muted">Ключ лишається в цьому телефоні. Без нього Марк усе одно записує їжу за базою продуктів.</p><form id="markKeyForm"><input name="key" type="password" placeholder="sk-…" autocomplete="off"><button class="btn ghost full" type="submit">Зберегти ключ на пристрої</button></form></details></div>');
+  if (!markLines.length) markPush("mark", markLocalReply({ intent: "chat", offTopic: false, items: [] }, markContext(), []));
   markPaint();
   $("markForm").onsubmit = event => {
     event.preventDefault();
@@ -320,7 +456,8 @@ function snapApplyPortion(meal, parsed) {
 }
 
 function snapFromFood(food, parsed, type) {
-  const meal = markMealFromFood(food, parsed, type);
+  const grams = parsed.grams || Math.round((Number(food.serving) || 350) * (parsed.fraction || 0.7));
+  const meal = markMealFromFood(food, parsed, type, grams);
   meal.source = "photo";
   meal.fraction = parsed.fraction;
   meal.per100 = { kcal: food.kcal, p: food.p, f: food.f, c: food.c };
@@ -460,6 +597,20 @@ async function snapRead(file) {
 }
 
 async function snapFromImage(uri) {
+  let remote = null;
+  try { remote = await markRemoteTurn("Що на тарілці? Назви продукти і грами, без калорій.", uri); } catch (error) { remote = null; }
+  if (remote && remote.ok) {
+    const meals = [];
+    for (const action of remote.actions || []) {
+      if (action.type === "stamp") continue;
+      if (action.type !== "log") continue;
+      const built = markBuild({ type: action.meal, items: [action.query], grams: action.grams, unit: action.unit || "g", fraction: null });
+      if (built.meals[0]) meals.push(Object.assign(built.meals[0], { source: "photo" }));
+      else meals.push({ id: uid(), name: action.query, type: action.meal || "snack", grams: action.grams, unit: action.unit || "g", kcal: null, p: null, f: null, c: null, source: "photo", emoji: "◌", fraction: null });
+    }
+    if (meals.length) return { meals: meals.slice(0, 6), via: remote.reply };
+  }
+  if (remote && remote.reason === "quota") return { meals: [], via: "На сьогодні ліміт фото Марка вичерпано. Назви страву текстом." };
   const vision = await markPlate(uri);
   if (vision && Array.isArray(vision.foods) && vision.foods.length) return { meals: vision.foods.slice(0, 4).map(snapFromVision), via: "Марк подивився на тарілку. Оцінка приблизна." };
   if (typeof recognizePlate !== "function") return { meals: [], via: "" };
@@ -510,29 +661,35 @@ async function snapHandle(text) {
     markPaint();
     return;
   }
-  if (parsed.intent === "meditation" || parsed.intent === "workout" || parsed.intent === "advice" || parsed.intent === "emotion") {
+  if (parsed.intent === "stamp") {
+    const done = markStampToday();
+    markPush("mark", markLocalReply(parsed, markSpeakContext({ stampDone: done }), []));
+    markPaint();
+    return;
+  }
+  if (parsed.intent === "enough" || parsed.intent === "meditation" || parsed.intent === "workout" || parsed.intent === "advice" || parsed.intent === "emotion") {
     const local = markLocalReply(parsed, context, []);
-    const model = await markModelReply(parsed, context);
+    const model = parsed.intent === "enough" ? "" : await markModelReply(parsed, context);
     markPush("mark", model || local);
     markPaint();
     return;
   }
-  const type = parsed.type || (snapDraft[0] && snapDraft[0].type) || (typeof diaryTypeForNow === "function" ? diaryTypeForNow() : "snack");
+  let missing = [];
   if (parsed.items.length) {
-    const foods = markMatchFoods(parsed);
-    if (foods.length >= 2) snapDraft = snapDraft.filter(meal => meal.saved).concat([snapFromHits(foods, parsed, type)]);
-    else if (foods.length === 1) snapDraft = snapDraft.filter(meal => meal.saved).concat([snapFromFood(foods[0], parsed, type)]);
-    else if (snapDraft.some(meal => !meal.saved)) snapDraft = snapDraft.map(meal => meal.saved ? meal : snapApplyPortion(Object.assign({}, meal, { type: type }), parsed));
+    const built = markBuild(parsed);
+    missing = built.missing;
+    if (built.meals.length) snapDraft = snapDraft.filter(meal => meal.saved).concat(built.meals.map(meal => Object.assign(meal, { source: "photo", fraction: parsed.fraction })));
+    else if (snapDraft.some(meal => !meal.saved)) snapDraft = snapDraft.map(meal => meal.saved ? meal : snapApplyPortion(Object.assign({}, meal, { type: parsed.type || meal.type }), parsed));
     else {
       const short = parsed.items.filter(item => item.length <= 40).slice(0, 3).join(", ");
-      if (short) snapDraft = snapDraft.filter(meal => meal.saved).concat([{ id: uid(), name: short.slice(0, 80), type: type, grams: parsed.grams || Math.round(350 * (parsed.fraction || 0.7)), unit: parsed.unit || "g", kcal: null, p: null, f: null, c: null, source: "photo", emoji: "◌", fraction: parsed.fraction }]);
+      if (short) snapDraft = snapDraft.filter(meal => meal.saved).concat([{ id: uid(), name: short.slice(0, 80), type: parsed.type || (typeof diaryTypeForNow === "function" ? diaryTypeForNow() : "snack"), grams: parsed.grams || Math.round(350 * (parsed.fraction || 0.7)), unit: parsed.unit || "g", kcal: null, p: null, f: null, c: null, source: "photo", emoji: "◌", fraction: parsed.fraction }]);
     }
   } else if (snapDraft.some(meal => !meal.saved) && (parsed.type || parsed.grams || parsed.fraction)) {
     snapDraft = snapDraft.map(meal => meal.saved ? meal : snapApplyPortion(meal, parsed));
   }
   const pending = snapDraft.filter(meal => !meal.saved);
-  const line = pending.map(meal => meal.name + (meal.kcal == null ? "" : " ≈ " + Math.round(meal.kcal) + " ккал")).join(", ");
-  const reply = pending.length ? "Бачу " + line + ". У щоденник це ляже після кнопки «Записати»." : "Скажи страву і прийом, наприклад «Вечеря, половина тарілки борщу», або сфотографуй тарілку.";
+  const line = pending.map(meal => meal.name + " " + meal.grams + (meal.unit === "ml" ? " мл" : " г") + (meal.kcal == null ? "" : " ≈ " + Math.round(meal.kcal) + " ккал")).join("; ");
+  const reply = pending.length ? "Бачу: " + line + ". У щоденник це ляже після «Записати»." + (missing.length ? " Не спіймав: " + missing.join(", ") + "." : "") : "Скажи страву і прийом, наприклад «вечеря, борщ, половина тарілки», або сфотографуй тарілку.";
   markPush("mark", reply);
   snapPaintDraft();
   markPaint();

@@ -13,7 +13,10 @@
       "usesAppleSignIn": false,
       "infoPlist": {
         "NSCameraUsageDescription": "Камера потрібна, щоб сфотографувати страву. Знімок лишається на цьому пристрої.",
-        "NSPhotoLibraryUsageDescription": "Галерея потрібна, щоб додати фото страви. Знімок лишається на цьому пристрої."
+        "NSPhotoLibraryUsageDescription": "Галерея потрібна, щоб додати фото страви. Знімок лишається на цьому пристрої.",
+        "NSAppTransportSecurity": {
+          "NSAllowsLocalNetworking": true
+        }
       }
     },
     "android": {
