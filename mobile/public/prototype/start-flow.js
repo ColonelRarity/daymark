@@ -223,11 +223,15 @@ function startStepMove() {
     + sKicker("ІНТЕНСИВНІСТЬ") + sPills("move.intensity", [["easy", "М’яко"], ["moderate", "Помірно"], ["hard", "Щільно"]])
     + sKicker("ОБМЕЖЕННЯ Й ТРАВМИ", "вправи на ці зони план відкидає") + sPills("move.limits", limits, true)
     + sField("Інше, що треба врахувати", "move.limitsText", 'maxlength="100" placeholder="Коротко, своїми словами"');
-  const health = '<details class="start-extra start-health"' + (a.health.skipped || START_HEALTH.some(([key]) => a.health[key]) ? " open" : "") + '><summary>Здоров’я <span>мінімум питань, приватно</span></summary><div class="start-extra-body"><p class="start-lead">Відміть лише те, що є. Вагітність, грудне вигодовування і досвід розладу харчової поведінки — без персональної цифри калорій. Діагноз, ліки і травма — без автоматичного дефіциту і без призначених тренувань. Рух у цих випадках лише той, який уже дозволив лікар.</p>'
-    + '<div class="start-pills">' + START_HEALTH.map(([key, label]) => '<button type="button" class="start-pill' + (a.health[key] ? " active" : "") + '" data-start-health="' + key + '">' + label + '</button>').join("") + '</div>'
-    + '<label class="start-check"><input type="checkbox" data-field="health.private"' + (a.health.private !== false ? " checked" : "") + '><span>Приватно: не показувати ці відповіді на головній і в описах плану</span></label>'
-    + '<label class="start-check"><input type="checkbox" data-field="health.skipped"' + (a.health.skipped ? " checked" : "") + '><span>Пропустити ці питання</span></label>'
-    + '<p class="start-lead">Відповіді лишаються на пристрої. Це не діагностика і не медичне призначення.</p></div></details>';
+  const male = a.body.sex === "male";
+  const healthKeys = START_HEALTH.filter(([key]) => !(male && (key === "pregnancy" || key === "lactation")));
+  const healthLead = male
+    ? "Відміть лише те, що є. Для чоловічої статі вагітність і грудне вигодовування не питаємо. Діагноз, ліки і травма — без автоматичного дефіциту і без призначених тренувань. Рух у цих випадках лише той, який уже дозволив лікар."
+    : "Відміть лише те, що є. Вагітність, грудне вигодовування і досвід розладу харчової поведінки — без персональної цифри калорій. Діагноз, ліки і травма — без автоматичного дефіциту і без призначених тренувань. Рух у цих випадках лише той, який уже дозволив лікар.";
+  const healthBody = a.health.skipped
+    ? '<p class="start-lead">Питання про здоров’я пропущені. План їх не враховує.</p><button type="button" class="start-later" data-start-health-show>Повернути питання</button>'
+    : '<p class="start-lead">' + healthLead + '</p><div class="start-pills">' + healthKeys.map(([key, label]) => '<button type="button" class="start-pill' + (a.health[key] ? " active" : "") + '" data-start-health="' + key + '">' + label + '</button>').join("") + '</div><label class="start-check"><input type="checkbox" data-field="health.private"' + (a.health.private !== false ? " checked" : "") + '><span>Приватно: не показувати ці відповіді на головній і в описах плану</span></label><button type="button" class="start-later" data-start-skip-health>Пропустити ці питання</button>';
+  const health = '<details class="start-extra start-health"' + (a.health.skipped || healthKeys.some(([key]) => a.health[key]) ? " open" : "") + '><summary>Здоров’я <span>мінімум питань, приватно</span></summary><div class="start-extra-body">' + healthBody + '<p class="start-lead">Відповіді лишаються на пристрої. Це не діагностика і не медичне призначення.</p></div></details>';
   const told = a.body.sex === "male" ? "вказав" : "вказала";
   return '<div class="start-art" aria-hidden="true">🚶</div><h2>Який рух тобі підходить?</h2><p class="start-lead">Буденний рух ти вже ' + told + '. Тут — тренування: вони додаються в свій день, а не розмазуються по тижню.</p>'
     + sKicker("ХОЧУ ТРЕНУВАТИСЯ?") + sPills("move.wants", [["yes", "Так"], ["light", "Лише легкий рух"], ["no", "Ні"]])
@@ -402,9 +406,11 @@ function startHandleControl(target) {
   const setButton = target.closest("[data-start-set]");
   const toggleButton = target.closest("[data-start-toggle]");
   const excludeButton = target.closest("[data-start-exclude]");
+  const skipHealth = target.closest("[data-start-skip-health]");
+  const showHealth = target.closest("[data-start-health-show]");
   const healthButton = target.closest("[data-start-health]");
   const horizon = target.closest("[data-start-horizon]");
-  if (!goalButton && !setButton && !toggleButton && !excludeButton && !healthButton && !horizon) return false;
+  if (!goalButton && !setButton && !toggleButton && !excludeButton && !healthButton && !horizon && !skipHealth && !showHealth) return false;
   readStartFields();
   if (goalButton) { startSet("goal.id", goalButton.dataset.startGoal); startSet("goal.custom", ""); return true; }
   if (setButton) {
@@ -432,6 +438,8 @@ function startHandleControl(target) {
     if (current !== term) ex[term].push(key);
     return true;
   }
+  if (skipHealth) { START_HEALTH.forEach(([key]) => startSet("health." + key, false)); startSet("health.skipped", true); return true; }
+  if (showHealth) { startSet("health.skipped", false); return true; }
   if (healthButton) { const key = healthButton.dataset.startHealth; startSet("health." + key, !startGet("health." + key)); startSet("health.skipped", false); return true; }
   if (horizon) { startSet("goal.deadline", offset(today(), Number(horizon.dataset.startHorizon))); return true; }
   return false;

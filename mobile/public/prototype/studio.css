@@ -726,3 +726,6 @@
 [data-studio="ink"] #modal .training-exercise-list>button:is(:nth-child(4n+1),:nth-child(4n+3)) :is(strong,small,b){color:#24213a!important}
 [data-studio="ink"] #modal .training-exercise-list>button:is(:nth-child(4n+2),:nth-child(4n+4)){color:#f5f7ff!important}
 [data-studio="ink"] #modal .training-exercise-list>button:is(:nth-child(4n+2),:nth-child(4n+4)) :is(strong,small,b){color:#f5f7ff!important}
+[data-studio] #modal.mark-chat-modal[open]{display:flex;flex-direction:column;height:100dvh;max-height:100dvh;margin:0;overflow:hidden;border-radius:0}
+[data-studio] #modal.mark-chat-modal[open] #modalBody{display:flex!important;flex:1;min-height:0;overflow:hidden!important;padding:0!important}
+[data-studio] #modal.mark-chat-modal .mark-log{flex:1;min-height:0;overflow-y:auto;-webkit-overflow-scrolling:touch;touch-action:pan-y}

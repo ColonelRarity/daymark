@@ -7,6 +7,7 @@ import path from "node:path";
 import { dayCard, readAgent, systemPrompt, takeQuota, userTurn, LIMITS } from "./agent.mjs";
 
 const port = Number(process.env.PORT || 8787);
+const bind = process.env.MARK_BIND || "0.0.0.0";
 const key = process.env.OPENAI_API_KEY || "";
 const model = process.env.MARK_MODEL || "gpt-4.1-mini";
 const secret = process.env.MARK_APP_SECRET || "";
@@ -69,8 +70,8 @@ function imagePart(value) {
   return { type: "image_url", image_url: { url: image.replace(/\s/g, "") } };
 }
 
-async function askModel(text, card, image) {
-  const content = [{ type: "text", text: userTurn(text, card, !!image) }];
+async function askModel(text, card, image, history) {
+  const content = [{ type: "text", text: userTurn(text, card, !!image, history) }];
   if (image) content.push(image);
   const response = await fetch("https://api.openai.com/v1/chat/completions", {
     method: "POST",
@@ -122,7 +123,7 @@ const server = http.createServer(async (request, response) => {
     const store = readQuota();
     const quota = takeQuota(store, user, kind);
     if (!quota.ok) return send(response, 429, { ok: false, reason: "quota", quota: quota.left });
-    const agent = await askModel(String(body.text || ""), dayCard(body.context), image);
+    const agent = await askModel(String(body.text || ""), dayCard(body.context), image, body.history);
     writeQuota(store);
     send(response, 200, { ok: true, reply: agent.reply, actions: agent.actions, quota: quota.left });
   } catch (error) {
@@ -130,6 +131,6 @@ const server = http.createServer(async (request, response) => {
   }
 });
 
-server.listen(port, "0.0.0.0", () => {
-  console.log("mark.ai on :" + port + " model " + model + " text " + LIMITS.text + "/day photo " + LIMITS.photo + "/day");
+server.listen(port, bind, () => {
+  console.log("mark.ai on " + bind + ":" + port + " model " + model + " text " + LIMITS.text + "/day photo " + LIMITS.photo + "/day");
 });

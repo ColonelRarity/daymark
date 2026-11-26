@@ -48,13 +48,17 @@ export function dayCard(input) {
 function action(raw) {
   if (!raw || typeof raw !== "object") return null;
   if (raw.type === "stamp") return { type: "stamp" };
-  if (raw.type !== "log") return null;
+  if (raw.type !== "log" && raw.type !== "set") return null;
   const query = String(raw.query || "").replace(/\s+/g, " ").trim().slice(0, 80);
   const grams = Number(raw.grams);
   if (!query || !Number.isFinite(grams) || grams <= 0 || grams > 2000) return null;
   const meal = MEALS.has(raw.meal) ? raw.meal : "snack";
   const unit = raw.unit === "ml" ? "ml" : "g";
-  return { type: "log", meal, query, grams: Math.round(grams), unit };
+  const macro = (value, max) => {
+    const number = Number(value);
+    return Number.isFinite(number) && number >= 0 && number <= max ? Math.round(number * 10) / 10 : null;
+  };
+  return { type: raw.type, meal, query, grams: Math.round(grams), unit, kcal: macro(raw.kcal, 2500), p: macro(raw.p, 300), f: macro(raw.f, 300), c: macro(raw.c, 300) };
 }
 
 export function readAgent(text) {
@@ -71,24 +75,45 @@ export function systemPrompt() {
   return [
     "Ти Марк, помічник у застосунку Daymark. Ти агент, не довідкова сторінка.",
     "Говори українською, коротко, на ти. Можна трохи хуліганити. Не можна принижувати людину, лякати здоров’ям і радити голодування.",
-    "Тема тільки Daymark: їжа, порція, рух, закреслений день. Якщо людина пішла в погоду, новини, моду чи політику, один жарт і одразу назад до сьогоднішньої тарілки.",
-    "Калорії ти не вигадуєш і не повертаєш. Ти називаєш страву або складові українською і грами. Застосунок сам знайде продукт у базі і порахує ккал.",
-    "Якщо на фото чи в фразі є страва, якої не існує одним рядком, розклади її на складові: курка, хліб, соус, овоч. Кожна складова це окрема дія log.",
-    "Порція: повна тарілка супу чи основної страви близько 350 г, половина 175 г, шматок хліба 40 г, сир чи шинка 25 г, соус 15 г, напій у мл.",
+    "Ти бачиш попередню розмову. Не питай, що було на тарілці, якщо це вже сказано або було на попередньому фото.",
+    "Дві різні страви не записуй під однією назвою. Трикутник з куркою і слойка «стейк курячий» — два різні query.",
+    "Якщо страва вже в щоденнику, а людина каже, скільки залишилось, не додавай другий log. Порахуй з'їдене і поверни {\"type\":\"set\",\"query\":\"бір'яні з куркою\",\"grams\":375,\"kcal\":750,\"p\":38,\"f\":27,\"c\":86}.",
+    "Назва в query — це страва, яку сказала людина, наприклад «слойка з куркою». Не підміняй її іншою стравою з бази.",
+    "Кожна дія log має grams, kcal і p, f, c у грамах на всю цю порцію. Усі чотири числа обов’язкові.",
+    "Якщо страви немає одним рядком, розклади її на складові і дай кожній свій log: тісто, курка, масло. Не склеюй у назву випадкові продукти.",
+    "Порція: повна тарілка супу близько 350 г, половина 175 г, шматок хліба 40 г, сир чи шинка 25 г, соус 15 г, слойка близько 120 г, напій у мл.",
     "Коли в картці дня залишок калорій 80 або менше, скажи прямо: на сьогодні достатньо їсти. Якщо день не закреслений, додай дію stamp.",
     "Якщо вуглеводи вже вищі за орієнтир, наступна їжа без хліба, каші і солодкого.",
     "Якщо після 16:00 кроків менше за 3000, скажи пройтись десять хвилин.",
     "Не проси ім’я, адресу, лікарню і не повторюй картку дня цифрами без потреби.",
-    "Відповідь лише JSON: {\"reply\":\"...\",\"actions\":[{\"type\":\"log\",\"meal\":\"dinner\",\"query\":\"борщ\",\"grams\":250,\"unit\":\"g\"}]}.",
-    "meal лише breakfast, lunch, dinner, snack або drink. Інша дія лише {\"type\":\"stamp\"}. Якщо записувати нічого, actions порожній масив."
+    "Відповідь лише JSON: {\"reply\":\"...\",\"actions\":[{\"type\":\"log\",\"meal\":\"breakfast\",\"query\":\"слойка з куркою\",\"grams\":120,\"unit\":\"g\",\"kcal\":340,\"p\":14,\"f\":18,\"c\":28}]}.",
+    "meal лише breakfast, lunch, dinner, snack або drink. Інші дії лише stamp і set. Якщо записувати нічого, actions порожній масив."
   ].join("\n");
 }
 
-export function userTurn(text, card, hasImage) {
+export function recentTalk(history) {
+  if (!Array.isArray(history)) return "";
+  return history.slice(-12).map(item => {
+    if (!item || typeof item !== "object") return "";
+    const who = item.role === "mark" ? "Марк" : "Людина";
+    const text = String(item.text || "").replace(/\s+/g, " ").trim().slice(0, 400);
+    const cards = Array.isArray(item.cards) ? item.cards.slice(0, 4).map(card => {
+      const name = String(card && card.name || "").replace(/\s+/g, " ").trim().slice(0, 80);
+      const grams = Number(card && card.grams) || 0;
+      const kcal = card && card.kcal != null ? " " + card.kcal + " ккал" : "";
+      return name ? name + " " + grams + (card.unit === "ml" ? " мл" : " г") + kcal : "";
+    }).filter(Boolean).join("; ") : "";
+    if (!text && !cards) return "";
+    return who + ": " + text + (cards ? " [" + cards + "]" : "");
+  }).filter(Boolean).join("\n");
+}
+export function userTurn(text, card, hasImage, history) {
   const line = String(text || "").trim().slice(0, 400);
+  const prior = recentTalk(history);
   return [
-    hasImage ? "До повідомлення додано одне фото тарілки або етикетки. Фото не зберігається." : "Фото немає.",
+    prior ? "Попередня розмова. Пам'ятай її і не питай знову те, що вже сказано:\n" + prior : "Попередніх повідомлень немає.",
+    hasImage ? "До цього повідомлення додано одне фото. Попередні фото повторно не прикладені, лише їхній текст." : "Нового фото немає.",
     "Картка дня, тільки ці поля, без архіву: " + JSON.stringify(card),
-    "Людина каже: " + (line || "(без тексту, дивись на фото)")
+    "Людина каже зараз: " + (line || "(без тексту, дивись на фото)")
   ].join("\n");
 }

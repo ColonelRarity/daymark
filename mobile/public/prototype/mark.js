@@ -228,9 +228,57 @@ function markStampToday() {
 let markBusy = false;
 let markLines = [];
 
-function markPush(role, text) {
-  markLines.push({ role: role, text: text });
-  if (markLines.length > 30) markLines = markLines.slice(-30);
+let markAttachment = "";
+const markPending = {};
+const MARK_SCENES = {
+  today: ["Мій день", "Що з сьогоднішнім днем", "Запитай про день або закреслення"],
+  food: ["Їжа", "Запис у щоденник", "Вечеря, борщ, половина тарілки"],
+  recipes: ["Ідеї", "Що приготувати з того, що є", "Що приготувати на вечерю?"],
+  journey: ["Шлях", "Ціль і закреслені дні", "Чи закритий сьогодні день?"],
+  goals: ["Ціль", "Як тримається ціль", "Скільки днів уже закреслено?"],
+  move: ["Рух", "Кроки і тренування", "Чи досить я сьогодні ходив?"],
+  sleep: ["Сон", "Як лягти сьогодні", "Що зробити перед сном?"],
+  coach: ["Порада", "Один крок на цей день", "Що мені зробити зараз?"],
+  supports: ["Кроки", "Що з моїх кроків на сьогодні", "Який крок ще відкритий?"],
+  profile: ["Простір", "Коротко про мій день", "Що сьогодні вже записано?"]
+};
+
+function markScene() {
+  const scene = MARK_SCENES[typeof currentView === "string" ? currentView : "today"] || MARK_SCENES.today;
+  return { label: scene[0], hint: scene[1], placeholder: scene[2] };
+}
+
+function markPush(role, text, image, cards) {
+  markLines.push({ role: role, text: String(text || ""), image: image || "", cards: cards || [] });
+  if (markLines.length > 40) markLines = markLines.slice(-40);
+  markSaveChat();
+}
+
+function markSaveChat() {
+  const slim = markLines.slice(-40).map(line => ({
+    role: line.role,
+    text: String(line.text || "").slice(0, 500),
+    hadImage: !!line.image,
+    cards: (line.cards || []).map(meal => ({
+      id: meal.id, name: meal.name, grams: meal.grams, unit: meal.unit, type: meal.type,
+      kcal: meal.kcal, p: meal.p, f: meal.f, c: meal.c, kcalSource: meal.kcalSource || "", saved: !!meal.saved
+    }))
+  }));
+  try { localStorage.setItem("daymark-mark-chat", JSON.stringify(slim)); } catch (error) {}
+}
+
+function markLoadChat() {
+  try {
+    const raw = JSON.parse(localStorage.getItem("daymark-mark-chat") || "[]");
+    if (!Array.isArray(raw)) return;
+    markLines = raw.filter(line => line && (line.role === "user" || line.role === "mark")).map(line => ({
+      role: line.role,
+      text: String(line.text || ""),
+      image: "",
+      cards: Array.isArray(line.cards) ? line.cards : []
+    }));
+    for (const line of markLines) for (const meal of line.cards) if (meal && meal.id) markPending[meal.id] = meal;
+  } catch (error) {}
 }
 
 async function markModelReply(parsed, context) {
@@ -265,10 +313,15 @@ function markUserId() {
 async function markRemoteTurn(text, image) {
   const remote = window.MARK_REMOTE || {};
   if (!remote.url) return null;
+  const history = markLines.slice(0, -1).slice(-12).map(line => ({
+    role: line.role,
+    text: line.text,
+    cards: (line.cards || []).map(meal => ({ name: meal.name, grams: meal.grams, unit: meal.unit, kcal: meal.kcal, saved: !!meal.saved }))
+  }));
   const response = await fetch(String(remote.url).replace(/\/$/, "") + "/v1/turn", {
     method: "POST",
     headers: { "Content-Type": "application/json", "Authorization": "Bearer " + (remote.secret || "") },
-    body: JSON.stringify({ user: markUserId(), text: String(text || "").slice(0, 400), image: image || null, context: markSpeakContext() })
+    body: JSON.stringify({ user: markUserId(), text: String(text || "").slice(0, 400), image: image || null, context: markSpeakContext(), history: history })
   });
   return response.json();
 }
@@ -285,27 +338,112 @@ function markApplyAgent(actions) {
   return saved;
 }
 
-async function markHandle(text) {
-  markPush("user", text);
-  let remote = null;
-  try { remote = await markRemoteTurn(text, null); } catch (error) { remote = null; }
-  if (remote && remote.ok) {
-    const saved = markApplyAgent(remote.actions);
-    markPush("mark", remote.reply);
+async function markSend(text) {
+  const image = markAttachment;
+  const trimmed = String(text || "").trim();
+  if ((!trimmed && !image) || markBusy) return;
+  markAttachment = "";
+  markPush("user", trimmed, image);
+  markBusy = true;
+  markPaint();
+  const box = $("markText");
+  if (box) box.value = "";
+  try {
+    let remote = null;
+    try { remote = await markRemoteTurn(trimmed || "Подивись на це фото. Назви продукти і грами, без калорій.", image || null); } catch (error) { remote = null; }
+    if (remote && remote.ok) {
+      markPush("mark", remote.reply, "", markCardsFromActions(remote.actions));
+      return;
+    }
+    if (remote && remote.reason === "quota") {
+      markPush("mark", "На сьогодні ліміт Марка вичерпано: 6 фото або 40 розмов. Записати страву руками все ще можна.");
+      return;
+    }
+    if (image) {
+      markPush("mark", "Фото в розмові є. Агент зараз не відповів, тож я його не проганяю через старе розпізнавання. Напиши, що на тарілці.");
+      return;
+    }
+    await markHandleLocal(trimmed);
+  } finally {
+    markBusy = false;
     markPaint();
-    if (saved.length) { try { render(); } catch (error) {} markPaint(); }
-    return;
+    try { if (markLines.some(line => line.cards && line.cards.some(card => card.saved))) render(); } catch (error) {}
   }
-  if (remote && remote.reason === "quota") {
-    markPush("mark", "На сьогодні ліміт Марка вичерпано: 6 фото або 40 розмов. Записати страву руками все ще можна.");
-    markPaint();
-    return;
+}
+
+function markSameDish(query, food) {
+  if (!food) return false;
+  const name = typeof diaryNormalize === "function" ? diaryNormalize(food.name) : String(food.name || "").toLowerCase();
+  const asked = typeof diaryNormalize === "function" ? diaryNormalize(query) : String(query || "").toLowerCase();
+  if (!asked || asked.length < 4) return false;
+  return name === asked || name.startsWith(asked) || name.includes(asked);
+}
+
+function markRevise(action) {
+  if (typeof log !== "function" || typeof today !== "function") return null;
+  const entry = log(today());
+  const meals = entry && entry.meals;
+  if (!Array.isArray(meals) || !meals.length) return null;
+  const asked = String(action.query || "").toLowerCase();
+  const meal = [...meals].reverse().find(item => asked && String(item.name || "").toLowerCase().includes(asked.slice(0, 8))) || meals[meals.length - 1];
+  const grams = Number(action.grams);
+  if (!meal || !Number.isFinite(grams) || grams <= 0) return null;
+  const ratio = meal.grams ? grams / meal.grams : 1;
+  const scale = value => value == null || value === "" ? null : Math.round(Number(value) * ratio * 10) / 10;
+  meal.grams = Math.round(grams);
+  meal.kcal = action.kcal == null ? scale(meal.kcal) : action.kcal;
+  meal.p = action.p == null ? scale(meal.p) : action.p;
+  meal.f = action.f == null ? scale(meal.f) : action.f;
+  meal.c = action.c == null ? scale(meal.c) : action.c;
+  if (typeof persist === "function") persist();
+  return Object.assign({}, meal, { saved: true });
+}
+
+function markCardsFromActions(actions) {
+  const cards = [];
+  for (const action of actions || []) {
+    if (action.type === "stamp") { markStampToday(); continue; }
+    if (action.type === "set") {
+      const revised = markRevise(action);
+      if (revised) { markPending[revised.id] = revised; cards.push(revised); }
+      continue;
+    }
+    if (action.type !== "log" || !action.query) continue;
+    const direct = markSameDish(action.query, markFind(action.query)) ? markFind(action.query) : null;
+    let meal;
+    if (direct) {
+      meal = markMealFromFood(direct, { grams: action.grams, unit: action.unit, fraction: null }, action.meal, action.grams);
+      meal.name = direct.name;
+      meal.kcalSource = "base";
+    } else {
+      const number = value => value == null || value === "" ? null : Number(value);
+      meal = {
+        id: uid(),
+        name: action.query,
+        type: action.meal || "snack",
+        grams: action.grams,
+        unit: action.unit || "g",
+        kcal: number(action.kcal),
+        p: number(action.p),
+        f: number(action.f),
+        c: number(action.c),
+        kcalSource: action.kcal == null ? "" : "estimate",
+        source: "mark",
+        emoji: "◌"
+      };
+    }
+    meal.saved = false;
+    markPending[meal.id] = meal;
+    cards.push(meal);
   }
+  return cards;
+}
+
+async function markHandleLocal(text) {
   const parsed = MarkParse.parseMealUtterance(text);
   if (parsed.intent === "stamp") {
     const done = markStampToday();
     markPush("mark", markLocalReply(parsed, markSpeakContext({ stampDone: done }), []));
-    markPaint();
     return;
   }
   const saved = [];
@@ -314,6 +452,7 @@ async function markHandle(text) {
     const built = markBuild(parsed);
     missing = built.missing;
     for (const meal of built.meals) {
+      meal.saved = true;
       if (markSaveMeal(meal)) saved.push(meal);
     }
   }
@@ -322,51 +461,77 @@ async function markHandle(text) {
   const factual = parsed.offTopic || parsed.intent === "log" || parsed.intent === "enough" || parsed.intent === "stamp";
   const model = factual ? "" : await markModelReply(parsed, fresh);
   markPush("mark", model || local);
-  markPaint();
-  if (saved.length) { try { render(); } catch (error) {} markPaint(); }
+}
+
+async function markHandle(text) {
+  return markSend(text);
+}
+
+function markBubble(line) {
+  const photo = line.image && String(line.image).indexOf("data:image/") === 0 ? '<img class="mark-photo" alt="Фото в розмові" src="' + line.image + '">' : "";
+  const text = line.text ? "<p>" + esc(line.text) + "</p>" : "";
+  const cards = (line.cards || []).map(meal => {
+    const source = meal.kcalSource === "estimate" ? " · приблизно" : "";
+    const macros = meal.p == null && meal.f == null && meal.c == null ? "" : " · Б " + (meal.p == null ? "—" : meal.p) + " Ж " + (meal.f == null ? "—" : meal.f) + " В " + (meal.c == null ? "—" : meal.c);
+    const kcal = meal.kcal == null ? "без оцінки" : "≈ " + Math.round(meal.kcal) + " ккал" + macros + source;
+    const button = meal.saved ? "<small>У щоденнику</small>" : '<button type="button" data-action="mark-keep" data-id="' + meal.id + '">Записати</button>';
+    return "<article><b>" + esc(meal.name) + "</b><small>" + meal.grams + (meal.unit === "ml" ? " мл" : " г") + " · " + kcal + "</small>" + button + "</article>";
+  }).join("");
+  return '<div class="mark-bubble ' + line.role + '">' + photo + text + (cards ? '<div class="mark-cards">' + cards + "</div>" : "") + "</div>";
+}
+
+function markPaintAttach() {
+  const host = $("markAttach");
+  if (!host) return;
+  if (!markAttachment) { host.hidden = true; host.innerHTML = ""; return; }
+  host.hidden = false;
+  host.innerHTML = '<img alt="Прикріплене фото" src="' + markAttachment + '"><button type="button" id="markDetach">Прибрати фото</button>';
+  const detach = $("markDetach");
+  if (detach) detach.onclick = () => { markAttachment = ""; markPaintAttach(); };
 }
 
 function markPaint() {
-  const html = markLines.map(line => '<div class="mark-bubble ' + line.role + '">' + esc(line.text) + "</div>").join("");
+  const html = markLines.map(markBubble).join("");
   const markBox = $("markLog");
-  const snapBox = $("snapLog");
   if (markBox) {
-    markBox.innerHTML = html || '<div class="mark-bubble mark">Я Марк. Скажи «вечеря, борщ, половина тарілки» — запишу грами й калорії з бази, а не з повітря.</div>';
+    markBox.innerHTML = html || '<div class="mark-bubble mark"><p>' + esc(markScene().placeholder) + "</p></div>";
     markBox.scrollTop = markBox.scrollHeight;
   }
-  if (snapBox) {
-    snapBox.innerHTML = html || '<div class="mark-bubble mark">Я Марк. Сфотографуй тарілку або скажи «Вечеря, половина тарілки борщу». У щоденник запишу лише після кнопки «Записати».</div>';
-    snapBox.scrollTop = snapBox.scrollHeight;
-  }
-  const ideas = markSuggestions(markContext());
-  const host = $("markIdeas");
-  if (host) host.innerHTML = ideas.map(item => '<button type="button" data-action="mark-save-idea" data-id="' + item.id + '" data-slot="' + item.slot + '"><b>' + esc(item.title) + '</b><small>≈ ' + item.kcal + " ккал · " + item.note + "</small></button>").join("");
+  markPaintAttach();
 }
 
-function markOpen() {
-  const context = markContext();
-  openModal("МАРК", '<div class="mark-sheet"><div class="mark-log" id="markLog"></div><div class="mark-suggestions" id="markIdeas"></div><form class="mark-compose" id="markForm"><button class="mark-mic" type="button" id="markMic" aria-label="Сказати Марку">🎤</button><input name="text" maxlength="400" placeholder="Вечеря, половина тарілки…" autocomplete="off"><button class="mark-send" type="submit" aria-label="Надіслати">↗</button></form><p class="small muted">Голос і текст пишуться в щоденник як ручний запис. У модель, якщо вона увімкнена, іде лише ця фраза і короткий підсумок дня, не весь архів. ' + (context.left === null ? "Орієнтир калорій ще не порахований." : "Зараз з’їдено " + context.eaten + " ккал, лишається " + context.left + ".") + '</p><details class="mark-key"><summary>Ключ ChatGPT для відповідей Марка</summary><p class="small muted">Ключ лишається в цьому телефоні. Без нього Марк усе одно записує їжу за базою продуктів.</p><form id="markKeyForm"><input name="key" type="password" placeholder="sk-…" autocomplete="off"><button class="btn ghost full" type="submit">Зберегти ключ на пристрої</button></form></details></div>');
+function markOpen(options) {
+  const scene = markScene();
+  const modal = $("modal");
+  if (modal) {
+    modal.classList.remove("start-flow");
+    modal.classList.add("mark-chat-modal");
+  }
+  openModal("МАРК / " + scene.label, '<div class="mark-chat"><p class="mark-scene">' + esc(scene.hint) + '</p><div class="mark-log" id="markLog"></div><form class="mark-compose" id="markForm"><div class="mark-pending" id="markAttach" hidden></div><div class="mark-compose-row"><button class="mark-plus" id="markCam" type="button" aria-label="Прикріпити фото">+</button><input id="markFile" type="file" accept="image/*" hidden><button class="mark-plus" id="markMic" type="button" aria-label="Сказати">🎤</button><textarea id="markText" name="text" rows="1" maxlength="400" placeholder="' + esc(scene.placeholder) + '"></textarea><button class="mark-send" type="submit" aria-label="Надіслати">↑</button></div></form></div>');
   if (!markLines.length) markPush("mark", markLocalReply({ intent: "chat", offTopic: false, items: [] }, markContext(), []));
   markPaint();
   $("markForm").onsubmit = event => {
     event.preventDefault();
-    const text = new FormData(event.target).get("text");
-    if (!text || markBusy) return;
-    event.target.reset();
-    markBusy = true;
-    markHandle(String(text)).finally(() => { markBusy = false; });
+    const text = $("markText") ? $("markText").value : "";
+    markSend(text);
   };
   $("markMic").onclick = markListen;
-  const keyForm = $("markKeyForm");
-  if (keyForm) keyForm.onsubmit = event => {
-    event.preventDefault();
-    const key = new FormData(event.target).get("key");
-    if (location.port !== "14711") { toast("Ключ зберігається в застосунку на телефоні."); return; }
-    fetch("/mark/key", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ key: String(key || "") }) })
-      .then(response => response.json())
-      .then(data => toast(data && data.ok ? "Ключ збережено лише на цьому пристрої." : "Не вдалося зберегти ключ."))
-      .catch(() => toast("Не вдалося зберегти ключ."));
+  $("markCam").onclick = () => $("markFile").click();
+  $("markFile").onchange = async event => {
+    const file = event.target.files && event.target.files[0];
+    event.target.value = "";
+    if (!file) return;
+    const uri = await snapRead(file);
+    if (!uri) return;
+    markAttachment = uri;
+    markPaintAttach();
+    const field = $("markText");
+    if (field) field.focus();
   };
+  if (options && options.camera) {
+    const file = $("markFile");
+    if (file) file.click();
+  }
 }
 
 async function markHear(apply, button) {
@@ -551,6 +716,10 @@ function snapFromHits(hits, parsed, type) {
 }
 
 function snapOpen() {
+  markOpen({ camera: true });
+}
+
+function snapOpenLegacy() {
   modalData = { mode: "photo", photo: null };
   openModal("МАРК / СФОНТАЙ", '<div class="snap-sheet"><h2 class="modal-title">Марк порахує</h2><p class="modal-sub">Фото, голос або текст. У щоденник запис лягає лише після підтвердження.</p><label class="photo-zone" id="snapZone">' + (typeof icon === "function" ? icon("camera") : "") + '<strong>Їжа, кава чи етикетка</strong><small>Камера або галерея · фото лишається на телефоні</small><input id="plateFile" type="file" accept="image/*" hidden></label><div id="photoFeedback"></div><div id="snapDraft"></div><div class="mark-log" id="snapLog"></div><form class="mark-compose" id="snapForm"><button class="mark-mic" type="button" id="snapMic" aria-label="Сказати Марку">🎤</button><input name="text" maxlength="400" placeholder="Вечеря, половина тарілки, без сметани" autocomplete="off"><button class="mark-send" type="submit" aria-label="Надіслати">↗</button></form><p class="small muted">Голос і текст уточнюють оцінку. Калорії приблизні, це не зважування.</p></div>');
   snapPaintDraft();
@@ -727,7 +896,49 @@ actions["snap-type"] = button => {
   meal.type = button.dataset.type;
   snapPaintDraft();
 };
-actions.photo = snapOpen;
+actions.photo = () => markOpen({ camera: true });
+actions["mark-keep"] = button => {
+  const meal = markPending[button.dataset.id];
+  if (!meal || meal.saved) return;
+  if (!markSaveMeal(meal)) { toast("Не вдалося записати."); return; }
+  meal.saved = true;
+  markSaveChat();
+  toast("Записано: " + meal.name);
+  try { render(); } catch (error) {}
+  markPaint();
+};
+
+const markRender = render;
+render = function () {
+  markRender();
+  markEnsureDock();
+};
+
+function markEnsureDock() {
+  let dock = $("markDock");
+  if (!dock) {
+    document.body.insertAdjacentHTML("beforeend", '<button type="button" id="markDock" class="mark-dock" data-action="mark"></button>');
+    dock = $("markDock");
+  }
+  const scene = markScene();
+  dock.setAttribute("aria-label", "Марк. " + scene.hint);
+  dock.innerHTML = "<b>M</b>";
+  const modal = $("modal");
+  dock.hidden = !!(modal && modal.open && modal.classList.contains("mark-chat-modal"));
+}
+
+document.addEventListener("DOMContentLoaded", markLoadChat);
+markLoadChat();
+
+const markClose = closeModal;
+closeModal = function () {
+  const modal = $("modal");
+  if (modal) modal.classList.remove("mark-chat-modal");
+  markClose();
+  const dock = $("markDock");
+  if (dock) dock.hidden = false;
+};
+if ($("modal")) $("modal").addEventListener("close", () => { const dock = $("markDock"); if (dock) dock.hidden = false; });
 
 const snapFoodView = foodView;
 foodView = function () {

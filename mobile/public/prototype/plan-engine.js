@@ -499,11 +499,21 @@ const PlanEngine = (() => {
     const allergies = answers.food.allergies.filter(a => a !== "unsure");
     if (allergies.length) out.push("Алергія: " + allergies.map(a => (GROUPS[a] ? GROUPS[a].label : a).toLowerCase()).join(", ") + " — такі страви відкинуті до ранжування, не просто опущені нижче.");
     if (answers.food.allergies.includes("unsure")) out.push("Про алергени відомо не все — жодну страву не називаємо безпечною; дивись склад.");
-    if (energy && energy.ok) out.push(mealsWord + " їжі на ≈ " + energy.target + " ккал: " + food.names.map((n, i) => n.toLowerCase() + " ≈ " + Math.round(energy.target * layout.fractions[i])).join(", ") + ".");
+    const sexWord = answers.body.sex === "male" ? "Чоловіча стать вже в цифрі: обмін у спокої вищий, ніж у жіночій формулі. " : answers.body.sex === "female" ? "Жіноча стать вже в цифрі: обмін у спокої нижчий, ніж у чоловічій формулі. " : "";
+    if (energy && energy.ok) out.push(sexWord + mealsWord.charAt(0).toUpperCase() + mealsWord.slice(1) + " їжі на ≈ " + energy.target + " ккал: " + food.names.map((n, i) => n.toLowerCase() + " ≈ " + Math.round(energy.target * layout.fractions[i])).join(", ") + ".");
     else if (energy && energy.status === "care") out.push("Персональної цифри немає (" + energy.careReason + "): меню зібране на спокійні ≈ 1 800 ккал як приклад порцій, не як норма.");
     else out.push("Без віку, зросту, ваги й статі цифри немає: меню показує порції, а не норму.");
-    const slotNames = { breakfast: "сніданок", lunch: "обід", dinner: "вечерю", snack: "перекус" };
-    if (food.autoRelaxed && food.autoRelaxed.length) out.push("На " + food.autoRelaxed.map(s => slotNames[s]).join(" і ") + " з цими умовами в базі немає жодної звичної страви — поставили страви з інших категорій і кажемо про це прямо.");
+    const slotNames = { breakfast: "сніданок", lunch: "обід", dinner: "вечеря", snack: "перекус" };
+    if (food.autoRelaxed && food.autoRelaxed.length) {
+      const first = (food.days[0] && food.days[0].meals) || [];
+      const bits = food.autoRelaxed.map(slot => {
+        const meal = first.find(item => item.slot === slot);
+        const recipe = meal && typeof RECIPES !== "undefined" ? RECIPES.find(item => item.id === meal.id) : null;
+        const title = recipe ? recipe.title : "";
+        return title ? "на " + slotNames[slot] + " замість звичної страви стоїть «" + title + "»" : "на " + slotNames[slot] + " звичної страви не знайшлося";
+      });
+      out.push("Алергії й заборони прибрали звичні страви з полиці. " + bits.join("; ") + ". Це страва з іншої полиці, не помилка статі. Порція вже підігнана під денну цифру.");
+    }
     if (food.shortDays) out.push("Для цих умов у базі мало рецептів — план на " + food.shortDays + " дні. Нижче — що можна послабити.");
     return out.slice(0, 5);
   }
