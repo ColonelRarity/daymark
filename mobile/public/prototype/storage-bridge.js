@@ -171,7 +171,15 @@
       const response = await fetch(STORE_URL, { cache: "no-store" });
       if (!response.ok) return;
       const payload = await response.json();
-      if (payload && payload.store) noteRevision(payload.store);
+      if (!payload || !payload.store) return;
+      noteRevision(payload.store);
+      // The file already holds this revision number. Sending the same number again is refused
+      // forever, so the pending change moves one step ahead of the file after meals are merged.
+      if (bridge.dirty) {
+        try { if (typeof bridge.onStale === "function") bridge.onStale(payload.store); } catch (error) {}
+        revision += 1;
+        bridge.revision = revision;
+      }
     } catch (error) {}
   }
 
