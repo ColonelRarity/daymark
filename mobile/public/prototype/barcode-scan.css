@@ -1,0 +1,30 @@
+/* Barcode and QR scanner sheet. */
+#modal.scan-modal{width:min(100vw,520px);max-width:none}
+.scan-sheet{display:flex;flex-direction:column;gap:12px;padding:4px 16px 20px}
+.scan-sheet .modal-title{margin:0}
+.scan-sheet .modal-sub{margin:0}
+.scan-stage{position:relative;aspect-ratio:4/3;border-radius:22px;overflow:hidden;background:#17142b;display:flex;align-items:center;justify-content:center}
+.scan-stage[hidden]{display:none}
+.scan-stage video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .25s}
+.scan-stage.live video{opacity:1}
+.scan-idle{font-size:64px;color:#6f67a8}
+.scan-stage.live .scan-idle{display:none}
+.scan-frame{position:absolute;left:9%;right:9%;top:27%;bottom:27%;border-radius:16px;box-shadow:0 0 0 2000px rgba(12,10,28,.45);border:2px solid rgba(255,255,255,.9);display:none}
+.scan-stage.live .scan-frame{display:block}
+.scan-frame i{position:absolute;left:6%;right:6%;top:50%;height:2px;background:#d6f55b;box-shadow:0 0 12px #d6f55b;animation:scan-sweep 1.8s ease-in-out infinite}
+@keyframes scan-sweep{0%,100%{transform:translateY(-34px)}50%{transform:translateY(34px)}}
+@media (prefers-reduced-motion:reduce){.scan-frame i{animation:none}}
+.scan-note{margin:0;min-height:20px;font-size:14px;line-height:1.4;color:#4b4a5e}
+.scan-note.warn{color:#8a4b00;background:#fff3d6;border-radius:12px;padding:10px 12px}
+.scan-photo{display:flex;align-items:center;justify-content:center;cursor:pointer}
+.scan-manual{display:flex;align-items:flex-end;gap:10px}
+.scan-manual label{flex:1;display:flex;flex-direction:column;gap:6px;font-size:12px;font-weight:700;letter-spacing:.04em;color:#6a6880}
+.scan-manual input{font-size:18px;letter-spacing:.06em;padding:12px 14px;border-radius:14px;border:1.5px solid #dcd9ea;background:#fff;min-width:0;width:100%;box-sizing:border-box}
+.scan-manual .btn{white-space:nowrap}
+.scan-fine{margin:0;font-size:12px;line-height:1.45;color:#7a7890}
+.scan-missing{display:flex;flex-direction:column;gap:10px;padding:16px;border-radius:18px;background:#f4f1ff}
+.scan-missing b{font-size:17px}
+.scan-missing p{margin:0;font-size:14px;line-height:1.45;color:#4b4a5e}
+.diary-search .diary-scan{flex-shrink:0;width:40px;height:40px;border:0;border-radius:12px;background:#efeaff;display:flex;align-items:center;justify-content:center;padding:0}
+.diary-search .diary-scan svg{width:22px;height:22px;stroke:#4a32c8;fill:none;stroke-width:1.8}
+.scan-code-note{background:#eefbd0;border-radius:12px;padding:10px 12px}

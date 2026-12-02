@@ -33,7 +33,7 @@ function offFood(row) {
     category: FOOD_CATEGORIES[cat] ? cat : "other",
     unit: unit === "ml" ? "ml" : "g",
     basis: 100,
-    serving: serving || 100,
+    serving: serving >= 5 ? serving : 100,
     kcal, p, f, c,
     quality: "label-community",
     url: "https://world.openfoodfacts.org/product/" + code,

@@ -275,7 +275,7 @@ foodView = function () {
     + '<div class="diary-meals">' + DIARY_MEALS.map(([type, name, iconText]) => diaryMealSection(type, name, iconText)).join("") + '</div>'
     + (empty ? '<p class="diary-hint">Натисни ＋ біля прийому. Пошук відкриється одразу, кожен доданий продукт зберігається сам.</p>' : "")
     + diaryWaterPanel()
-    + '<div class="diary-links"><button data-view="recipes">🍳 Ідеї, що приготувати ↗</button><button data-action="photo">📷 Фото тарілки ↗</button><button data-action="label">▤ За етикеткою ↗</button></div>'
+    + '<div class="diary-links"><button data-view="recipes">🍳 Ідеї, що приготувати ↗</button><button data-action="photo">📷 Фото тарілки ↗</button><button data-action="scan">▥ Сканувати штрихкод ↗</button><button data-action="label">▤ За етикеткою ↗</button></div>'
     + (state.settings.fasting ? fastingCard() : "")
     + '<p class="note bottom-space">Орієнтир — не ліміт. Рух не додається до їжі автоматично; одна цифра дня вже враховує його там, де є підстава.</p>';
 };
@@ -485,7 +485,7 @@ function diaryPaintPortion() {
 function diaryPaint() {
   if (!diary.open) return;
   const head = '<div class="diary-sheet-head"><span class="tiny-cap">' + esc(fdate(diary.date, true)) + '</span><button class="diary-done" data-action="diary-done">Готово</button><div class="diary-type-row">' + DIARY_MEALS.map(([type, name]) => '<button class="' + (diary.type === type ? "on" : "") + '" data-action="diary-type" data-type="' + type + '">' + name + '</button>').join("") + '</div></div>';
-  const search = '<label class="diary-search"><span aria-hidden="true">' + icon("search") + '</span><input id="diarySearch" type="search" autocomplete="off" autocorrect="off" spellcheck="false" enterkeyhint="search" placeholder="Продукт, страва або напій…" aria-label="Пошук продукту" value="' + esc(diary.query) + '">' + (diary.query ? '<button type="button" data-action="diary-clear" aria-label="Очистити">×</button>' : "") + '</label>';
+  const search = '<label class="diary-search"><span aria-hidden="true">' + icon("search") + '</span><input id="diarySearch" type="search" autocomplete="off" autocorrect="off" spellcheck="false" enterkeyhint="search" placeholder="Продукт, страва або напій…" aria-label="Пошук продукту" value="' + esc(diary.query) + '">' + (diary.query ? '<button type="button" data-action="diary-clear" aria-label="Очистити">×</button>' : "") + '<button type="button" class="diary-scan" data-action="scan" aria-label="Сканувати штрихкод">' + icon("barcode") + '</button></label>';
   const body = diary.view === "card" ? diaryCard() : diary.view === "custom" ? diaryCustomForm() : (diary.query.trim() ? diaryResults() : diaryHome());
   const html = '<div class="diary-sheet-shell">' + head + (diary.view === "card" || diary.view === "custom" ? "" : search) + '<div class="diary-sheet-body" id="diaryBody">' + body + '</div></div>';
   openModal("ЩОДЕННИК / " + diaryName(diary.type).toUpperCase(), html);
@@ -530,7 +530,7 @@ function diaryPaintClear(input) {
 /* custom product, created from the search that found nothing */
 function diaryCustomForm() {
   const guess = diary.query.trim().slice(0, 140);
-  return '<div class="diary-card"><button class="diary-back" data-action="diary-back">← Назад до пошуку</button><h3>Свій продукт</h3><p class="diary-note">Цифри з етикетки або меню, на 100 г чи 100 мл. Невідоме лиши порожнім — ми не підставимо нуль.</p><form id="diaryCustom"><label class="form-label">Назва<input name="name" maxlength="140" required value="' + esc(guess) + '" placeholder="Продукт, страва або напій"></label><label class="form-label">Бренд або заклад<input name="brand" maxlength="80" placeholder="Необов’язково"></label><div class="form-pair"><label class="form-label">Одиниця<select name="unit"><option value="g">грами</option><option value="ml">мілілітри</option></select></label><label class="form-label">Звична порція<input name="serving" type="number" inputmode="decimal" min="0.1" max="10000" step="any" value="100" required></label></div><div class="form-pair"><label class="form-label">Ккал на 100<input name="kcal" type="number" inputmode="decimal" min="0" max="10000" step="any" required placeholder="з етикетки"></label><label class="form-label">Білки, г<input name="p" type="number" inputmode="decimal" min="0" max="100" step="any" placeholder="—"></label></div><div class="form-pair"><label class="form-label">Жири, г<input name="f" type="number" inputmode="decimal" min="0" max="100" step="any" placeholder="—"></label><label class="form-label">Вуглеводи, г<input name="c" type="number" inputmode="decimal" min="0" max="100" step="any" placeholder="—"></label></div><button class="btn blue full" type="submit">Зберегти і вказати порцію</button></form></div>';
+  return '<div class="diary-card"><button class="diary-back" data-action="diary-back">← Назад до пошуку</button><h3>Свій продукт</h3>' + (/^\d{8,14}$/.test(String(diary.barcode || "")) ? '<p class="diary-note scan-code-note">Штрихкод ' + esc(diary.barcode) + ' збережеться з продуктом: наступного разу сканер знайде його сам.</p>' : "") + '<p class="diary-note">Цифри з етикетки або меню, на 100 г чи 100 мл. Невідоме лиши порожнім — ми не підставимо нуль.</p><form id="diaryCustom"><label class="form-label">Назва<input name="name" maxlength="140" required value="' + esc(guess) + '" placeholder="Продукт, страва або напій"></label><label class="form-label">Бренд або заклад<input name="brand" maxlength="80" placeholder="Необов’язково"></label><div class="form-pair"><label class="form-label">Одиниця<select name="unit"><option value="g">грами</option><option value="ml">мілілітри</option></select></label><label class="form-label">Звична порція<input name="serving" type="number" inputmode="decimal" min="0.1" max="10000" step="any" value="100" required></label></div><div class="form-pair"><label class="form-label">Ккал на 100<input name="kcal" type="number" inputmode="decimal" min="0" max="10000" step="any" required placeholder="з етикетки"></label><label class="form-label">Білки, г<input name="p" type="number" inputmode="decimal" min="0" max="100" step="any" placeholder="—"></label></div><div class="form-pair"><label class="form-label">Жири, г<input name="f" type="number" inputmode="decimal" min="0" max="100" step="any" placeholder="—"></label><label class="form-label">Вуглеводи, г<input name="c" type="number" inputmode="decimal" min="0" max="100" step="any" placeholder="—"></label></div><button class="btn blue full" type="submit">Зберегти і вказати порцію</button></form></div>';
 }
 
 function diarySaveCustom(form) {
@@ -549,6 +549,8 @@ function diarySaveCustom(form) {
     toast(reason);
     return;
   }
+  if (/^\d{8,14}$/.test(String(diary.barcode || ""))) food.barcode = String(diary.barcode);
+  diary.barcode = "";
   state.customFoods.push(food);
   persist();
   diary.food = food;

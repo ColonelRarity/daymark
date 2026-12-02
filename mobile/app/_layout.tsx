@@ -41,7 +41,7 @@ export default function RootLayout() {
               onLoad: () => setContentReady(true),
               style: { border: "none", width: "100%", height: "100%", backgroundColor: theme.bg },
             })
-          : <WebView originWhitelist={["*"]} source={{ uri: nativePrototypeUri() }} style={styles.web} scalesPageToFit={false} contentInsetAdjustmentBehavior="never" setBuiltInZoomControls={false} setDisplayZoomControls={false} onLoadEnd={() => setContentReady(true)} onError={() => setContentReady(true)} onHttpError={() => setContentReady(true)} />}
+          : <WebView originWhitelist={["*"]} source={{ uri: nativePrototypeUri() }} style={styles.web} scalesPageToFit={false} allowsInlineMediaPlayback mediaPlaybackRequiresUserAction={false} mediaCapturePermissionGrantType="grant" contentInsetAdjustmentBehavior="never" setBuiltInZoomControls={false} setDisplayZoomControls={false} onLoadEnd={() => setContentReady(true)} onError={() => setContentReady(true)} onHttpError={() => setContentReady(true)} />}
       </View>
     </View>
   );
