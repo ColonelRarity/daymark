@@ -78,7 +78,8 @@ async function askModel(text, card, image, history) {
     headers: { "Authorization": "Bearer " + key, "Content-Type": "application/json" },
     body: JSON.stringify({
       model,
-      temperature: 0.4,
+      temperature: 0.3,
+      max_tokens: 900,
       response_format: { type: "json_object" },
       messages: [
         { role: "system", content: systemPrompt() },

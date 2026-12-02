@@ -56,3 +56,9 @@
 .snap-types button.on{background:#171a1c;color:#fff}
 .account-card{display:grid;gap:10px;margin-bottom:14px}
 .account-card .account-actions{display:flex;gap:8px;flex-wrap:wrap}
+
+.mark-status{margin:0 0 8px;padding:8px 12px;border-radius:12px;background:#fff3d6;color:#6b4a00;font-size:12.5px;line-height:1.35}
+.mark-status[hidden]{display:none}
+.mark-cards article.mark-workout{border-left:4px solid #5b3fe0}
+.mark-bubble p{white-space:normal}
+.mark-cards .mark-keep-all{width:100%;margin-top:6px;padding:11px 14px;border:0;border-radius:14px;background:#5b3fe0;color:#fff;font-weight:700;font-size:14px}
