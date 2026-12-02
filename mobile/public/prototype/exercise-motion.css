@@ -1,0 +1,32 @@
+/* The moving figure for one exercise. Colours follow the app: ink body, violet near limbs, lime for the part that works. */
+.mx-demo{position:relative;height:245px;border-radius:22px;overflow:hidden;background:radial-gradient(circle at 50% 22%,#f4ffd9 0%,#e6e9ff 58%,#cfc8f7 100%)}
+.mx-demo.compact{height:150px;border-radius:16px}
+.mx-demo svg{position:absolute;inset:0;width:100%;height:100%;display:block}
+.mx-ground{stroke:#3b356b;stroke-opacity:.22;stroke-width:1.2;stroke-linecap:round;fill:none}
+.mx-shadow{fill:#2b2550;opacity:.13}
+.mx-limb{fill:none;stroke:#5b3fe0;stroke-width:9.5;stroke-linecap:round;stroke-linejoin:round}
+.mx-limb.far{stroke:#a79be9;stroke-width:9}
+.mx-limb.work{stroke:#9ccb1f}
+.mx-limb.far.work{stroke:#c3df7a}
+.mx-foot{fill:none;stroke:#2b2550;stroke-width:6.5;stroke-linecap:round}
+.mx-foot.far{stroke:#7d77a6}
+.mx-torso{fill:none;stroke:#2b2550;stroke-width:16;stroke-linecap:round}
+.mx-torso.thin{stroke-width:9}
+.mx-torso.work{stroke:#6f9d10}
+.mx-head{fill:#2b2550}
+.mx-prop{fill:#ffffff;stroke:#3b356b;stroke-width:1.6;stroke-opacity:.55}
+.mx-prop.soft{fill:#ffffffa8;stroke-opacity:.25}
+.mx-prop.weight{fill:#3b356b;stroke:none}
+.mx-prop.pad{fill:#f29b6b;stroke:none}
+.mx-prop.ball{fill:#f6c25b;stroke:none}
+.mx-hub{fill:#fff}
+.mx-line{fill:none;stroke:#3b356b;stroke-width:2.4;stroke-linecap:round}
+.mx-line.bar{stroke-width:3.2}
+.mx-line.band{stroke:#e2559a;stroke-width:3}
+.mx-line.cable{stroke-width:1.6;stroke-dasharray:1 0}
+.mx-line.frame{stroke-width:4;stroke-opacity:.6}
+.mx-tag{position:absolute;left:10px;bottom:8px;padding:3px 7px;border-radius:7px;background:#ffffffc9;color:#32405a;font-size:10px;font-weight:700;letter-spacing:.02em}
+.show-model-wrap .mx-demo{height:220px}
+@media(max-width:500px){.mx-demo{height:220px}.mx-demo.compact{height:132px}}
+/* In the player the safety tip sits under the figure, never over it. */
+.show-model-wrap .show-model-tip{position:static;max-width:none;margin-top:8px;font-size:12px}
