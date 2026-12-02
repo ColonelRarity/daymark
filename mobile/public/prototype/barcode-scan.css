@@ -28,3 +28,9 @@
 .diary-search .diary-scan{flex-shrink:0;width:40px;height:40px;border:0;border-radius:12px;background:#efeaff;display:flex;align-items:center;justify-content:center;padding:0}
 .diary-search .diary-scan svg{width:22px;height:22px;stroke:#4a32c8;fill:none;stroke-width:1.8}
 .scan-code-note{background:#eefbd0;border-radius:12px;padding:10px 12px}
+
+/* Fourth quick tool on the day card and in the diary. */
+.studio-energy-actions{grid-template-columns:repeat(3,minmax(0,1fr))!important}
+.studio-energy-actions button:first-child{grid-column:1/-1}
+.studio-diary-tools{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+.studio-scan svg{fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round}

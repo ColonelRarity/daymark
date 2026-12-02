@@ -384,6 +384,13 @@ function startValidate() {
   const a = startDraft.answers;
   if (startDraft.step === 0 && a.body.sex !== "female" && a.body.sex !== "male") {
     toast("Обери жіночу або чоловічу стать, щоб іти далі.");
+    const field = document.querySelector('#modalBody [data-start-set^="body.sex"]');
+    if (field) {
+      const group = field.parentElement || field;
+      try { group.scrollIntoView({ block: "center", behavior: "smooth" }); } catch (error) { group.scrollIntoView(); }
+      group.classList.add("start-missing");
+      setTimeout(() => group.classList.remove("start-missing"), 2200);
+    }
     return false;
   }
   if (startDraft.step === 0 && validDate(a.goal.deadline) && a.goal.deadline <= today()) {

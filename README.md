@@ -28,7 +28,11 @@ npm run web
 ```bash
 npm test
 npm run test:concept
+node --test services/mark/agent.test.mjs
+cd mobile && npm run test:e2e
 ```
+
+Останній проходить живий застосунок у Chrome: старт, щоденник, сканер штрихкоду, Марк, тренування, перезапуск.
 
 ## Що всередині
 
@@ -41,7 +45,7 @@ npm run test:concept
 
 - Япіко, Пузата Хата та решта закладів України.
 - Повна продуктова база рівня пошуку в YAZIO чи FatSecret. Для неї потрібні відкриті джерела (Ciqual, USDA, Open Food Facts) і дозволені меню, а не чужа закрита база.
-- Обліковий запис, синхронізація, штрихкод, HealthKit, Health Connect.
+- Синхронізація між пристроями, HealthKit, Health Connect.
 - ШІ, підписка, публікація в App Store і Google Play, деплой.
 
 ШІ, ціна підписки і магазини — наступні кроки, не частина цього середовища.
