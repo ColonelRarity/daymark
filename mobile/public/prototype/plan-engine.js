@@ -83,7 +83,31 @@ const PlanEngine = (() => {
   }
   function noise(seed, salt) { return ((seedFrom(seed + ":" + salt) % 1000) / 1000); }
 
+  /* Sessions the person swapped by hand on the plan screen: weekday → program id. */
+  function normalizePicks(raw) {
+    const out = {};
+    if (!raw || typeof raw !== "object") return out;
+    for (const [day, id] of Object.entries(raw)) if (/^[0-6]$/.test(day) && typeof id === "string" && id) out[day] = id;
+    return out;
+  }
+
   /* Normalise answers into the shape the engine reads. Old startChoices (v1) are mapped too. */
+  /* Fitness level, 1 (never trained) to 9 (Olympic level). People who answered before the question
+     existed get a level from their gym experience. A gentle week steps one level down. */
+  const LEVELS = [1, 2, 3, 4, 5, 6, 7, 8, 9];
+  function moveLevel(raw) {
+    const move = (raw && raw.v === 2 && raw.move && typeof raw.move.level === "number" ? raw : normalizeAnswers(raw)).move;
+    if (!move.level) return move.gymExperience === "regular" ? 5 : move.gymExperience === "some" ? 4 : move.intensity === "easy" ? 1 : 3;
+    return move.intensity === "easy" ? Math.max(1, move.level - 1) : move.level;
+  }
+  /* Jumps and running load the joints: left out for a body mass index of 35 and above and from the age of 65. */
+  const IMPACT = /jump|burpee|jack|highknees|clappush|runwalk|mountain/;
+  function lowImpactOnly(answers) {
+    const age = Number(answers.body.age) || 0, height = Number(answers.body.height) || 0, weight = Number(answers.body.weight) || 0;
+    const bmi = height > 0 && weight > 0 ? weight / Math.pow(height / 100, 2) : 0;
+    return age >= 65 || bmi >= 35;
+  }
+
   function normalizeAnswers(raw) {
     const a = raw && typeof raw === "object" ? raw : {};
     if (a.v === 2) {
@@ -116,14 +140,16 @@ const PlanEngine = (() => {
           wants: ["yes", "light", "no"].includes(move.wants) ? move.wants : "yes",
           like: hasArray(move.like),
           dislike: hasArray(move.dislike),
-          gymExperience: ["none", "some", "regular"].includes(move.gymExperience) ? move.gymExperience : "none",
+          level: LEVELS.includes(Number(move.level)) ? Number(move.level) : 0,
+          gymExperience: LEVELS.includes(Number(move.level)) ? (Number(move.level) <= 2 ? "none" : Number(move.level) <= 4 ? "some" : "regular") : ["none", "some", "regular"].includes(move.gymExperience) ? move.gymExperience : "none",
           gear: hasArray(move.gear),
           days: [0, 1, 2, 3, 4, 5].includes(Number(move.days)) ? Number(move.days) : 2,
           minutes: [15, 20, 30, 45, 60].includes(Number(move.minutes)) ? Number(move.minutes) : 30,
           weekdays: hasArray(move.weekdays).map(Number).filter(d => d >= 0 && d <= 6),
           intensity: ["easy", "moderate", "hard"].includes(move.intensity) ? move.intensity : "moderate",
           limits: hasArray(move.limits),
-          limitsText: move.limitsText || ""
+          limitsText: move.limitsText || "",
+          picks: normalizePicks(move.picks)
         },
         health: { pregnancy: !!health.pregnancy, lactation: !!health.lactation, edHistory: !!health.edHistory, medical: !!health.medical, medication: !!health.medication, injury: !!health.injury, private: health.private !== false, skipped: !!health.skipped },
         meta: a.meta && typeof a.meta === "object" ? JSON.parse(JSON.stringify(a.meta)) : {}
@@ -350,14 +376,55 @@ const PlanEngine = (() => {
 
   /* ---------- movement ---------- */
 
+  const programIds = program => program.items.map(i => i[0]).join(" ");
+  /* Dance is cardio, not a walk, even when it starts and ends with a few easy steps. */
+  const isDance = program => /\bdance\b/.test(programIds(program));
+  const CLASSIC = /\b(pushup|kneepush|dips|airsquat|squat|lunge|plank|crunch|legraise|superman|mountain|burpee|jack|highknees|pullup|backsquat|benchpress|deadlift|ohp|warmup|wallsit|calf|lat|chest|seatedrow|seatedpress|legpress|cable|bulgarian|declinepush|jumpsquat|barrow|frontsquat|bardips|hangraise|pistol|boxjump|clappush|handstand)\b/g;
+  const SOFT_FOCUS = /сідниц|стегн/i;
+
   function programKind(program) {
-    if (program.goal === "cardio") { const ids = program.items.map(i => i[0]).join(" "); return (program.place === "outdoor" || program.place === "home") && !/run|cycle|bike|jump|hiit|interval|tread/i.test(ids) && /walk|sidewalk/.test(ids) ? "walk" : "cardio"; }
+    if (program.goal === "cardio") { const ids = programIds(program); return (program.place === "outdoor" || program.place === "home") && !/run|cycle|bike|jump|hiit|interval|tread|dance/i.test(ids) && /walk|sidewalk/.test(ids) ? "walk" : "cardio"; }
     if (program.goal === "start" || program.id === "reset") return "gentle";
     return "strength";
   }
 
   function programExerciseText(program) {
     return program.items.map(item => item[0] + " " + ((typeof TRAINING_EXERCISES !== "undefined" && TRAINING_EXERCISES[item[0]] && TRAINING_EXERCISES[item[0]].name) || "")).join(" | ");
+  }
+
+  /* What the session actually is, in words: the first tag on a plan card must describe the workout. */
+  function programFocus(program) {
+    const ids = programIds(program);
+    const kind = programKind(program);
+    if (isDance(program)) return /sidewalk/.test(ids) ? "кроки на місці й танці" : "танці під музику";
+    if (kind === "walk") return program.place === "outdoor" ? "ходьба надворі" : "ходьба на місці вдома";
+    if (kind === "cardio") {
+      if (/\btread/.test(ids)) return "доріжка";
+      if (/\bellip/.test(ids)) return "еліпс";
+      if (/rower|\brow\b/.test(ids)) return "гребний тренажер";
+      if (/\bstair/.test(ids)) return "сходовий тренажер";
+      if (/\bcycle/.test(ids) && program.place === "outdoor") return "велосипед";
+      if (/\bbike/.test(ids)) return "велотренажер";
+      if (/\b(run|runwalk|interval)\b/.test(ids)) return "біг із ходьбою";
+    }
+    const names = [];
+    for (const [id] of program.items) {
+      const ex = typeof TRAINING_EXERCISES !== "undefined" && TRAINING_EXERCISES[id];
+      if (!ex || id === "walk" || id === "warmup") continue;
+      const short = String(ex.short || ex.name).toLowerCase();
+      if (!names.includes(short)) names.push(short);
+      if (names.length === 3) break;
+    }
+    return names.length ? names.join(", ") : String(program.tag || "").toLowerCase();
+  }
+
+  /* Men get the traditional base (push-ups, squats, abs, plank) and no dance sessions. */
+  function sexFit(program, answers) {
+    if (answers.body.sex !== "male") return 0;
+    if (isDance(program)) return null;
+    let fit = Math.min(20, (programIds(program).match(CLASSIC) || []).length * 4);
+    if (SOFT_FOCUS.test(program.name)) fit -= 12;
+    return fit;
   }
 
   function moveReject(program, answers) {
@@ -375,6 +442,8 @@ const PlanEngine = (() => {
     const text = programExerciseText(program);
     for (const limit of move.limits) { const rule = LIMIT_RULES[limit]; if (rule && rule.avoid.test(text)) return { key: "limit:" + limit, why: rule.label.toLowerCase() + ": " + rule.note }; }
     if (answers.health.medical || answers.health.injury || move.intensity === "easy") { if (program.goal === "muscle" && program.minutes > 40) return { key: "intensity", why: "занадто щільно для початку" }; }
+    if (typeof programTier === "function" && programTier(program) > moveLevel(answers)) return { key: "level", why: "зарано для твоєї підготовки" };
+    if (lowImpactOnly(answers) && IMPACT.test(programIds(program))) return { key: "limit:impact", why: "без стрибків і бігу: бережемо суглоби" };
     return null;
   }
 
@@ -382,29 +451,64 @@ const PlanEngine = (() => {
     const move = answers.move;
     const chose = answers.body.sex === "male" ? "обрав" : "обрала";
     const wanted_ = answers.body.sex === "male" ? "хотів" : "хотіла";
-    let score = 0;
-    const reasons = [];
+    let score = sexFit(program, answers) || 0;
+    const fit = [];
+    const prefs = [];
     const kind = programKind(program);
     if (wanted === kind || (wanted === "strength" && kind === "gentle" && move.gymExperience === "none")) { score += 30; }
-    else if (wanted === "cardio" && kind === "walk") score += 22;
+    else if (wanted === "cardio" && kind === "walk") score += moveLevel(answers) >= 5 ? 6 : 22;
     else if (wanted === "walk" && kind === "cardio") score += 10;
     else score -= 25;
     const minutesCap = Math.round(move.minutes * (INTENSITY_MINUTES[move.intensity] || 1));
-    if (program.minutes <= minutesCap) { score += 10; reasons.push("вкладається у " + move.minutes + " хв"); }
+    if (program.minutes <= minutesCap) { score += 10; fit.push("вкладається у " + move.minutes + " хв"); }
     else score -= Math.min(30, (program.minutes - minutesCap) / 2);
-    if (program.level === "beginner" && (move.gymExperience === "none" || move.intensity === "easy")) { score += 8; reasons.push("підходить для початку"); }
+    const level = moveLevel(answers), tier = typeof programTier === "function" ? programTier(program) : 1;
+    /* a trained person gets the programmes nearest to their level, not the first ones that fit */
+    if (kind === "strength" || kind === "cardio") { score -= Math.max(0, level - tier - 1) * 6; if (level >= 5 && tier >= level - 1) fit.push("під твою підготовку"); }
+    if (program.level === "beginner" && (move.gymExperience === "none" || move.intensity === "easy")) { score += 8; fit.push("підходить для початку"); }
     if (program.level === "all" && move.gymExperience === "regular") score += 6;
     if (program.level === "beginner" && move.gymExperience === "regular" && move.intensity !== "easy") score -= 6;
-    if (program.gear !== "none") { reasons.push("з тим, що в тебе є: " + GEAR[program.gear].toLowerCase()); score += 4; }
-    if (program.place === "gym" && move.like.includes("gym")) { score += 6; reasons.push("ти " + chose + " зал"); }
-    if (program.place === "home" && move.like.includes("home")) { score += 6; reasons.push("вдома, як ти " + wanted_); }
-    if (kind === "walk" && move.like.includes("walk")) { score += 6; reasons.push("прогулянки — твій формат"); }
+    if (program.gear !== "none") { fit.push("з тим, що в тебе є: " + GEAR[program.gear].toLowerCase()); score += 4; }
+    if (program.place === "home" && kind === "strength" && move.like.includes("gym") && !move.like.includes("home") && move.gear.includes("machine")) score -= 18; // asked for the gym and has one
+    if (program.place === "gym" && move.like.includes("gym")) { score += 6; prefs.push("ти " + chose + " зал"); }
+    if (program.place === "home" && move.like.includes("home")) { score += 6; prefs.push("вдома, як ти " + wanted_); }
+    if (kind === "walk" && move.like.includes("walk")) { score += 6; prefs.push(program.place === "outdoor" ? "прогулянки — твій формат" : "ходьба — твій формат"); }
+    if (kind === "strength" && move.like.includes("strength")) prefs.push("силові — твій формат");
+    if (kind === "cardio" && move.like.includes("cardio")) prefs.push("кардіо — твій формат");
     if (kind === "walk" && program.place !== "outdoor" && !move.like.includes("home") && !move.like.includes("cardio")) score -= 80; // a walks-only week stays outdoors; a shorter walk beats a home routine
     score -= Math.abs(program.minutes - move.minutes) / 4;
     if (move.like.includes("mobility") && FORMATS.mobility.ids.includes(program.id)) score += 8;
     if (used.has(program.id)) score -= 40;
     score -= noise(seed, program.id) * 4;
-    return { score, reasons };
+    return { score, reasons: [programFocus(program)].concat(prefs, fit).filter(Boolean) };
+  }
+
+  function sessionFrom(program, reasons, weekday, startIso, answers, extra) {
+    const date = offset(startIso, (weekday - dt(startIso).getUTCDay() + 7) % 7);
+    const kind = programKind(program);
+    const kcal = typeof EnergyCalc !== "undefined" ? EnergyCalc.sessionKcal(Number(answers.body.weight) || 0, program.minutes, kind) : 0;
+    return Object.assign({ date, weekday, weekdayName: WEEKDAY_NAMES[weekday], id: program.id, name: program.name, minutes: program.minutes, kind, place: program.place, gear: program.gear, kcal, reasons: reasons.slice(0, 3), stopRule: "Біль, запаморочення чи різке погіршення самопочуття — зупинись. Це не «подолати себе»." }, extra || {});
+  }
+
+  /* Programs that fit the person's conditions, for swapping one session on the plan screen.
+     Grouped by kind; the ones already on other days are left out. */
+  const KIND_LABELS = { strength: "Силові", cardio: "Кардіо", walk: "Ходьба", gentle: "Легкий старт і розтяжка" };
+  function moveAlternatives(rawAnswers, sessions, weekday) {
+    const answers = normalizeAnswers(rawAnswers);
+    const current = (sessions || []).find(s => s.weekday === weekday);
+    const taken = new Set((sessions || []).filter(s => s.weekday !== weekday).map(s => s.id));
+    const pool = TRAINING_PLANS.filter(p => !moveReject(p, answers) && sexFit(p, answers) !== null && !taken.has(p.id) && (!current || p.id !== current.id));
+    const seed = "alt:" + weekday;
+    const groups = [];
+    for (const kind of ["strength", "cardio", "walk", "gentle"]) {
+      const options = pool.filter(p => programKind(p) === kind)
+        .map(p => Object.assign({ program: p }, moveScore(p, answers, kind, seed, new Set())))
+        .sort((a, b) => b.score - a.score).slice(0, 4)
+        .map(o => ({ id: o.program.id, name: o.program.name, minutes: o.program.minutes, place: o.program.place, gear: o.program.gear, focus: o.reasons[0] || "" }));
+      if (options.length) groups.push({ kind, label: KIND_LABELS[kind], options });
+    }
+    if (current) groups.sort((x, y) => (y.kind === current.kind) - (x.kind === current.kind));
+    return groups;
   }
 
   function buildMove(answers, energy, startIso) {
@@ -412,9 +516,9 @@ const PlanEngine = (() => {
     const health = answers.health;
     // Illness, medication and injury get the same caution as pregnancy: no prescribed sessions.
     const care = health.pregnancy || health.lactation || health.edHistory || health.medical || health.medication || health.injury || (energy && energy.status === "care");
-    const seed = String(seedFrom(JSON.stringify([answers.move, startIso, RULES_VERSION])));
+    const picks = move.picks || {};
+    const seed = String(seedFrom(JSON.stringify([Object.assign({}, answers.move, { picks: undefined }), startIso, RULES_VERSION])));
     const notes = [];
-    const startWeekday = dt(startIso).getUTCDay();
     const result = { sessions: [], restDays: [], steps: null, notes, days: 0, minutes: move.minutes, prescribed: false, relax: [] };
     if (move.wants === "no" || move.days === 0) {
       notes.push("Тренувань у плані немає — ти так обрала. Кроки й прогулянки можна додавати, коли зручно.");
@@ -439,11 +543,11 @@ const PlanEngine = (() => {
       else if (likesStrength && !likesCardio && !likesWalk) pattern.push("strength");
       else if (likesStrength) pattern.push(i % 3 === 2 ? (likesWalk && !likesCardio ? "walk" : "cardio") : "strength");
       else if (likesCardio) pattern.push(likesWalk && i % 2 === 1 ? "walk" : "cardio");
-      else pattern.push(i % 2 === 0 ? "strength" : "walk");
+      else pattern.push(i % 2 === 0 ? "strength" : moveLevel(answers) >= 5 ? "cardio" : "walk"); // a trained person gets real cardio between strength days, not a stroll
     }
     /* Two strength days in a row only when the person asked for five or set fixed adjacent weekdays. */
     const used = new Set();
-    const eligible = TRAINING_PLANS.filter(program => !moveReject(program, answers));
+    const eligible = TRAINING_PLANS.filter(program => !moveReject(program, answers) && sexFit(program, answers) !== null);
     if (!eligible.length) {
       notes.push("З цими обмеженнями й обладнанням жодна програма не підійшла. Послаб одну умову — або почнемо з прогулянок.");
       result.relax = relaxMoveOptions(answers);
@@ -454,11 +558,15 @@ const PlanEngine = (() => {
       const scored = eligible.map(program => Object.assign({ program }, moveScore(program, answers, wanted, seed, used))).sort((a, b) => b.score - a.score);
       const chosen = scored[0];
       used.add(chosen.program.id);
-      const daysAhead = (weekday - startWeekday + 7) % 7;
-      const date = offset(startIso, daysAhead);
-      const kind = programKind(chosen.program);
-      const kcal = typeof EnergyCalc !== "undefined" ? EnergyCalc.sessionKcal(Number(answers.body.weight) || 0, chosen.program.minutes, kind) : 0;
-      result.sessions.push({ date, weekday, weekdayName: WEEKDAY_NAMES[weekday], id: chosen.program.id, name: chosen.program.name, minutes: chosen.program.minutes, kind, place: chosen.program.place, gear: chosen.program.gear, kcal, reasons: chosen.reasons.slice(0, 3), stopRule: "Біль, запаморочення чи різке погіршення самопочуття — зупинись. Це не «подолати себе»." });
+      result.sessions.push(sessionFrom(chosen.program, chosen.reasons, weekday, startIso, answers));
+    });
+    /* A session swapped by hand replaces only its own day, as long as it still fits the conditions
+       and is not already on another day. The rest of the week stays as it was. */
+    result.sessions = result.sessions.map(session => {
+      const program = eligible.find(p => p.id === picks[session.weekday]);
+      if (!program || program.id === session.id || result.sessions.some(other => other.id === program.id)) return session;
+      const male = answers.body.sex === "male";
+      return sessionFrom(program, [programFocus(program), (male ? "обрав" : "обрала") + " сам" + (male ? "" : "а")], session.weekday, startIso, answers, { picked: true });
     });
     result.sessions.sort((a, b) => a.date < b.date ? -1 : 1);
     result.restDays = [0, 1, 2, 3, 4, 5, 6].filter(d => !weekdays.includes(d));
@@ -476,7 +584,7 @@ const PlanEngine = (() => {
     const counts = {};
     for (const program of TRAINING_PLANS) { const reject = moveReject(program, answers); if (reject) counts[reject.key] = (counts[reject.key] || 0) + 1; }
     for (const [key, restores] of Object.entries(counts)) options.push({ key, restores, label: key === "gear" ? "дозволити програми з іншим інвентарем" : key === "place" ? "дозволити інше місце" : key === "format" ? "дозволити інший формат" : key.startsWith("limit:") ? "обмеження лишаються — це не послаблюємо" : "м’якші програми" });
-    return options.filter(option => !option.key.startsWith("limit:")).sort((a, b) => b.restores - a.restores);
+    return options.filter(option => !option.key.startsWith("limit:") && option.key !== "level").sort((a, b) => b.restores - a.restores);
   }
 
   /* ---------- reasons in plain words ---------- */
@@ -575,7 +683,7 @@ const PlanEngine = (() => {
     return problems;
   }
 
-  return { RULES_VERSION, LAYOUT, layoutKey, layoutFor, pickMeal, GROUPS, ALLERGENS, FORMATS, GEAR, LIMIT_RULES, WEEKDAY_NAMES, normalizeAnswers, purposeOf, energyInput, build, buildFood, buildMove, relaxOptions, relaxLabel, foodReject, moveReject, check, seedFrom };
+  return { RULES_VERSION, LAYOUT, layoutKey, layoutFor, pickMeal, GROUPS, ALLERGENS, FORMATS, GEAR, LIMIT_RULES, WEEKDAY_NAMES, normalizeAnswers, moveLevel, LEVELS, purposeOf, energyInput, build, buildFood, buildMove, relaxOptions, relaxLabel, foodReject, moveReject, check, seedFrom, programKind, programFocus, moveAlternatives };
 })();
 
 if (typeof module !== "undefined" && module.exports) module.exports = { PlanEngine };

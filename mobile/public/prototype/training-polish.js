@@ -44,9 +44,9 @@ function workoutSoundCue(){
  else if(r.phase==='rest')words='Час перепочити. Віднови дихання. Натисни далі, коли будеш готова або готовий.';
  else if(r.phase==='cooldown')words='Фінальний етап. Поступово сповільни рух і віднови дихання.';
  if(!words)return;
- window.speechSynthesis.cancel();const utterance=new SpeechSynthesisUtterance(words);
- utterance.lang='uk-UA';utterance.rate=.92;utterance.volume=1;
- const ukrainian=window.speechSynthesis.getVoices().find(v=>v.lang.toLowerCase().startsWith('uk'));if(ukrainian)utterance.voice=ukrainian;
+ window.speechSynthesis.cancel();const utterance=new SpeechSynthesisUtterance(typeof tr==='function'?tr(words):words);
+ utterance.lang=appLocale();utterance.rate=.92;utterance.volume=1;
+ const ukrainian=window.speechSynthesis.getVoices().find(v=>v.lang.toLowerCase().startsWith(appLocale().slice(0,2)));if(ukrainian)utterance.voice=ukrainian;
  utterance.onstart=()=>{if(workoutSound.master&&workoutSound.playing)workoutSound.master.gain.setTargetAtTime(workoutSound.volume*.4,workoutSound.context.currentTime,.1);};
  const restore=()=>{if(workoutSound.master&&workoutSound.context&&workoutSound.playing)workoutSound.master.gain.setTargetAtTime(workoutSound.volume,workoutSound.context.currentTime,.1);if(workoutSound.utterance===utterance)workoutSound.utterance=null;};
  utterance.onend=restore;utterance.onerror=restore;workoutSound.utterance=utterance;

@@ -2646,7 +2646,7 @@ SPEC CHECKSUMS:
   ExpoLinearGradient: 0a669599d57e1421c4718d59eed8c96fe02c1467
   ExpoLinking: 0937be9faa1580dee244062cc4c5a77732dc2c4d
   ExpoLogBox: 624d64042d73abe0dc230a24b1a9f835adb2cec9
-  ExpoModulesCore: dbdb9e8be359ec0a19e2bf1c5e66795aee9686be
+  ExpoModulesCore: 907389e27321f02e17d2289b38d758f3e3f0e70e
   ExpoModulesJSI: d9f7f7a1625c1a29cb116a6c264f1752230d4783
   ExpoModulesWorklets: 208e6112a0467df1cc21530e280d650a3adf6261
   ExpoModulesWorkletsAdapter: 74a84fa619c35a99c6444317fa62111dcf46f695

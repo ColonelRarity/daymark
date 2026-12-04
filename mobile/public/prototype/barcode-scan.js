@@ -82,29 +82,43 @@ function scanOnlineFood(code, row) {
     review: "Дані етикетки зі спільноти Open Food Facts. Звір свою упаковку: склад і рецептура можуть змінитися."
   };
   food.emoji = typeof foodEmoji === "function" ? foodEmoji(food) : "🍽";
-  return food;
+  if (row.estimated) food.review = "В Open Food Facts для цього товару немає калорій, тож їх пораховано з білків, жирів і вуглеводів. Звір із пачкою.";
+  return typeof offCheck === "function" && !row.estimated ? offCheck(food) : food;
 }
 
 async function scanFetchOnline(code) {
   const controller = typeof AbortController === "function" ? new AbortController() : null;
   const timer = setTimeout(() => { if (controller) controller.abort(); }, 7000);
   try {
-    const response = await fetch("https://world.openfoodfacts.org/api/v2/product/" + encodeURIComponent(code) + ".json?fields=product_name,product_name_uk,product_name_en,brands,nutriments,serving_quantity,quantity", { signal: controller ? controller.signal : undefined });
+    const response = await fetch("https://world.openfoodfacts.org/api/v2/product/" + encodeURIComponent(code) + ".json?fields=product_name,product_name_uk,product_name_ru,product_name_en,generic_name,brands,nutriments,serving_quantity,quantity", { signal: controller ? controller.signal : undefined });
     if (!response.ok) return null;
     const data = await response.json();
     const product = data && data.status === 1 && data.product;
     if (!product) return null;
     const nutrients = product.nutriments || {};
-    let kcal = Number(nutrients["energy-kcal_100g"]);
-    if (!Number.isFinite(kcal) && Number.isFinite(Number(nutrients["energy_100g"]))) kcal = Number(nutrients["energy_100g"]) / 4.184;
-    const name = product.product_name_uk || product.product_name || product.product_name_en || "";
-    if (!name || !Number.isFinite(kcal)) return null;
+    const value = key => { const n = Number(nutrients[key]); return nutrients[key] !== "" && nutrients[key] != null && Number.isFinite(n) ? n : NaN; };
+    const serving = Number(product.serving_quantity);
+    /* Per 100 g first; a label typed only per serving is scaled to 100 g. */
+    const per100 = key => {
+      const direct = value(key + "_100g");
+      if (Number.isFinite(direct)) return direct;
+      const portion = value(key + "_serving");
+      return Number.isFinite(portion) && serving >= 5 ? portion / serving * 100 : NaN;
+    };
+    let kcal = per100("energy-kcal");
+    if (!Number.isFinite(kcal) && Number.isFinite(per100("energy"))) kcal = per100("energy") / 4.184;
+    const p = per100("proteins"), f = per100("fat"), c = per100("carbohydrates");
+    let estimated = false;
+    if (!Number.isFinite(kcal) && [p, f, c].every(Number.isFinite) && p + f + c > 0) { kcal = 4 * p + 9 * f + 4 * c; estimated = true; }
+    const name = String(product.product_name_uk || product.product_name || product.product_name_ru || product.product_name_en || product.generic_name || "").trim();
+    if (!name || !Number.isFinite(kcal)) return name ? { bare: true, name: name.slice(0, 140) } : null;
     return scanOnlineFood(code, {
       name: name,
       brand: String(product.brands || "").split(",")[0].trim(),
-      kcal: kcal, p: nutrients.proteins_100g, f: nutrients.fat_100g, c: nutrients.carbohydrates_100g,
+      kcal: kcal, p: p, f: f, c: c,
       serving: product.serving_quantity,
-      unit: /\b(ml|мл|l|л)\b/i.test(String(product.quantity || "")) ? "ml" : "g"
+      estimated: estimated,
+      unit: /(^|[\s\d])(ml|мл|l|л|cl)\b|(^|[\s\d])(мл|л)(?![а-яіїєґ])/i.test(String(product.quantity || "")) ? "ml" : "g"
     });
   } catch (error) {
     return null;
@@ -126,11 +140,13 @@ async function scanLookup(code) {
   const cached = scanCacheLoad().find(row => row && variants.includes(row.barcode));
   if (cached) { const food = scanOnlineFood(cached.barcode, cached); scanFoods.set(food.id, food); return { food: food, where: "cache" }; }
   if (typeof navigator !== "undefined" && navigator.onLine === false) return { food: null, offline: true };
+  let bare = "";
   for (const variant of variants) {
     const food = await scanFetchOnline(variant);
+    if (food && food.bare) { bare = bare || food.name; continue; }
     if (food) { scanFoods.set(food.id, food); scanCacheSave(food); return { food: food, where: "online" }; }
   }
-  return { food: null, offline: false };
+  return { food: null, offline: false, name: bare };
 }
 
 const scanBaseFoodById = foodById;
@@ -302,7 +318,7 @@ async function scanGot(text) {
   if (!scan.open) return true;
   if (result.food) { scanUse(result.food); return true; }
   scanStopCamera();
-  scanMissing(code, result.offline);
+  scanMissing(code, result.offline, result.name);
   return true;
 }
 
@@ -315,16 +331,16 @@ function scanUse(food) {
   diary.item = null;
   diary.view = "card";
   diaryPaint();
-  toast("Знайшов: " + food.name);
+  toast(food.suspect ? "Знайшов: " + food.name + ". Цифри в базі сумнівні, звір із пачкою." : "Знайшов: " + food.name);
 }
 
-function scanMissing(code, offline) {
+function scanMissing(code, offline, name) {
   const body = $("scanResult");
   const stage = $("scanStage");
   if (stage) stage.hidden = true;
   if (!body) return;
   body.hidden = false;
-  body.innerHTML = '<div class="scan-missing"><b>' + (offline ? "Немає мережі" : "Цього товару ще немає в базі") + "</b><p>Код " + esc(code) + ". " + (offline ? "У базі в телефоні його немає, а без інтернету ширшу базу не спитати." : "Його немає ні в базі телефона, ні в Open Food Facts.") + ' Можна внести цифри з етикетки один раз, і продукт лишиться у твоїх.</p><button class="btn blue full" data-action="scan-label" data-code="' + esc(code) + '">Внести з етикетки</button><button class="btn ghost full" data-action="scan">Сканувати інший код</button></div>';
+  body.innerHTML = '<div class="scan-missing"><b>' + (offline ? "Немає мережі" : name ? "Товар знайшовся, але без калорій" : "Цього товару ще немає в базі") + "</b><p>Код " + esc(code) + ". " + (offline ? "У базі в телефоні його немає, а без інтернету ширшу базу не спитати." : name ? "В Open Food Facts це «" + esc(name) + "», але калорії туди ще ніхто не вніс." : "Його немає ні в базі телефона, ні в Open Food Facts.") + ' Можна внести цифри з етикетки один раз, і продукт лишиться у твоїх.</p><button class="btn blue full" data-action="scan-label" data-code="' + esc(code) + '" data-name="' + esc(name || "") + '">Внести з етикетки</button><button class="btn ghost full" data-action="scan">Сканувати інший код</button></div>';
   scanSay("");
 }
 
@@ -356,7 +372,7 @@ function scanOpen() {
     + '<div id="scanResult" hidden></div>'
     + '<label class="btn blue full scan-photo">Сфотографувати код<input id="scanFile" type="file" accept="image/*" capture="environment" hidden></label>'
     + '<form class="scan-manual" id="scanForm"><label>Або цифри під смужками<input id="scanDigits" inputmode="numeric" pattern="[0-9 ]*" maxlength="18" autocomplete="off" placeholder="4820000000000"></label><button class="btn ghost" type="submit">Знайти</button></form>'
-    + '<p class="scan-fine">База в телефоні: 250 000 товарів, працює без мережі. Якщо товару там немає, питаю Open Food Facts лише за номером коду.</p></div>');
+    + '<p class="scan-fine">База в телефоні: ' + (typeof OFF_PACK_COUNT === "number" ? num(OFF_PACK_COUNT) : "250 000") + ' товарів, працює без мережі. Якщо товару там немає, питаю Open Food Facts лише за номером коду.</p></div>');
   $("scanFile").onchange = event => { const file = event.target.files && event.target.files[0]; event.target.value = ""; if (file) scanFromFile(file); };
   $("scanForm").onsubmit = async event => {
     event.preventDefault();
@@ -378,6 +394,8 @@ actions["scan-label"] = button => {
     diary.view = "custom";
     diary.barcode = code;
     diaryPaint();
+    const nameField = button.dataset.name && document.querySelector('#modalBody input[name="name"]');
+    if (nameField && !nameField.value) nameField.value = button.dataset.name;
     return;
   }
   mealModal("label");

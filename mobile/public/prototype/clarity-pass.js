@@ -1,6 +1,6 @@
 /* DAYMARK clarity pass: a direct goal, a few chosen actions, the full catalog on demand. */
 VIEW_NAMES.supports='Мої кроки';
-if(state.demo&&state.goals[0]?.title==='Сильніша версія себе'){state.goals[0].title='Підтримувати форму';persist();}
+
 const clarityToastBase=toast;
 toast=function(message,...args){return clarityToastBase(message==='Твої опори тепер під твій ритм. Календар збережено.'?'Мої кроки збережено. Календар на місці.':message,...args);};
 const clarityReadoutBase=supportReadout;

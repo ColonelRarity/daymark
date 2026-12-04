@@ -1,0 +1,2479 @@
+МакКріспі Кремі Барбекю|McCrispy Creamy BBQ
+МакКріспі Кремі Барбекю Делюкс|McCrispy Creamy BBQ Deluxe
+Тейсті Джуніор|Tasty Junior
+Біг Тейсті Сингл|Big Tasty Single
+Дабл Біг Тейсті|Double Big Tasty
+Біг Мак®|Big Poppy seeds®
+Гамбургер|Hamburger
+Чізбургер|Cheeseburger
+Дабл Чізбургер|Double Cheeseburger
+МакЧікен|McChicken
+Філе-о-фіш®|Filet-O-Fish®
+Роял Чізбургер|Royal Cheeseburger
+Дабл Роял Чізбургер|Double Royal Cheeseburger
+Чізбургер з беконом|Cheeseburger with bacon
+Чікен Джуніор|Chicken Junior
+МакТост® із сиром|McToast® with cheese
+Чікен рол|Chicken roll
+Кремі Барбекю Чікен Рол|Creamy BBQ Chicken Roll
+Фіш Рол|Fish Roll
+Снек Рол|Snack Roll
+Рол з креветками|Roll with shrimp
+Чікен МакНагетс® 4шт|Chicken McNuggets® 4pcs
+Чікен МакНагетс 6шт|Chicken McNuggets 6pcs
+Чікен МакНагетс 9шт|Chicken McNuggets 9pcs
+Курячі Стріпси, 3 штуки|Chicken Strips, 3 pcs
+Курячі Стріпси, 6 штук|Chicken Strips, 6 pcs
+Курячі Стріпси, 12 штук|Chicken Strips, 12 pcs
+Стріпси Чікен Бокс|Strips Chicken Box
+Біг Чікен салат|Big Chicken salad
+Мікс салат|Mix salad
+Картопля Фрі велика|Large fries
+Картопля Фрі середня|Medium fries
+Картопля Фрі маленька|Small fries
+МакШейкер Фрі зі смаком Сиру та Трюфеля|McShaker Fries flavoured with Cheese and Truffle
+МакШейкер Фрі зі смаком Рамен|McShaker Fries flavoured with Ramen
+Каша вівсяна (без наповнювачів)|Oat porridge (without fillings)
+Креветки 3 шт.|Shrimp 3 pcs.
+Креветки 5 шт.|Shrimp 5 pcs.
+Моніка Марінара соус|Monica Marinara sauce
+Соус Хабанеро|Sauce Habanero
+Соус із сиром Дорблю|Sauce with cheese Dor Blue
+Соус кисло-солодкий|Sweet and sour sauce
+Соус Барбекю|Sauce BBQ
+Кетчуп|Ketchup
+Майонез|Mayonnaise
+Соус Гірчичний|Mustard sauce
+Соус Карі|Sauce Curry
+Соус сирний|Cheese sauce
+Соус журавлиновий|Cranberry sauce
+Салатна заправка "1000 Островів"|Salad dressing "1000 Islands"
+Оливкова олія|Olive oil
+МакПопс Шалено-ягідний|Wild berry mcPops
+Шейк Грімас|Shake Grimace
+Мафін Крем-Солона карамель|Muffin Salted cream caramel
+МакПиріг® яблучний|McPie® apple
+Дубайський шоколадний мінідонат|Dubai chocolate mini donut
+Морозиво ріжок|Ice cream cone
+МакСанді® шоколадне|McSundae® chocolate
+МакСанді® карамельне|McSundae® caramel
+МакСанді® полуничне|McSundae® strawberry
+МакСанді® шоколадне у вафельному стаканчику|McSundae® chocolate in waffle cup
+МакСанді® карамельне у вафельному стаканчику|McSundae® caramel in waffle cup
+МакСанді® полуничне у вафельному стаканчику|McSundae® strawberry in waffle cup
+МакФлурі® КІТКАТ шоколадний|McFlurry® Chocolate kitKat
+МакФлурі® КІТКАТ карамельний|McFlurry® Caramel kitKat
+МакФлурі® КІТКАТ полуничний|McFlurry® Strawberry kitKat
+МакФлурі® Попкорн-Карамель|McFlurry® Caramel popcorn
+МАКШЕЙК® Шоколад|McShake® Chocolate
+МАКШЕЙК® Ваніль|McShake® Vanilla
+МАКШЕЙК® Полуниця|McShake® Strawberry
+МакПиріг® вишневий|McPie® cherry
+Круасан мигдалевий|Almond croissant
+Круасан з крем-какао|Croissant with cocoa cream
+МакФіз манго|McFizz mango
+МакФіз сакура|McFizz Sakura
+Кока-Кола® мала|Coca-Cola® small
+Кока-Кола® середня|Coca-Cola® medium
+Кока-Кола® велика|Coca-Cola® large
+Фанта® мала|Fanta® small
+Фанта® середня|Fanta® medium
+Фанта® велика|Fanta® large
+Спрайт® малий|Sprite® small
+Спрайт® середній|Sprite® medium
+Спрайт® великий|Sprite® large
+Апельсиновий сік маленький|Orange juice small
+Апельсиновий сік великий|Orange juice large
+Сік «Галіція» яблучно-грушевий|Juice «Galicia» apple and pear
+Какао маленьке|Small cocoa
+Какао класік|Cocoa Classic
+Чай чорний|Black tea
+Чай зелений|Green tea
+Айс Американо|Ice Americano
+Айс Лате|Ice Latte
+Лате Смажений Маршмелоу|Fried latte Marshmallow
+Капучино Смажений Маршмелоу|Fried cappuccino Marshmallow
+Кава "Еспресо"|Coffee "Espresso"
+Кава подвійне еспресо|Double coffee espresso
+Кава "Американо" маленька|Coffee "Americano" small
+Кава "Американо" класік|Coffee "Americano" Classic
+Кава "Американо з молоком" маленька|Coffee "Americano with milk" small
+Кава "Американо з молоком" класік|Coffee "Americano with milk" Classic
+Кава "Лате" маленька|Coffee "Latte" small
+Кава "Лате" класік|Coffee "Latte" Classic
+Кава "Капучино" маленька|Coffee "Cappuccino" small
+Кава "Капучино" класік|Coffee "Cappuccino" Classic
+Кава "Флет Вайт"|Coffee "Flat White"
+Мокко класік|Mocha Classic
+Тост 2 сира|Toast 2 raw
+Тауер бургер|Tower burger
+Тауер бургер гострий|Tower spicy burger
+Дабл чізбургер|Double cheeseburger
+Шефбургер|Chefburger
+Шефбургер гострий|Spicy chefburger
+Грандер оригінальний|Original grander
+Грандер гострий|Spicy grander
+Стріт біт дог|Street beat dog
+Стріт біт дог гострий|Street beat spicy dog
+Бао-бургер|Bao burger
+Бао-бургер гострий|Spicy bao burger
+Дабл чікен беконовий|Double bacon chicken
+Дабл чікен беконовий гострий|Double bacon spicy chicken
+Боксмайстер|Boxmaster
+Боксмайстер гострий|Spicy boxmaster
+Ай-твістер|ITwister
+Твістер|Twister
+Твістер гострий|Spicy twister
+Шаурма стріт біт|Shawarma street beat
+Шаурма стріт біт гостра|Shawarma street spicy beat
+Сніданковий бургер|Breakfast Burger
+Сніданковий бургер гостри|Breakfast Burger spicy
+Сніданковий бургер l|Breakfast Burger l
+Сніданковий бургер l гострий|Breakfast Burger l spicy
+Сніданковий твістер|Breakfast Twister
+Сніданковий твістер гострий|Spicy breakfast Twister
+Тост з яйцем|Toast with egg
+Даблхешбургер з яйцем|Double Hash Burger with egg
+Млинці з полуницею|Pancakes with strawberries
+Сирники|Syrnyky
+Каша вівсяна (без наповнювача)|Oat porridge (without filling)
+Каша вівсяна (без наповнювача) з молоком|Oat porridge (without filling) with milk
+Каша вівсяна (без наповнювача) на банановому|Oat porridge (without filling) with banana
+Картопляники зі сметанковим соусом|Potato patties with sour cream sauce
+Сніданковий бургер+картопля фрі стандартна|Breakfast Burger+standard fries
+Сніданковий бургер гострий+картопля фрі стандартна|Spicy breakfast Burger+standard fries
+Сніданковий бургер l+картопля фрі стандартна|Breakfast Burger l+standard fries
+Сніданковий бургер l гострий+картопля фрі стандартна|Breakfast Burger l spicy+standard fries
+Сніданковий твістер+картопля фрі стандартна|Breakfast Twister+standard fries
+Сніданковий твістер гострий+картопля фрі стандартна|Spicy breakfast Twister+standard fries
+Бао-бургер+картопля фрі стандартна|Bao burger+standard fries
+Бао-бургер гострий+картопля фрі стандартна|Spicy bao burger+standard fries
+Додатковий сир|Extra cheese
+Додаткові огірки|Extra cucumbers
+Додатковий бекон|Extra bacon
+Суха цибуля|Dry onion
+Додаткове філе оригінальне|Extra fillet original
+Додаткове філе гостре|Extra fillet spicy
+Додаткова гомілка оригінальна|Extra drumstick original
+Додаткове крильце|Extra wing
+Додатковий стріпс оригінальний|Extra strips original
+Додатковий стріпс гострий|Extra strips spicy
+1 нагетс|1 nuggets
+Соус теріякі з кунжутом|Sauce teriyaki with sesame
+Соус теріякі|Sauce teriyaki
+Насіння кунжуту|Seeds sesame
+Соус часниковий|Garlic sauce
+2 стріпса веджі|2 strips veggie
+Веджі бургер|Veggie burger
+Веджі твістер|Veggie Twister
+Салат з веджі стріпсами|Salad with veggie strips
+Рисбокс веджі|Ricebox veggie
+Веджі бургер+картопля фрі стандартна|Veggie burger+standard fries
+Веджі твістер+картопля фрі стандартна|Veggie Twister+standard fries
+Ай-твістер+картопля фрі мала|ITwister+small fries
+Чізбургер і картопля фрі мала|Cheeseburger and small fries
+Тауер бургер+картопля фрі стандартна|Tower burger+standard fries
+Тауер бургер гострий+картопля фрі стандартна|Tower spicy burger+standard fries
+Дабл чізбургер і картопля фрі стандартна|Double cheeseburger and standard fries
+Шефбургер+картопля фрі стандартна|Chefburger+standard fries
+Шефбургер гострий+картопля фрі стандартна|Spicy chefburger+standard fries
+Грандер оригінальний +картопля фрі стандартна|Original grander +standard fries
+Грандер гострий+картопля фрі стандартна|Spicy grander+standard fries
+Боксмайстер+картопля фрі стандартна|Boxmaster+standard fries
+Боксмайстер гострий+картопля фрі стандартна|Spicy boxmaster+standard fries
+Твістер+картопля фрі стандартна|Twister+standard fries
+Твістер гострий+картопля фрі стандартна|Spicy twister+standard fries
+3 нiжки +картопля фрі|3 legs +fries
+5 стріпсів оригінальних+картопля фрі|5 strips original+fries
+5 стріпсів гострих+картопля фрі|5 strips spicy+fries
+5 гострих крилець+картопля фрі|5 spicy wings+fries
+9 нагетсів+картопля фрі|9 nuggets+fries
+Сандерс бакет|Sanders bucket
+Стріт біт дог+картопля фрі стандартна|Street beat dog+standard fries
+Стріт біт дог гострий+картопля фрі стандартна|Street beat spicy dog+standard fries
+Шаурма стріт біт+картопля фрі стандартна|Shawarma street beat+standard fries
+Шаурма стріт біт гостра+картопля фрі стандартна|Shawarma street spicy beat+standard fries
+Світ-чілі бакет з ніжками+картопля фрі стандартна|Sweet chili bucket with legs+standard fries
+Орандж бакет з ніжками+картопля фрі стандартна|Orange bucket with legs+standard fries
+Світ чілі бакет з крилами+картопля фрі стандартна|Sweet chili bucket with wings+standard fries
+Орандж бакет з крилами+картопля фрі стандартна|Orange bucket with wings+standard fries
+Світ чілі бакет з оригінальними стріпсами+картопля фрі стандартна|Sweet chili bucket with original strips+standard fries
+Орандж бакет з оригінальними стріпсами+картопля фрі стандартна|Orange bucket with original strips+standard fries
+Світ чілі бакет з гострими стріпсами+картопля фрі стандартна|Sweet chili bucket with spicy strips+standard fries
+Орандж бакет з гострими стріпсами+картопля фрі стандартна|Orange bucket with spicy strips+standard fries
+1 нiжка|1 leg
+2 нiжки|2 legs
+3 нiжки|3 legs
+4 нiжки|4 legs
+2 ніжки теріякі|2 legs teriyaki
+3 гострі крильця|3 spicy wings
+5 гострих крилець|5 spicy wings
+8 гострих крилець|8 spicy wings
+3 стріпси оригінальні|3 original strips
+5 стріпсів оригінальних|5 strips original
+8 стріпсів оригінальних|8 strips original
+3 стріпси оригінальні теріякі|3 original strips teriyaki
+5 стріпсів оригінальних теріякі|5 strips original teriyaki
+3 стріпси гострі|3 spicy strips
+5 стріпсів гострих|5 strips spicy
+8 стріпсів гострих|8 strips spicy
+6 нагетсів|6 nuggets
+9 нагетсів|9 nuggets
+20 нагетсів|20 nuggets
+Соло бакет оригінальний|Solo original bucket
+Соло бакет гострий|Solo spicy bucket
+Зірковий соло бакет оригінальний|Star solo original bucket
+Зірковий соло бакет гострий|Star solo spicy bucket
+Соло бакет стріпс|Solo bucket strips
+Дует бакет|Duo bucket
+Дует бакет гострий|Duo spicy bucket
+Бакет 8 ніжок|Bucket 8 legs
+Хот бакет 14 крил|Hot bucket 14 wings
+Хот бакет 24 крила|Hot bucket 24 wings
+Френдс бакет оригінальний|Friends original bucket
+Френдс бакет гострий|Friends spicy bucket
+Френдс бакет на 4|Friends bucket on 4
+Френдс бакет на 4 гострий|Friends bucket on 4 spicy
+Сікрет бокс 1|Secret box 1
+Сікрет бокс 2|Secret box 2
+Сікрет бокс 3|Secret box 3
+Сікрет бокс 4|Secret box 4
+Сікрет бокс 5|Secret box 5
+Сікрет бокс 6|Secret box 6
+Сікрет бокс 7|Secret box 7
+Сікрет бокс 8|Secret box 8
+Сікрет бокс 9|Secret box 9
+Сікрет бокс 10|Secret box 10
+Сікрет бокс 11|Secret box 11
+Сікрет бокс 12|Secret box 12
+Продуктовий набір "легендарний секретний бокс 1"|Grocery set "legendary secret box 1"
+Продуктовий набір "легендарний секретний бокс 2"|Grocery set "legendary secret box 2"
+Продуктовий набір "легендарний секретний бокс 3"|Grocery set "legendary secret box 3"
+Світ-чілі бакет з ніжками|Sweet chili bucket with legs
+Орандж бакет з ніжками|Orange bucket with legs
+Світ чілі бакет з крилами|Sweet chili bucket with wings
+Орандж бакет з крилами|Orange bucket with wings
+Світ чілі бакет з оригінальними стріпсами|Sweet chili bucket with original strips
+Орандж бакет з оригінальними стріпсами|Orange bucket with original strips
+Світ чілі бакет з гострими стріпсами|Sweet chili bucket with spicy strips
+Орандж бакет з гострими стріпсами|Orange bucket with spicy strips
+Максі бакет оригінальний|Maxi original bucket
+Максі бакет гострий|Maxi spicy bucket
+Чікен тріо бакет оригінальний|Chicken trio original bucket
+Чікен тріо бакет гострий|Chicken trio spicy bucket
+Бакет коломия|Bucket Kolomyia
+Карпопляник|Potato pie
+Картопля фрі мала|Small fries
+Картопля фрі стандартна|Standard fries
+Кріспі картопляний снек|Potato crispy snack
+Твістер фрі|Twister fries
+Бакет картоплі фрі|Bucket potato fries
+Кукурудза|Corn
+Рис з овочами|Rice with vegetables
+Снек-кап фрі|Snack cup fries
+Стріт біт шейк фрі|Street beat shake fries
+Стріт біт шейк спін|Street beat shake spin
+Чайна фрі|Tea fries
+Київська котлета з пюре|Kyiv patty with purée
+Світ-чілі китайський рис з оригінальною куркою|Chinese sweet chili rice with original chicken
+Світ-чілі китайський рис з гострою куркою|Chinese sweet chili rice with spicy chicken
+Орандж китайський рис з оригінальною куркою|Chinese orange rice with original chicken
+Орандж китайський рис з гострою куркою|Chinese orange rice with spicy chicken
+Ланч-бокс: бургер і фрі мала|Lunch box: burger and small fries
+Боксмайтер гострий ланчбокс|Spicy boxmaster lunch box
+Твістер оригінальний ланчбокс|Original twister lunch box
+(бургер+фрі мала)|(burger+small fries)
+Міньйон бургер ланчбокс|Mignon burger lunch box
+2 стріпси оригінальні|2 original strips
+2 стріпси гострі|2 spicy strips
+4 нагетси|4 nuggets
+Чуроси з топінгом|Churros with topping
+Сиииррні вершкові кульки|Creamy cheesy balls
+Сиииррні пікантні трикутники|Spicy cheesy triangles
+Мак&чіз біт|Poppy seeds&cheese beat
+Плацинда чіз біт|Placinta cheese beat
+Чікен салат|Chicken salad
+Салат коул слоу|Salad cole slaw
+Сметанковий соус|Sour cream sauce
+Барбекю соус|BBQ sauce
+Карі соус|Curry sauce
+Кисло- солодкий соус|Sour- sweet sauce
+Кетчуп томатний|Tomato ketchup
+Майонез провансаль|Mayonnaise Provençal
+Гірчичний соус|Mustard sauce
+Сирний соус|Cheese sauce
+Теріякі з кунжутом|Teriyaki with sesame
+Кунжутний соус|Sesame sauce
+1000 островів|1000 islands
+Соус американський|American sauce
+Соус стакан вері гострий|Sauce cup spicy very
+Соус стакан світ чілі|Sauce cup sweet chili
+Соус стакан сичуанський|Sauce sichuan cup
+Пепсі- кола рефіл 0,4 л|Pepsi- cola refill 0,4 l
+Мірінда рефіл 0,4 л|Mirinda refill 0,4 l
+Севен ап рефіл 0,4 л|Seven Up refill 0,4 l
+Пепсі нуль цукру рефіл 0,4 л|Pepsi zero sugar refill 0,4 l
+Мінеральна вода "карпатська джерельна" газована|Mineral water "Carpathian spring" sparkling
+Пепсі пляшка|Pepsi bottle
+Мірінда зеро пляшка|Mirinda Zero bottle
+Севен ап зеро пляшка|Seven Up Zero bottle
+Вишневий нектар|Cherry nectar
+Мультивітамін нектар|Multivitamin nectar
+Холодний лате попкорн|Cold latte popcorn
+Пепсі з сиропом попкорн|Pepsi with syrup popcorn
+Пепсі нуль цукру з сиропом попкорн|Pepsi zero sugar with syrup popcorn
+Стріт чері біт|Street cherry beat
+Лимонад ківі|Lemonade kiwi
+Лимонад грейпфрут|Lemonade grapefruit
+Бабл ті|Bubble tea
+Міньйон лимонад|Mignon lemonade
+Сироп попкорн|Syrup popcorn
+Додаткове пюре ківі|Extra purée kiwi
+Додаткове пюре грейпфрут|Extra purée grapefruit
+Айс-лате рубіновий шоколад|Ruby iced latte chocolate
+Пиво карлсберг|Beer Carlsberg
+Пиво "кроненбург 1664 бланк"|Beer "Kronenbourg 1664 blanc"
+Пиво "львівське різдвяне"|Beer "Christmas lvivske"
+Сидр "сомерсбі"|Cider "Somersby"
+Пиво карлсберг з|Beer Carlsberg with
+Пиво "кроненбург бланк 1664 бланк" з|Beer "Kronenbourg blanc 1664 blanc" with
+Пиво "львівське різдвяне" з|Beer "Christmas lvivske" with
+Пиво «Правда», львівський індіан пейл ель|Beer «Pravda», Lviv Indian pale ale
+Пиво «Правда», львівський пільзнер|Beer «Pravda», Lviv Pilsner
+Пиво «Правда», львівський стаут|Beer «Pravda», Lviv stout
+Кава американо мала|Coffee Small americano
+Кава американо стандартна|Coffee Standard americano
+Кава американо з молоком мала|Coffee Americano with small milk
+Кава американо з молоком стандартна|Coffee Americano with standard milk
+Кава американо на банановому молоці мала|Coffee Americano with banana small milk
+Американо з банановим молоком, стандартна|Americano with banana milk, standard
+Кава капучино мала|Coffee small cappuccino
+Кава капучнино стандартна|Coffee standard cappuccino
+Кава капучино велика|Coffee large cappuccino
+Кава капучино на банановому молоці мала|Coffee cappuccino with banana small milk
+Кава капучнино на банановому молоці стандартна|Coffee cappuccino with banana standard milk
+Кава капучино на банановому молоці велика|Coffee cappuccino with banana large milk
+Кава лате мала|Coffee small latte
+Кава лате стандартна|Coffee standard latte
+Кава лате велика|Coffee large latte
+Кава лате на банановому молоці мала|Coffee latte with banana small milk
+Кава лате на банановому молоці стандартна|Coffee latte with banana standard milk
+Кава лате на банановому молоці велика|Coffee latte with banana large milk
+Гаряче молоко|Hot milk
+Стакан молока 0,3|Cup milk 0,3
+Чай чорний бергамот-ваніль|Black tea bergamot-vanilla
+Чай зелений з манго|Green tea with mango
+Чай лісові ягоди|Forest tea berries
+Кава капучино стандартна зі смаком лісового горіха|Coffee standard cappuccino flavoured with hazelnut
+Кава капучино велика зі смаком лісового горіха|Coffee large cappuccino flavoured with hazelnut
+Кава лате стандартна зі смаком лісового горіха|Coffee standard latte flavoured with hazelnut
+Кава лате велика зі смаком лісового горіха|Coffee large latte flavoured with hazelnut
+Ірландська кава капучино стандарт|Irish coffee cappuccino standard
+Ірландська кава капучино велика|Irish coffee large cappuccino
+Ірландська кава лате стандарт|Irish coffee latte standard
+Ірландська кава лате велика|Irish coffee large latte
+Пиріжок з вишнею|Pie with cherry
+Пиріжок малина крем сир|Pie raspberry cream cheese
+Шоколадом|Chocolate
+Міні донат на освіту ягідний|Mini donut on berry education
+Міні донат на освіту з білим шоколадом|Mini donut on education with white chocolate
+Рол смородина і пармезан|Roll currant and Parmesan
+Мафін вишня-шоколад|Muffin cherry-chocolate
+Мафін лісова ягода|Forest muffin berry
+Міні-чізкейк лісова ягода|Forest mini cheesecake berry
+Смажене молоко|Fried milk
+Молочний коктейль мілкшейк полуниця|Milkshake milkshake strawberry
+Молочний коктейль мілкшейк шоколад-горіх|Milkshake milkshake chocolate-nut
+Молочний коктейль мілкшейк молочний|Milkshake milk milkshake
+Молочний коктейль полуниця|Milkshake strawberry
+Кранч шейк шоколадий|Crunch shake chocolate
+Кранч шейк полуничний|Crunch strawberry shake
+Кранч шейк молочний|Crunch milk shake
+Кранч шейк шоколадий спешл|Crunch shake chocolate special
+Кранч шейк полуничний спешл|Crunch strawberry shake special
+Кранч шейк молочний спешл|Crunch milk shake special
+Чуроси з морозивом та полуничним топінгом|Churros with ice cream and strawberry topping
+Чуроси з морозивом та шоколадним топінгом|Churros with ice cream and chocolate topping
+Чуроси з морозивом та карамельним топінгом|Churros with ice cream and caramel topping
+Морозиво кріспі кранч полуниця|Ice cream Crispy crunch strawberry
+Морозиво кріспі кранч шоколад|Ice cream Crispy crunch chocolate
+Морозиво кріспі кранч карамель|Ice cream Crispy crunch caramel
+Морозиво кріспі кранч малина|Ice cream Crispy crunch raspberry
+Морозиво з топінгом полуниця|Ice cream with topping strawberry
+Морозиво з шоколадним топінгом|Ice cream with chocolate topping
+Морозиво з топінгом карамель|Ice cream with topping caramel
+Морозиво пряне печиво шоколадне|Spiced ice cream chocolate cookies
+Морозиво пряне печиво карамельне|Spiced ice cream caramel cookies
+Морозиво пряне печиво полуничне|Spiced ice cream strawberry cookies
+Морозиво пряне печиво|Spiced ice cream cookies
+Міньйон морозиво|Mignon ice cream
+Морозиво "рiжок"|Ice cream "cone"
+Додатковий топінг малина|Extra topping raspberry
+Додатковий топінг полуниця|Extra topping strawberry
+Додатковий топінг шоколад|Extra topping chocolate
+Додатковий топінг карамель|Extra topping caramel
+Додатковий топінг вишневий|Extra topping cherry
+Додатковий банановий сироп|Extra banana syrup
+Додаткова бананова посипка|Extra banana sprinkles
+Крихти печива "спекулос"|Crumbs cookies "speculoos"
+Лайон кульки|Lion balls
+Каліфорнія з вугрем в кунжуті|California with eel in sesame
+Каліфорнія з креветкою в кунжуті|California with shrimp in sesame
+Суші нігірі з вугрем, 2 шт.|Sushi nigiri with eel, 2 pcs.
+Круасан з лососем та авокадо|Croissant with salmon and avocado
+Круасан з індичкою по-італійськи|Croissant with turkey Italian-style
+З прошуто, моцарелою та в'яленими томатами|With prosciutto, mozzarella and sun-dried tomatoes
+З лососем та каперсами|With salmon and capers
+Круасан з креветкою та пармезаном|Croissant with shrimp and Parmesan
+З креветкою по-азійськи|With shrimp Asian-style
+Чизбургер|Cheeseburger
+Дабл Чизбургер|Double Cheeseburger
+Курка Теріякі|Chicken Teriyaki
+Галицький|Galician
+З тунцем|With tuna
+Королівський|Royal
+Львівський|Lviv
+Філадельфія з лососем|Philadelphia with salmon
+Філадельфія з баликом|Philadelphia with balyk
+Цезар з куркою|Caesar with chicken
+Круасан Гірос|Croissant Gyros
+Круасан барбекю зі свининою і сиром|Croissant BBQ with pork and cheese
+Круасан гриль з баликом|Croissant grill with balyk
+Круасан гриль Цезар з куркою|Croissant grill Caesar with chicken
+Гриль з тунцем|Grill with tuna
+Гриль з баликом та сиром|Grill with balyk and cheese
+Гриль з куркою та сиром|Grill with chicken and cheese
+Круасан Штрудель з яблуком|Croissant Strudel with apple
+З кремом маскарпоне та лохиною|With cream mascarpone and blueberries
+Фісташковий|Pistachio
+З шоколадно-горіховою пастою|With chocolate nut paste
+З шоколадом та бананом|With chocolate and banana
+Малинова насолода|Raspberry delight
+З шоколадом|With chocolate
+Сирники з сметаною та малиновим джемом|Syrnyky with sour cream and raspberry jam
+Еклер Вишня-шоколад|Eclair Cherry-chocolate
+Еклер Груша-дорблю|Eclair Pear-Dor Blue
+Еклер Дубайський|Dubai eclair
+Еклер Солона карамель|Salted eclair caramel
+Еклер Фісташка-малина|Eclair Pistachio-raspberry
+Курячий бульйон|Chicken broth
+Майонез "Європейський", 72% жиру|Mayonnaise "European", 72% fat
+Хліб «Тост» світлий|Bread «Toast» light
+Шоколад молочний|Milk chocolate
+Гірчиця «Французька»|Mustard «French»
+Майонез 67%|Mayonnaise 67%
+Сметана, 20% жиру|Sour cream, 20% fat
+Соус стерилізований Український Кетча Руна|Sterilised ukrainian sauce Ketcha Runa
+Вершки "Яготинські" ультрапастеризовані, 10% жиру|Cream "Yahotynski" UHT, 10% fat
+Печиво затяжне Марія цільнозернова|Hard cookies Wholegrain maria
+Йогурт "Білий по-грецьки" густий, 8.0% жиру|Yogurt "White Greek-style" thick, 8.0% fat
+Масло солодковершкове екстра, 82% жиру|Sweet cream butter extra, 82% fat
+Кетчуп Лагідний|Mild ketchup
+Кефір 2.5% «Карпатський»|Kefir 2.5% «Carpathian»
+Печиво Марія класична|Cookies Classic maria
+оболоньська лим апель 1л|Obolonska lem orange 1l
+Ультрапастеризовані Вершки 15%|UHT Cream 15%
+Квас хлібний "Квас Тарас Білий", напій бродіння пастеризований, газований|Bread kvass "Kvass White taras", drink pasteurised fermentation, sparkling
+Гірчиця "Американська", лагідна негостра|Mustard "American", mild mild
+Батон молочно-шоколадний з подрібненим арахісом та арахісовим кремом Roshen|Milk chocolate loaf with chopped peanuts and peanut cream Roshen
+Напій безалкогольний сильногазований соковий Яблуко|Non-alcoholic highly sparkling juice drink Apple
+Сушки П'ятачок|Sushki Piatachok
+Вафлі зі смаком горіха|Waffles flavoured with nut
+Продукт харчовий для спеціальних медичних цілей|Food product for special medical purposes
+Тунець подрібнений у власному соку, консерви рибні стерилізовані|Shredded tuna in its own juice, fish sterilised canned
+Крекер "Хрумики макові"|Cracker "Poppy seed khrumyky"
+Молочно-шоколадний батон з мигдалем та кокосовою начинкою|Milk chocolate loaf with almonds and coconut filling
+Крем-сир 60% Філадельфія|Cream cheese 60% Philadelphia
+Шоколад молочний «Лакомка» з арахісом, арахісовою начинкою та карамеллю|Milk chocolate «Lakomka» with peanuts, peanut filling and caramel
+Яєчня|Fried eggs
+Гратен|Gratin
+Огірки свіжі (30 г.)|Fresh cucumbers (30 g.)
+Печериці смажені (50 г)|Fried champignons (50 g)
+Помідори свіжі (50 г.)|Fresh tomatoes (50 g.)
+Котлета київська (міні)|Kyiv patty (mini)
+Салатний мікс (30 г.)|Salad mix (30 g.)
+Сніданок Англійський|English breakfast
+Лосось слабосолений порційний|Lightly salted portioned salmon
+Сніданок київський з картоплею запеченою, скремблом та салатним міксом|Kyiv breakfast with potatoes baked, scrambled eggs and salad mix
+Сніданок київський з картопляним пюре, скремблом та салатним міксом|Kyiv breakfast with potato purée, scrambled eggs and salad mix
+Борщ по-домашньому з м'ясом|Borscht home-style with meat
+Борщ по-домашньому з м'ясом велика порція|Borscht home-style with meat large serving
+Солянка м'ясна (без бульйону)|Meat solyanka (without broth)
+Солянка м'ясна велика порція (без бульйону)|Meat solyanka large serving (without broth)
+Бульйон курячий з перепелиним яйцем|Chicken broth with quail egg
+Бульйон курячий з перепелиним яйцем велика порція|Chicken broth with quail egg large serving
+Паста Болоньєзе|Pasta Bolognese
+Биточок з курки в сирі|Meat patty of chicken in cheese
+Котлета домашня|Homemade patty
+Котлета куряча по-домашньому|Chicken patty home-style
+Стейк курячий-гриль|Grilled chicken steak
+Котлета парова з індички|Steamed patty of turkey
+Торт зі шпинату (КР)|Cake of spinach (KR)
+Пиріг з куркою та грибами|Pie with chicken and mushrooms
+Котлета рибна парова класична|Fish steamed classic patty
+Курка з овочами в соусі Теріяки|Chicken with vegetables in sauce Teriyaki
+Гречаник з м'ясом|Buckwheat patty with meat
+Відбивна зі свинини в сирній паніровці|Chop of pork in cheese breading
+Гречка|Buckwheat
+Картопля запечена|Baked potato
+Картопляне пюре по-домашньому|Mashed potatoes home-style
+Овочі бланшовані|Blanched vegetables
+Рагу овочеве з грибами|Vegetable stew with mushrooms
+Картопля молода (порц)|Young potato (serv)
+Салат із помідорів та огірків|Salad of tomatoes and cucumbers
+Салат із помідорів та огірків велика порція|Salad of tomatoes and cucumbers large serving
+Салат-фреш Грецький (Люкс)|Greek fresh salad (Lux)
+Салат з капусти та огірків|Salad of cabbage and cucumbers
+Салат з капусти та огірків велика порція|Salad of cabbage and cucumbers large serving
+Салат з крабовими паличками|Salad with crab sticks
+Салат з крабовими паличками велика порція|Salad with crab sticks large serving
+Салат з буряка велика порція (КР)|Salad of beetroot large serving (KR)
+Салат з буряка (КР)|Salad of beetroot (KR)
+Салат з редису зі сметаною|Salad of radish with sour cream
+Салат з редису зі сметаною велика порція|Salad of radish with sour cream large serving
+Салат з фетою, буряком та шпинатом велика порція (КР)|Salad with feta, beetroot and spinach large serving (KR)
+Салат з фетою, буряком та шпинатом (КР)|Salad with feta, beetroot and spinach (KR)
+Салат-фреш Цезар з куркою|Fresh salad Caesar with chicken
+Вареники з вишнями класичні|Varenyky with classic cherries
+Вареники з картоплею|Varenyky with potatoes
+Налисники з вишнями|Crepes with cherries
+Пельмені столичні з куркою|Pelmeni Stolychni with chicken
+Налисники з полуницею та м`ятою|Crepes with strawberries and mint
+Вареники з яловичиною та куркою|Varenyky with beef and chicken
+Пиріг лимонний|Lemon pie
+Торт Сирковий|Curd cake
+Торт Вафельний|Waffle cake
+Торт Горіховий|Nut cake
+Торт з еклерами|Cake with eclairs
+Торт Наполеон домашній|Cake Homemade napoleon
+Штрудель з вишнями (КР)|Strudel with cherries (KR)
+Штрудель яблучний|Apple strudel
+Торт Мангове суфле|Mango cake soufflé
+Торт Наполеон домашній цілий|Cake Homemade whole napoleon
+Торт Сирковий цілий|Curd whole cake
+Пряник Пузатий зайка|Potbelly gingerbread Zaika
+Печиво Безе кокосове|Cookies Coconut meringue
+Тістечко Картопля|Pastry Potato
+Торт Малиново-сирковий|Raspberry curd cake
+Торт Еклер з полуницею|Cake Eclair with strawberries
+Торт Еклер з полуницею цілий|Cake Eclair with whole strawberries
+Торт Мангове суфле цілий|Mango cake whole soufflé
+Торт Горіховий цілий|Nut whole cake
+Торт Чізкейк фірмовий цілий|Cake Signature whole cheesecake
+Торт Чізкейк фірмовий|Cake Signature cheesecake
+Мед фасований|Packaged honey
+Молоко згущене (порц.)|Condensed milk (serv.)
+Сало з часником|Salo with garlic
+Соус гірчично-лимонний|Mustard-lemon sauce
+Соус з кінзою|Sauce with cilantro
+Соус тар-тар|Sauce tartar
+Кетчуп фасований|Packaged ketchup
+Багет міні|Baguette mini
+Пампушки (КР)|Garlic buns (KR)
+Пиріжок з м'ясом (КР)|Pie with meat (KR)
+Пиріжок з капустою|Pie with cabbage
+Хліб порційний (батон)|Portioned bread (loaf)
+Булочка українська|Ukrainian bun
+Булочка фірмова|Signature bun
+Булочка гречана|Buckwheat bun
+Пиріжок з яйцем та зеленою цибулею|Pie with egg and green onion
+Компот Вітамінка 0,5 л (пляшка)|Compote Vitaminka 0,5 l (bottle)
+Лимонад класичний 0,5 л (пляшка)|Classic lemonade 0,5 l (bottle)
+Напій енергетичний класичний Red Bull|Energy classic drink Red Bull
+Узвар із сухофруктів 0,5 л (пляшка)|Uzvar of dried fruit 0,5 l (bottle)
+Напій Pepsi чорний|Drink Pepsi black
+Напій Mirinda Апельсин|Drink Mirinda Orange
+Напій 7UP|Drink 7UP
+Мінеральна вода 0,5 л сильногазована|Mineral water 0,5 highly sparkling l
+Мінеральна вода 0,5 л негазована|Mineral water 0,5 still l
+Сік Агуня 0,2 л Яблуко|Juice Agunia 0,2 l Apple
+Сік Агуня 0,2 л Мультифрукт|Juice Agunia 0,2 l Multifruit
+Чай Ліптон Холодний чорний персик|Tea Cold black lipton peach
+Чай Ліптон Холодний чорний лимон|Tea Cold black lipton lemon
+Чай Ліптон Холодний зелений|Tea Cold green lipton
+Напій Pepsi без цукру 0,33 л|Drink Pepsi without sugar 0,33 l
+Напій 7UP 0,33 л ж/б|Drink 7UP 0,33 l can/b
+Напій Mirinda 0,33 л ж/б|Drink Mirinda 0,33 l can/b
+Напій Айран|Drink Ayran
+Напій енергетичний Red Bull жовтий|Energy drink Red Bull yellow
+Напій Комбуча гранат ж/б|Drink Kombucha pomegranate can/b
+Напій Комбуча класична ж/б|Drink Classic kombucha can/b
+Напій Комбуча яблуко та груша ж/б|Drink Kombucha apple and pear can/b
+Напій Айран безлактозний|Drink Lactose-free ayran
+Смузі манго|Smoothie mango
+Смузі полуниця|Smoothie strawberry
+Смузі тропічний|Tropical smoothie
+Смузі шпинат|Smoothie spinach
+Напій Pepsi класичний 0,33 л|Drink Pepsi classic 0,33 l
+Сирники заморожені|Frozen syrnyky
+Котлети курячі парові заморожені|Chicken steamed frozen patties
+Котлети рибні парові з лососем заморожені|Fish steamed patties with frozen salmon
+Вареники з вишнями заморожені|Varenyky with frozen cherries
+Пельмені домашні заморожені|Homemade frozen pelmeni
+Вареники з сиром та малиною заморожені|Varenyky with cheese and frozen raspberries
+Сирники з шоколадом заморожені|Syrnyky with frozen chocolate
+Вареники з капустою заморожені|Varenyky with frozen cabbage
+Пельмені столичні з куркою заморожені|Pelmeni Stolychni with frozen chicken
+Зрази картопляні з грибами обсмажені заморожені|Potato zrazy with fried frozen mushrooms
+Бендерики з індичкою та грибами обсмажені заморожені|Benderyky with turkey and fried frozen mushrooms
+Печиво з сиром до пива|Cookies with cheese for beer
+Сухарики з часничком|Croutons with garlic
+Сухарики сметана з зеленню|Croutons sour cream with greens
+Серветки вологі щоденні|Wet wipes daily
+Суші зі слабосолоним лососем|Sushi with lightly salted salmon
+Рол макі з чукою|Roll maki with chuka
+Рол Футомакі з ніжним гребінцем|Roll Futomaki with tender scallop
+Рол зі спайсі вугрем в масаго|Roll with spicy eel in masago
+Преміум-мікс рол з креветкою та тунцем 1/2|Premium mix roll with shrimp and tuna 1/2
+Преміум-рол Каліфорнія з лососем та креветкою 1/2|Premium roll California with salmon and shrimp 1/2
+Преміум-мікс рол з лососем та тунцем 1/2|Premium mix roll with salmon and tuna 1/2
+Чіз-рол з лососем та манго|Cheese roll with salmon and mango
+Рол Футомакі з лососем, вугрем та чукою|Roll Futomaki with salmon, eel and chuka
+Преміум-рол з лососем та вугрем|Premium roll with salmon and eel
+Рол каліфорнія з креветкою|Roll California with shrimp
+Рол Філадельфія з вугром та лососем|Roll Philadelphia with eel and salmon
+Преміум запечений рол з креветкою та грушею|Baked premium roll with shrimp and pear
+Преміум-рол з лососем, чукою та креветками|Premium roll with salmon, chuka and shrimp
+Преміум-рол з гребінцем та лососем|Premium roll with scallop and salmon
+Преміум-рол з тунцем, шиїтаке та лососем|Premium roll with tuna, shiitake and salmon
+Рол спайсі лосось в кунжуті кімчі|Roll spicy salmon in sesame kimchi
+Рол філадельфія з сурімі|Roll Philadelphia with surimi
+Чіз-рол з креветкою та грушею|Cheese roll with shrimp and pear
+Рол зі спайсі лососем та сурімі|Roll with spicy salmon and surimi
+Преміум-рол з креветкою, вугрем та лососем|Premium roll with shrimp, eel and salmon
+Рол Філадельфія з креветкою та ананасом|Roll Philadelphia with shrimp and pineapple
+Рол зі спайсі тунцем та кунжутом кімчі|Roll with spicy tuna and sesame kimchi
+Темпура рол з креветкою та лососем|Tempura roll with shrimp and salmon
+Сет Тижня|Set Week
+Сет Шінобу|Set Shinobu
+Сет Харуко|Set Haruko
+Сет Ечіго|Set Echigo
+Сет Тумаро|Set Tumaro
+Сет Ітама|Set Itama
+Сет Кутамо|Set Kutamo
+Сет Омасу|Set Omasu
+Сет Басуто|Set Basuto
+Сет Кайдзю|Set Kaiju
+Сет Філадельфія паті|Set Philadelphia patty
+Сет Юріко|Set Yuriko
+Рол каліфорнія з лососем|Roll California with salmon
+Рол з подвійним лососем та манго соусом|Roll with double salmon and mango sauce
+Рол макі з вугром|Roll maki with eel
+Рол макі з авокадо|Roll maki with avocado
+Рол макі з креветкою|Roll maki with shrimp
+Рол Футомакі з авокадо та овочами|Roll Futomaki with avocado and vegetables
+Рол макі з тунцем і соусом спайс|Roll maki with tuna and sauce spice
+Рол макі з огірком|Roll maki with cucumber
+Рол сяке з креветкою|Roll sake with shrimp
+Рол футомакі з лососем та тобіко|Roll futomaki with salmon and tobiko
+Піца карне з ананасами|Pizza carne with pineapple
+Піца Маргарита|Pizza Margherita
+Піца том-ям|Pizza tom yum
+Піца з грушею та дор-блю|Pizza with pear and Dor Blue
+Конструктор піци|Build your own pizza
+Піца м'ясний мікс спайс|Meat pizza mix spice
+Набір-комбо супермікс|Combo set supermix
+Набір-комбо вершкове|Cream combo set
+Піца з куркою та ананасами|Pizza with chicken and pineapple
+Піца Сирний мікс|Cheese pizza mix
+Піца 4 смаки|Pizza 4 flavours
+Піца з шинкою котто, куркою та ананасами|Pizza with ham cotto, chicken and pineapple
+Чизбургер класичний|Classic cheeseburger
+Бургер з куркою та беконовим джемом|Burger with chicken and bacon jam
+Бургер з подвійною яловичиною та сиром|Burger with double beef and cheese
+Бургер Фірмовий з яловичиною|Signature burger with beef
+Суші бургер з вугрем та чеддером|Sushi burger with eel and cheddar
+Суші бургер з креветкою, лососем та шиїтаке|Sushi burger with shrimp, salmon and shiitake
+Суші бургер з креветкою|Sushi burger with shrimp
+Суші бургер з лососем|Sushi burger with salmon
+Суші бургер з тунцем|Sushi burger with tuna
+Дитячий бокс з бургером та іграшкою|Kids’ box with burger and toy
+Яєчна локшина з курчам та азійским соусом|Egg noodles with chicken and Asian sauce
+Фунчоза зі свининою та соєвим світ чилі|Glass noodles with pork and soy sweet chili
+Удон зі свининою та соусом блек пеппер|Udon with pork and sauce black pepper
+Фунчоза з курчам та азійским соусом вок|Glass noodles with chicken and Asian sauce wok
+Яєчна локшина зі свининою та соусом блек пеппер|Egg noodles with pork and sauce black pepper
+Удон з морепродуктами та соєвим світ чилі|Udon with seafood and soy sweet chili
+Фунчоза з креветками та соєвим світ чилі|Glass noodles with shrimp and soy sweet chili
+Удон з курчам у кокосово-вершковому соусі|Udon with chicken in coconut cream sauce
+Рис каррі з куркою|Rice curry with chicken
+Смажений рис з куркою|Fried rice with chicken
+Смажений рис з лососем|Fried rice with salmon
+Смажений рис з морепродуктами|Fried rice with seafood
+Вершковий місо суп з лососем|Creamy miso soup with salmon
+Суп рамен із куркою|Soup ramen with chicken
+Суп рамен із свининою|Soup ramen with pork
+Суп том-ям|Soup tom yum
+Суп сирний рамен з креветкою|Cheese soup ramen with shrimp
+Рисові чипси|Rice chips
+Суп рамен з морепродуктами|Soup ramen with seafood
+Місо суп з креветкою|Miso soup with shrimp
+Місо суп з сиром тофу|Miso soup with cheese tofu
+Салат з куркою су-вид та грибами|Salad with chicken sous-vide and mushrooms
+Салат з лососем та манго|Salad with salmon and mango
+Салат з креветкою гляс|Salad with shrimp glace
+Салат з куркою Кацу|Salad with chicken Katsu
+Салат Цезар з куркою су-вид|Salad Caesar with chicken sous-vide
+Салат цезар з креветкою|Salad Caesar with shrimp
+Салат цезар зі слабосолоним лососем|Salad Caesar with lightly salted salmon
+Салат грецький|Greek salad
+Салат чука з горіховим соусом|Salad chuka with nut sauce
+Гьодза з куркою, сиром та грибами|Gyoza with chicken, cheese and mushrooms
+Тост з лососем та місо маслом|Toast with salmon and miso butter
+Капуста кімчі|Cabbage kimchi
+Картопляні діпи з кетчупом|Potato dips with ketchup
+Картопля фрі з кетчупом|Fries with ketchup
+Сирні палички з соусом зі смородини|Cheese sticks with sauce of currants
+Хрусткі мідії фрі|Crispy mussels fries
+Картопля фрі з сирним соусом|Fries with cheese sauce
+Картопляні діпи із сирним соусом|Potato dips with cheese sauce
+Гриби муер з кімчі|Mushrooms muer with kimchi
+Сир Брi з соусом зі смородини|Cheese Brie with sauce of currants
+Шоколандія|Chocolandia
+Солодкий рол Рафаель|Sweet roll Raphael
+Горіховий Сан-Себастьян|Nut San Sebastian
+Фісташковий Сан-Себастьян|Pistachio San Sebastian
+Моті манго-пітахайя|Mochi mango-pitaya
+Моті Орео-шоколад|Mochi Oreo-chocolate
+Моті Диня-каламансі|Mochi Melon-calamansi
+Моті кавун|Mochi watermelon
+Моті Лохина-ваніль|Mochi Blueberry-vanilla
+Малиновий тирамісу|Raspberry tiramisu
+Моті фісташка-малина|Mochi pistachio-raspberry
+Солодкий рол вишня у шоколаді|Sweet roll cherry in chocolate
+Сніданок з шинкою котто та яйцями|Breakfast with ham cotto and eggs
+Сніданок з мисливською ковбаскою та дерунами|Breakfast with hunter’s sausage and potato pancakes
+Сніданок зі скремблом та креветками|Breakfast with scrambled eggs and shrimp
+Тост з яйцем пашот та лососем|Toast with egg poached and salmon
+Сирники з лососем та сметаною|Syrnyky with salmon and sour cream
+Скрембл із слабосоленим лососем|Scrambled eggs with lightly salted salmon
+Японський сніданок|Japanese breakfast
+Сирники з соусом три молока|Syrnyky with sauce three milk
+Куряче філе, сире|Chicken fillet, raw
+Куряче філе, варене|Chicken fillet, boiled
+Куряче філе, на парі|Chicken fillet, steamed
+Куряче філе, запечене без олії|Chicken fillet, baked without oil
+Куряче філе, гриль без олії|Chicken fillet, grill without oil
+Куряче філе, тушковане|Chicken fillet, stewed
+Куряче філе, смажене, трохи олії|Chicken fillet, fried, a little oil
+Куряче філе, у паніровці|Chicken fillet, breaded
+Куряче стегно без шкіри, сире|Chicken thigh skinless, raw
+Куряче стегно без шкіри, варене|Chicken thigh skinless, boiled
+Куряче стегно без шкіри, на парі|Chicken thigh skinless, steamed
+Куряче стегно без шкіри, запечене без олії|Chicken thigh skinless, baked without oil
+Куряче стегно без шкіри, гриль без олії|Chicken thigh skinless, grill without oil
+Куряче стегно без шкіри, тушковане|Chicken thigh skinless, stewed
+Куряче стегно без шкіри, смажене, трохи олії|Chicken thigh skinless, fried, a little oil
+Куряче стегно без шкіри, у паніровці|Chicken thigh skinless, breaded
+Куряче стегно зі шкірою, сире|Chicken thigh with skin, raw
+Куряче стегно зі шкірою, варене|Chicken thigh with skin, boiled
+Куряче стегно зі шкірою, на парі|Chicken thigh with skin, steamed
+Куряче стегно зі шкірою, запечене без олії|Chicken thigh with skin, baked without oil
+Куряче стегно зі шкірою, гриль без олії|Chicken thigh with skin, grill without oil
+Куряче стегно зі шкірою, тушковане|Chicken thigh with skin, stewed
+Куряче стегно зі шкірою, смажене, трохи олії|Chicken thigh with skin, fried, a little oil
+Куряче стегно зі шкірою, у паніровці|Chicken thigh with skin, breaded
+Куряча гомілка, сира|Chicken drumstick, raw
+Куряча гомілка, варена|Chicken drumstick, boiled
+Куряча гомілка, на парі|Chicken drumstick, steamed
+Куряча гомілка, запечена без олії|Chicken drumstick, baked without oil
+Куряча гомілка, гриль без олії|Chicken drumstick, grill without oil
+Куряча гомілка, тушкована|Chicken drumstick, stewed
+Куряча гомілка, смажена, трохи олії|Chicken drumstick, fried, a little oil
+Куряча гомілка, у паніровці|Chicken drumstick, breaded
+Курячі крила, сирі|Chicken wings, raw
+Курячі крила, варені|Chicken wings, boiled
+Курячі крила, на парі|Chicken wings, steamed
+Курячі крила, запечені без олії|Chicken wings, baked without oil
+Курячі крила, гриль без олії|Chicken wings, grill without oil
+Курячі крила, тушковані|Chicken wings, stewed
+Курячі крила, смажені, трохи олії|Chicken wings, fried, a little oil
+Курячі крила, у паніровці|Chicken wings, breaded
+Куряча печінка, сира|Chicken liver, raw
+Куряча печінка, варена|Chicken liver, boiled
+Куряча печінка, на парі|Chicken liver, steamed
+Куряча печінка, запечена без олії|Chicken liver, baked without oil
+Куряча печінка, гриль без олії|Chicken liver, grill without oil
+Куряча печінка, тушкована|Chicken liver, stewed
+Куряча печінка, смажена, трохи олії|Chicken liver, fried, a little oil
+Куряча печінка, у паніровці|Chicken liver, breaded
+Індиче філе, сире|Turkey fillet, raw
+Індиче філе, варене|Turkey fillet, boiled
+Індиче філе, на парі|Turkey fillet, steamed
+Індиче філе, запечене без олії|Turkey fillet, baked without oil
+Індиче філе, гриль без олії|Turkey fillet, grill without oil
+Індиче філе, тушковане|Turkey fillet, stewed
+Індиче філе, смажене, трохи олії|Turkey fillet, fried, a little oil
+Індиче філе, у паніровці|Turkey fillet, breaded
+Індиче стегно, сире|Turkey thigh, raw
+Індиче стегно, варене|Turkey thigh, boiled
+Індиче стегно, на парі|Turkey thigh, steamed
+Індиче стегно, запечене без олії|Turkey thigh, baked without oil
+Індиче стегно, гриль без олії|Turkey thigh, grill without oil
+Індиче стегно, тушковане|Turkey thigh, stewed
+Індиче стегно, смажене, трохи олії|Turkey thigh, fried, a little oil
+Індиче стегно, у паніровці|Turkey thigh, breaded
+Качине філе, сире|Duck fillet, raw
+Качине філе, варене|Duck fillet, boiled
+Качине філе, на парі|Duck fillet, steamed
+Качине філе, запечене без олії|Duck fillet, baked without oil
+Качине філе, гриль без олії|Duck fillet, grill without oil
+Качине філе, тушковане|Duck fillet, stewed
+Качине філе, смажене, трохи олії|Duck fillet, fried, a little oil
+Качине філе, у паніровці|Duck fillet, breaded
+Яловичина пісна, сира|Lean beef, raw
+Яловичина пісна, варена|Lean beef, boiled
+Яловичина пісна, на парі|Lean beef, steamed
+Яловичина пісна, запечена без олії|Lean beef, baked without oil
+Яловичина пісна, гриль без олії|Lean beef, grill without oil
+Яловичина пісна, тушкована|Lean beef, stewed
+Яловичина пісна, смажена, трохи олії|Lean beef, fried, a little oil
+Яловичина пісна, у паніровці|Lean beef, breaded
+Яловича вирізка, варена|Beef tenderloin, boiled
+Яловича вирізка, на парі|Beef tenderloin, steamed
+Яловича вирізка, запечена без олії|Beef tenderloin, baked without oil
+Яловича вирізка, гриль без олії|Beef tenderloin, grill without oil
+Яловича вирізка, тушкована|Beef tenderloin, stewed
+Яловича вирізка, смажена, трохи олії|Beef tenderloin, fried, a little oil
+Яловича вирізка, у паніровці|Beef tenderloin, breaded
+Яловичий стейк, сирий|Beef steak, raw
+Яловичий стейк, варений|Beef steak, boiled
+Яловичий стейк, на парі|Beef steak, steamed
+Яловичий стейк, запечений без олії|Beef steak, baked without oil
+Яловичий стейк, гриль без олії|Beef steak, grill without oil
+Яловичий стейк, тушкований|Beef steak, stewed
+Яловичий стейк, смажений, трохи олії|Beef steak, fried, a little oil
+Яловичий стейк, у паніровці|Beef steak, breaded
+Яловичий фарш 10%, сирий|Beef mince 10%, raw
+Яловичий фарш 10%, варений|Beef mince 10%, boiled
+Яловичий фарш 10%, на парі|Beef mince 10%, steamed
+Яловичий фарш 10%, запечений без олії|Beef mince 10%, baked without oil
+Яловичий фарш 10%, гриль без олії|Beef mince 10%, grill without oil
+Яловичий фарш 10%, тушкований|Beef mince 10%, stewed
+Яловичий фарш 10%, смажений, трохи олії|Beef mince 10%, fried, a little oil
+Яловичий фарш 10%, у паніровці|Beef mince 10%, breaded
+Телятина, сира|Veal, raw
+Телятина, варена|Veal, boiled
+Телятина, на парі|Veal, steamed
+Телятина, запечена без олії|Veal, baked without oil
+Телятина, гриль без олії|Veal, grill without oil
+Телятина, тушкована|Veal, stewed
+Телятина, смажена, трохи олії|Veal, fried, a little oil
+Телятина, у паніровці|Veal, breaded
+Свинина пісна, сира|Lean pork, raw
+Свинина пісна, варена|Lean pork, boiled
+Свинина пісна, на парі|Lean pork, steamed
+Свинина пісна, запечена без олії|Lean pork, baked without oil
+Свинина пісна, гриль без олії|Lean pork, grill without oil
+Свинина пісна, тушкована|Lean pork, stewed
+Свинина пісна, смажена, трохи олії|Lean pork, fried, a little oil
+Свинина пісна, у паніровці|Lean pork, breaded
+Свиняча вирізка, варена|Pork tenderloin, boiled
+Свиняча вирізка, на парі|Pork tenderloin, steamed
+Свиняча вирізка, запечена без олії|Pork tenderloin, baked without oil
+Свиняча вирізка, гриль без олії|Pork tenderloin, grill without oil
+Свиняча вирізка, тушкована|Pork tenderloin, stewed
+Свиняча вирізка, смажена, трохи олії|Pork tenderloin, fried, a little oil
+Свиняча вирізка, у паніровці|Pork tenderloin, breaded
+Свиняча корейка, сира|Pork loin, raw
+Свиняча корейка, варена|Pork loin, boiled
+Свиняча корейка, на парі|Pork loin, steamed
+Свиняча корейка, запечена без олії|Pork loin, baked without oil
+Свиняча корейка, гриль без олії|Pork loin, grill without oil
+Свиняча корейка, тушкована|Pork loin, stewed
+Свиняча корейка, смажена, трохи олії|Pork loin, fried, a little oil
+Свиняча корейка, у паніровці|Pork loin, breaded
+Свиняча шия, сира|Pork neck, raw
+Свиняча шия, варена|Pork neck, boiled
+Свиняча шия, на парі|Pork neck, steamed
+Свиняча шия, запечена без олії|Pork neck, baked without oil
+Свиняча шия, гриль без олії|Pork neck, grill without oil
+Свиняча шия, тушкована|Pork neck, stewed
+Свиняча шия, смажена, трохи олії|Pork neck, fried, a little oil
+Свиняча шия, у паніровці|Pork neck, breaded
+Свинячі ребра, сирі|Pork ribs, raw
+Свинячі ребра, варені|Pork ribs, boiled
+Свинячі ребра, на парі|Pork ribs, steamed
+Свинячі ребра, запечені без олії|Pork ribs, baked without oil
+Свинячі ребра, гриль без олії|Pork ribs, grill without oil
+Свинячі ребра, тушковані|Pork ribs, stewed
+Свинячі ребра, смажені, трохи олії|Pork ribs, fried, a little oil
+Свинячі ребра, у паніровці|Pork ribs, breaded
+Свинячий фарш, сирий|Pork mince, raw
+Свинячий фарш, варений|Pork mince, boiled
+Свинячий фарш, на парі|Pork mince, steamed
+Свинячий фарш, запечений без олії|Pork mince, baked without oil
+Свинячий фарш, гриль без олії|Pork mince, grill without oil
+Свинячий фарш, тушкований|Pork mince, stewed
+Свинячий фарш, смажений, трохи олії|Pork mince, fried, a little oil
+Свинячий фарш, у паніровці|Pork mince, breaded
+Баранина пісна, сира|Lean lamb, raw
+Баранина пісна, варена|Lean lamb, boiled
+Баранина пісна, на парі|Lean lamb, steamed
+Баранина пісна, запечена без олії|Lean lamb, baked without oil
+Баранина пісна, гриль без олії|Lean lamb, grill without oil
+Баранина пісна, тушкована|Lean lamb, stewed
+Баранина пісна, смажена, трохи олії|Lean lamb, fried, a little oil
+Баранина пісна, у паніровці|Lean lamb, breaded
+Бараняча корейка, сира|Lamb loin, raw
+Бараняча корейка, варена|Lamb loin, boiled
+Бараняча корейка, на парі|Lamb loin, steamed
+Бараняча корейка, запечена без олії|Lamb loin, baked without oil
+Бараняча корейка, гриль без олії|Lamb loin, grill without oil
+Бараняча корейка, тушкована|Lamb loin, stewed
+Бараняча корейка, смажена, трохи олії|Lamb loin, fried, a little oil
+Бараняча корейка, у паніровці|Lamb loin, breaded
+Кролик, сирий|Rabbit, raw
+Кролик, варений|Rabbit, boiled
+Кролик, на парі|Rabbit, steamed
+Кролик, запечений без олії|Rabbit, baked without oil
+Кролик, гриль без олії|Rabbit, grill without oil
+Кролик, тушкований|Rabbit, stewed
+Кролик, смажений, трохи олії|Rabbit, fried, a little oil
+Кролик, у паніровці|Rabbit, breaded
+Печінка яловича, сира|Beef liver, raw
+Печінка яловича, варена|Beef liver, boiled
+Печінка яловича, на парі|Beef liver, steamed
+Печінка яловича, запечена без олії|Beef liver, baked without oil
+Печінка яловича, гриль без олії|Beef liver, grill without oil
+Печінка яловича, тушкована|Beef liver, stewed
+Печінка яловича, смажена, трохи олії|Beef liver, fried, a little oil
+Печінка яловича, у паніровці|Beef liver, breaded
+Серце яловиче, сире|Beef heart, raw
+Серце яловиче, варене|Beef heart, boiled
+Серце яловиче, на парі|Beef heart, steamed
+Серце яловиче, запечене без олії|Beef heart, baked without oil
+Серце яловиче, гриль без олії|Beef heart, grill without oil
+Серце яловиче, тушковане|Beef heart, stewed
+Серце яловиче, смажене, трохи олії|Beef heart, fried, a little oil
+Серце яловиче, у паніровці|Beef heart, breaded
+Лосось, сирий|Salmon, raw
+Лосось, варений|Salmon, boiled
+Лосось, запечений без олії|Salmon, baked without oil
+Лосось, гриль без олії|Salmon, grill without oil
+Лосось, тушкований|Salmon, stewed
+Лосось, смажений, трохи олії|Salmon, fried, a little oil
+Лосось, у паніровці|Salmon, breaded
+Форель, сира|Trout, raw
+Форель, варена|Trout, boiled
+Форель, запечена без олії|Trout, baked without oil
+Форель, гриль без олії|Trout, grill without oil
+Форель, тушкована|Trout, stewed
+Форель, смажена, трохи олії|Trout, fried, a little oil
+Форель, у паніровці|Trout, breaded
+Тунець, варений|Tuna, boiled
+Тунець, на парі|Tuna, steamed
+Тунець, запечений без олії|Tuna, baked without oil
+Тунець, гриль без олії|Tuna, grill without oil
+Тунець, тушкований|Tuna, stewed
+Тунець, смажений, трохи олії|Tuna, fried, a little oil
+Тунець, у паніровці|Tuna, breaded
+Дорадо, сира|Dorado, raw
+Дорадо, варена|Dorado, boiled
+Дорадо, на парі|Dorado, steamed
+Дорадо, запечена без олії|Dorado, baked without oil
+Дорадо, гриль без олії|Dorado, grill without oil
+Дорадо, тушкована|Dorado, stewed
+Дорадо, смажена, трохи олії|Dorado, fried, a little oil
+Дорадо, у паніровці|Dorado, breaded
+Сібас, сирий|Sea bass, raw
+Сібас, варений|Sea bass, boiled
+Сібас, на парі|Sea bass, steamed
+Сібас, запечений без олії|Sea bass, baked without oil
+Сібас, гриль без олії|Sea bass, grill without oil
+Сібас, тушкований|Sea bass, stewed
+Сібас, смажений, трохи олії|Sea bass, fried, a little oil
+Сібас, у паніровці|Sea bass, breaded
+Скумбрія, сира|Mackerel, raw
+Скумбрія, варена|Mackerel, boiled
+Скумбрія, на парі|Mackerel, steamed
+Скумбрія, запечена без олії|Mackerel, baked without oil
+Скумбрія, гриль без олії|Mackerel, grill without oil
+Скумбрія, тушкована|Mackerel, stewed
+Скумбрія, смажена, трохи олії|Mackerel, fried, a little oil
+Скумбрія, у паніровці|Mackerel, breaded
+Оселедець, сирий|Herring, raw
+Оселедець, варений|Herring, boiled
+Оселедець, на парі|Herring, steamed
+Оселедець, запечений без олії|Herring, baked without oil
+Оселедець, гриль без олії|Herring, grill without oil
+Оселедець, тушкований|Herring, stewed
+Оселедець, смажений, трохи олії|Herring, fried, a little oil
+Оселедець, у паніровці|Herring, breaded
+Хек, сирий|Hake, raw
+Хек, варений|Hake, boiled
+Хек, на парі|Hake, steamed
+Хек, запечений без олії|Hake, baked without oil
+Хек, гриль без олії|Hake, grill without oil
+Хек, тушкований|Hake, stewed
+Хек, смажений, трохи олії|Hake, fried, a little oil
+Хек, у паніровці|Hake, breaded
+Минтай, сирий|Pollock, raw
+Минтай, варений|Pollock, boiled
+Минтай, на парі|Pollock, steamed
+Минтай, запечений без олії|Pollock, baked without oil
+Минтай, гриль без олії|Pollock, grill without oil
+Минтай, тушкований|Pollock, stewed
+Минтай, смажений, трохи олії|Pollock, fried, a little oil
+Минтай, у паніровці|Pollock, breaded
+Тріска, варена|Cod, boiled
+Тріска, запечена без олії|Cod, baked without oil
+Тріска, гриль без олії|Cod, grill without oil
+Тріска, тушкована|Cod, stewed
+Тріска, смажена, трохи олії|Cod, fried, a little oil
+Тріска, у паніровці|Cod, breaded
+Судак, сирий|Zander, raw
+Судак, варений|Zander, boiled
+Судак, на парі|Zander, steamed
+Судак, запечений без олії|Zander, baked without oil
+Судак, гриль без олії|Zander, grill without oil
+Судак, тушкований|Zander, stewed
+Судак, смажений, трохи олії|Zander, fried, a little oil
+Судак, у паніровці|Zander, breaded
+Короп, сирий|Carp, raw
+Короп, варений|Carp, boiled
+Короп, на парі|Carp, steamed
+Короп, запечений без олії|Carp, baked without oil
+Короп, гриль без олії|Carp, grill without oil
+Короп, тушкований|Carp, stewed
+Короп, смажений, трохи олії|Carp, fried, a little oil
+Короп, у паніровці|Carp, breaded
+Карась, сирий|Crucian carp, raw
+Карась, варений|Crucian carp, boiled
+Карась, на парі|Crucian carp, steamed
+Карась, запечений без олії|Crucian carp, baked without oil
+Карась, гриль без олії|Crucian carp, grill without oil
+Карась, тушкований|Crucian carp, stewed
+Карась, смажений, трохи олії|Crucian carp, fried, a little oil
+Карась, у паніровці|Crucian carp, breaded
+Щука, сира|Pike, raw
+Щука, варена|Pike, boiled
+Щука, на парі|Pike, steamed
+Щука, запечена без олії|Pike, baked without oil
+Щука, гриль без олії|Pike, grill without oil
+Щука, тушкована|Pike, stewed
+Щука, смажена, трохи олії|Pike, fried, a little oil
+Щука, у паніровці|Pike, breaded
+Палтус, сирий|Halibut, raw
+Палтус, варений|Halibut, boiled
+Палтус, на парі|Halibut, steamed
+Палтус, запечений без олії|Halibut, baked without oil
+Палтус, гриль без олії|Halibut, grill without oil
+Палтус, тушкований|Halibut, stewed
+Палтус, смажений, трохи олії|Halibut, fried, a little oil
+Палтус, у паніровці|Halibut, breaded
+Камбала, сира|Flounder, raw
+Камбала, варена|Flounder, boiled
+Камбала, на парі|Flounder, steamed
+Камбала, запечена без олії|Flounder, baked without oil
+Камбала, гриль без олії|Flounder, grill without oil
+Камбала, тушкована|Flounder, stewed
+Камбала, смажена, трохи олії|Flounder, fried, a little oil
+Камбала, у паніровці|Flounder, breaded
+Сардина, сира|Sardine, raw
+Сардина, варена|Sardine, boiled
+Сардина, на парі|Sardine, steamed
+Сардина, запечена без олії|Sardine, baked without oil
+Сардина, гриль без олії|Sardine, grill without oil
+Сардина, тушкована|Sardine, stewed
+Сардина, смажена, трохи олії|Sardine, fried, a little oil
+Сардина, у паніровці|Sardine, breaded
+Анчоуси, сирі|Anchovies, raw
+Анчоуси, варені|Anchovies, boiled
+Анчоуси, на парі|Anchovies, steamed
+Анчоуси, запечені без олії|Anchovies, baked without oil
+Анчоуси, гриль без олії|Anchovies, grill without oil
+Анчоуси, тушковані|Anchovies, stewed
+Анчоуси, смажені, трохи олії|Anchovies, fried, a little oil
+Анчоуси, у паніровці|Anchovies, breaded
+Креветки, на парі|Shrimp, steamed
+Креветки, запечені без олії|Shrimp, baked without oil
+Креветки, гриль без олії|Shrimp, grill without oil
+Креветки, тушковані|Shrimp, stewed
+Креветки, смажені, трохи олії|Shrimp, fried, a little oil
+Кальмар, варений|Squid, boiled
+Кальмар, на парі|Squid, steamed
+Кальмар, запечений без олії|Squid, baked without oil
+Кальмар, гриль без олії|Squid, grill without oil
+Кальмар, тушкований|Squid, stewed
+Кальмар, смажений, трохи олії|Squid, fried, a little oil
+Мідії, варені|Mussels, boiled
+Мідії, на парі|Mussels, steamed
+Мідії, запечені без олії|Mussels, baked without oil
+Мідії, гриль без олії|Mussels, grill without oil
+Мідії, тушковані|Mussels, stewed
+Мідії, смажені, трохи олії|Mussels, fried, a little oil
+Восьминіг, варений|Octopus, boiled
+Восьминіг, на парі|Octopus, steamed
+Восьминіг, запечений без олії|Octopus, baked without oil
+Восьминіг, гриль без олії|Octopus, grill without oil
+Восьминіг, тушкований|Octopus, stewed
+Восьминіг, смажений, трохи олії|Octopus, fried, a little oil
+Морський гребінець, варений|Sea scallop, boiled
+Морський гребінець, на парі|Sea scallop, steamed
+Морський гребінець, запечений без олії|Sea scallop, baked without oil
+Морський гребінець, гриль без олії|Sea scallop, grill without oil
+Морський гребінець, тушкований|Sea scallop, stewed
+Морський гребінець, смажений, трохи олії|Sea scallop, fried, a little oil
+Крабове м’ясо, варене|Crab meat, boiled
+Крабове м’ясо, на парі|Crab meat, steamed
+Крабове м’ясо, запечене без олії|Crab meat, baked without oil
+Крабове м’ясо, гриль без олії|Crab meat, grill without oil
+Крабове м’ясо, тушковане|Crab meat, stewed
+Крабове м’ясо, смажене, трохи олії|Crab meat, fried, a little oil
+Картопля, на парі|Potato, steamed
+Картопля, запечена без олії|Potato, baked without oil
+Картопля, гриль без олії|Potato, grill without oil
+Картопля, тушкована|Potato, stewed
+Картопля, смажена, трохи олії|Potato, fried, a little oil
+Батат, сирий|Sweet potato, raw
+Батат, варений|Sweet potato, boiled
+Батат, на парі|Sweet potato, steamed
+Батат, запечений без олії|Sweet potato, baked without oil
+Батат, гриль без олії|Sweet potato, grill without oil
+Батат, тушкований|Sweet potato, stewed
+Батат, смажений, трохи олії|Sweet potato, fried, a little oil
+Морква, варена|Carrot, boiled
+Морква, запечена без олії|Carrot, baked without oil
+Морква, гриль без олії|Carrot, grill without oil
+Морква, тушкована|Carrot, stewed
+Морква, смажена, трохи олії|Carrot, fried, a little oil
+Буряк, варений|Beetroot, boiled
+Буряк, на парі|Beetroot, steamed
+Буряк, запечений без олії|Beetroot, baked without oil
+Буряк, гриль без олії|Beetroot, grill without oil
+Буряк, тушкований|Beetroot, stewed
+Буряк, смажений, трохи олії|Beetroot, fried, a little oil
+Капуста білокачанна, варена|White cabbage, boiled
+Капуста білокачанна, на парі|White cabbage, steamed
+Капуста білокачанна, запечена без олії|White cabbage, baked without oil
+Капуста білокачанна, гриль без олії|White cabbage, grill without oil
+Капуста білокачанна, тушкована|White cabbage, stewed
+Капуста білокачанна, смажена, трохи олії|White cabbage, fried, a little oil
+Капуста цвітна, сира|Cauliflower, raw
+Капуста цвітна, варена|Cauliflower, boiled
+Капуста цвітна, на парі|Cauliflower, steamed
+Капуста цвітна, запечена без олії|Cauliflower, baked without oil
+Капуста цвітна, гриль без олії|Cauliflower, grill without oil
+Капуста цвітна, тушкована|Cauliflower, stewed
+Капуста цвітна, смажена, трохи олії|Cauliflower, fried, a little oil
+Броколі, сира|Broccoli, raw
+Броколі, варена|Broccoli, boiled
+Броколі, запечена без олії|Broccoli, baked without oil
+Броколі, гриль без олії|Broccoli, grill without oil
+Броколі, тушкована|Broccoli, stewed
+Броколі, смажена, трохи олії|Broccoli, fried, a little oil
+Кабачок, варений|Zucchini, boiled
+Кабачок, на парі|Zucchini, steamed
+Кабачок, запечений без олії|Zucchini, baked without oil
+Кабачок, гриль без олії|Zucchini, grill without oil
+Кабачок, тушкований|Zucchini, stewed
+Кабачок, смажений, трохи олії|Zucchini, fried, a little oil
+Баклажан, варений|Eggplant, boiled
+Баклажан, на парі|Eggplant, steamed
+Баклажан, запечений без олії|Eggplant, baked without oil
+Баклажан, гриль без олії|Eggplant, grill without oil
+Баклажан, тушкований|Eggplant, stewed
+Баклажан, смажений, трохи олії|Eggplant, fried, a little oil
+Перець солодкий, сирий|Sweet pepper, raw
+Перець солодкий, варений|Sweet pepper, boiled
+Перець солодкий, на парі|Sweet pepper, steamed
+Перець солодкий, запечений без олії|Sweet pepper, baked without oil
+Перець солодкий, гриль без олії|Sweet pepper, grill without oil
+Перець солодкий, тушкований|Sweet pepper, stewed
+Перець солодкий, смажений, трохи олії|Sweet pepper, fried, a little oil
+Помідор, сирий|Tomato, raw
+Помідор, варений|Tomato, boiled
+Помідор, на парі|Tomato, steamed
+Помідор, запечений без олії|Tomato, baked without oil
+Помідор, гриль без олії|Tomato, grill without oil
+Помідор, тушкований|Tomato, stewed
+Помідор, смажений, трохи олії|Tomato, fried, a little oil
+Огірок, сирий|Cucumber, raw
+Огірок, варений|Cucumber, boiled
+Огірок, на парі|Cucumber, steamed
+Огірок, запечений без олії|Cucumber, baked without oil
+Огірок, гриль без олії|Cucumber, grill without oil
+Огірок, тушкований|Cucumber, stewed
+Огірок, смажений, трохи олії|Cucumber, fried, a little oil
+Цибуля ріпчаста, сира|Bulb onion, raw
+Цибуля ріпчаста, варена|Bulb onion, boiled
+Цибуля ріпчаста, на парі|Bulb onion, steamed
+Цибуля ріпчаста, запечена без олії|Bulb onion, baked without oil
+Цибуля ріпчаста, гриль без олії|Bulb onion, grill without oil
+Цибуля ріпчаста, тушкована|Bulb onion, stewed
+Цибуля ріпчаста, смажена, трохи олії|Bulb onion, fried, a little oil
+Гарбуз, варений|Pumpkin, boiled
+Гарбуз, на парі|Pumpkin, steamed
+Гарбуз, запечений без олії|Pumpkin, baked without oil
+Гарбуз, гриль без олії|Pumpkin, grill without oil
+Гарбуз, тушкований|Pumpkin, stewed
+Гарбуз, смажений, трохи олії|Pumpkin, fried, a little oil
+Стручкова квасоля, сира|Green beans, raw
+Стручкова квасоля, варена|Green beans, boiled
+Стручкова квасоля, на парі|Green beans, steamed
+Стручкова квасоля, запечена без олії|Green beans, baked without oil
+Стручкова квасоля, гриль без олії|Green beans, grill without oil
+Стручкова квасоля, тушкована|Green beans, stewed
+Стручкова квасоля, смажена, трохи олії|Green beans, fried, a little oil
+Зелений горошок, сирий|Green green peas, raw
+Зелений горошок, варений|Green green peas, boiled
+Зелений горошок, на парі|Green green peas, steamed
+Зелений горошок, запечений без олії|Green green peas, baked without oil
+Зелений горошок, гриль без олії|Green green peas, grill without oil
+Зелений горошок, тушкований|Green green peas, stewed
+Зелений горошок, смажений, трохи олії|Green green peas, fried, a little oil
+Кукурудза, сира|Corn, raw
+Кукурудза, варена|Corn, boiled
+Кукурудза, на парі|Corn, steamed
+Кукурудза, запечена без олії|Corn, baked without oil
+Кукурудза, гриль без олії|Corn, grill without oil
+Кукурудза, тушкована|Corn, stewed
+Кукурудза, смажена, трохи олії|Corn, fried, a little oil
+Спаржа, сира|Asparagus, raw
+Спаржа, варена|Asparagus, boiled
+Спаржа, на парі|Asparagus, steamed
+Спаржа, запечена без олії|Asparagus, baked without oil
+Спаржа, гриль без олії|Asparagus, grill without oil
+Спаржа, тушкована|Asparagus, stewed
+Спаржа, смажена, трохи олії|Asparagus, fried, a little oil
+Шпинат, варений|Spinach, boiled
+Шпинат, на парі|Spinach, steamed
+Шпинат, запечений без олії|Spinach, baked without oil
+Шпинат, гриль без олії|Spinach, grill without oil
+Шпинат, тушкований|Spinach, stewed
+Шпинат, смажений, трохи олії|Spinach, fried, a little oil
+Брюссельська капуста, сира|Brussels sprouts, raw
+Брюссельська капуста, варена|Brussels sprouts, boiled
+Брюссельська капуста, на парі|Brussels sprouts, steamed
+Брюссельська капуста, запечена без олії|Brussels sprouts, baked without oil
+Брюссельська капуста, гриль без олії|Brussels sprouts, grill without oil
+Брюссельська капуста, тушкована|Brussels sprouts, stewed
+Брюссельська капуста, смажена, трохи олії|Brussels sprouts, fried, a little oil
+Печериці, варені|Champignons, boiled
+Печериці, на парі|Champignons, steamed
+Печериці, запечені без олії|Champignons, baked without oil
+Печериці, гриль без олії|Champignons, grill without oil
+Печериці, тушковані|Champignons, stewed
+Печериці, смажені, трохи олії|Champignons, fried, a little oil
+Гливи, сирі|Oyster mushrooms, raw
+Гливи, варені|Oyster mushrooms, boiled
+Гливи, на парі|Oyster mushrooms, steamed
+Гливи, запечені без олії|Oyster mushrooms, baked without oil
+Гливи, гриль без олії|Oyster mushrooms, grill without oil
+Гливи, тушковані|Oyster mushrooms, stewed
+Гливи, смажені, трохи олії|Oyster mushrooms, fried, a little oil
+Білі гриби, сирі|White mushrooms, raw
+Білі гриби, варені|White mushrooms, boiled
+Білі гриби, на парі|White mushrooms, steamed
+Білі гриби, запечені без олії|White mushrooms, baked without oil
+Білі гриби, гриль без олії|White mushrooms, grill without oil
+Білі гриби, тушковані|White mushrooms, stewed
+Білі гриби, смажені, трохи олії|White mushrooms, fried, a little oil
+Рис білий, суха крупа|White rice, dry groats
+Рис білий, варений на воді|White rice, boiled with water
+Рис білий, каша на молоці|White rice, porridge with milk
+Рис бурий, суха крупа|Brown rice, dry groats
+Рис бурий, варений на воді|Brown rice, boiled with water
+Рис бурий, каша на молоці|Brown rice, porridge with milk
+Рис басматі, суха крупа|Rice basmati, dry groats
+Рис басматі, варений на воді|Rice basmati, boiled with water
+Рис басматі, каша на молоці|Rice basmati, porridge with milk
+Рис жасмин, суха крупа|Rice jasmine, dry groats
+Рис жасмин, варений на воді|Rice jasmine, boiled with water
+Рис жасмин, каша на молоці|Rice jasmine, porridge with milk
+Гречка, суха крупа|Buckwheat, dry groats
+Гречка, варена на воді|Buckwheat, boiled with water
+Гречка, каша на молоці|Buckwheat, porridge with milk
+Булгур, суха крупа|Bulgur, dry groats
+Булгур, варений на воді|Bulgur, boiled with water
+Булгур, каша на молоці|Bulgur, porridge with milk
+Кускус, суха крупа|Couscous, dry groats
+Кускус, варений на воді|Couscous, boiled with water
+Кускус, каша на молоці|Couscous, porridge with milk
+Кіноа, суха крупа|Quinoa, dry groats
+Кіноа, варена на воді|Quinoa, boiled with water
+Кіноа, каша на молоці|Quinoa, porridge with milk
+Перлова крупа, суха крупа|Pearl barley groats, dry groats
+Перлова крупа, варена на воді|Pearl barley groats, boiled with water
+Перлова крупа, каша на молоці|Pearl barley groats, porridge with milk
+Пшоно, суха крупа|Millet, dry groats
+Пшоно, варене на воді|Millet, boiled with water
+Пшоно, каша на молоці|Millet, porridge with milk
+Вівсяні пластівці, суха крупа|Rolled oats, dry groats
+Вівсяні пластівці, варені на воді|Rolled oats, boiled with water
+Вівсяні пластівці, каша на молоці|Rolled oats, porridge with milk
+Манна крупа, суха крупа|Semolina groats, dry groats
+Манна крупа, варена на воді|Semolina groats, boiled with water
+Манна крупа, каша на молоці|Semolina groats, porridge with milk
+Кукурудзяна крупа, суха крупа|Corn groats, dry groats
+Кукурудзяна крупа, варена на воді|Corn groats, boiled with water
+Кукурудзяна крупа, каша на молоці|Corn groats, porridge with milk
+Ячна крупа, суха крупа|Barley groats, dry groats
+Ячна крупа, варена на воді|Barley groats, boiled with water
+Ячна крупа, каша на молоці|Barley groats, porridge with milk
+Спагеті, сухі|Spaghetti, dry
+Спагеті, варені без соусу|Spaghetti, boiled without sauce
+Пенне, сухі|Penne, dry
+Пенне, варені без соусу|Penne, boiled without sauce
+Фузілі, сухі|Fusilli, dry
+Фузілі, варені без соусу|Fusilli, boiled without sauce
+Фарфале, сухі|Farfalle, dry
+Фарфале, варені без соусу|Farfalle, boiled without sauce
+Тальятеле, сухі|Tagliatelle, dry
+Тальятеле, варені без соусу|Tagliatelle, boiled without sauce
+Макарони, варені без соусу|Pasta, boiled without sauce
+Локшина яєчна, суха|Egg noodles, dry
+Локшина яєчна, варена без соусу|Egg noodles, boiled without sauce
+Локшина рисова, суха|Rice noodles, dry
+Локшина рисова, варена без соусу|Rice noodles, boiled without sauce
+Удон, сухий|Udon, dry
+Удон, варений без соусу|Udon, boiled without sauce
+Соба, суха|Soba, dry
+Соба, варена без соусу|Soba, boiled without sauce
+Квасоля біла, суха|White beans, dry
+Квасоля біла, варена|White beans, boiled
+Квасоля біла, консервована|White beans, canned
+Квасоля червона, суха|Red beans, dry
+Квасоля червона, консервована|Red beans, canned
+Нут, сухий|Chickpeas, dry
+Нут, консервований|Chickpeas, canned
+Сочевиця червона, суха|Red lentils, dry
+Сочевиця червона, варена|Red lentils, boiled
+Сочевиця червона, консервована|Red lentils, canned
+Сочевиця зелена, суха|Green lentils, dry
+Сочевиця зелена, варена|Green lentils, boiled
+Сочевиця зелена, консервована|Green lentils, canned
+Горох, сухий|Peas, dry
+Горох, варений|Peas, boiled
+Горох, консервований|Peas, canned
+Яйце куряче, сире|Chicken egg, raw
+Яйце куряче, варене|Chicken egg, boiled
+Яйце пашот|Egg poached
+Яйце смажене без олії|Fried egg without oil
+Білок яйця|Protein eggs
+Жовток яйця|Yolk eggs
+Молоко 0,5%|Milk 0,5%
+Молоко 1,5%|Milk 1,5%
+Молоко 2,5%|Milk 2,5%
+Молоко 3,2%|Milk 3,2%
+Молоко безлактозне|Lactose-free milk
+Кефір 1%|Kefir 1%
+Кефір 2,5%|Kefir 2,5%
+Ряжанка 2,5%|Ryazhenka 2,5%
+Йогурт натуральний 2%|Plain yogurt 2%
+Йогурт грецький 5%|Greek yogurt 5%
+Йогурт фруктовий|Fruit yogurt
+Сир кисломолочний 0%|Cottage cheese 0%
+Сир кисломолочний 5%|Cottage cheese 5%
+Сир кисломолочний 9%|Cottage cheese 9%
+Сметана 10%|Sour cream 10%
+Сметана 15%|Sour cream 15%
+Сметана 20%|Sour cream 20%
+Вершки 10%|Cream 10%
+Вершки 20%|Cream 20%
+Вершки 33%|Cream 33%
+Бринза|Bryndza
+Сулугуні|Suluguni
+Адигейський сир|Adyghe cheese
+Чедер|Cheddar
+Гауда|Gouda
+Едам|Edam
+Маасдам|Maasdam
+Пармезан|Parmesan
+Грана Падано|Grana Padano
+Дорблю|Dor Blue
+Горгонзола|Gorgonzola
+Камамбер|Camembert
+Брі|Brie
+Рікота|Ricotta
+Маскарпоне|Mascarpone
+Крем-сир|Cream cheese
+Плавлений сир|Processed cheese
+Ковбаса варена|Boiled sausage
+Ковбаса докторська|Doktorska sausage
+Ковбаса салямі|Sausage salami
+Ковбаса сервелат|Sausage cervelat
+Ковбаса мисливська|Hunter’s sausage
+Шинка свиняча|Pork ham
+Шинка куряча|Chicken ham
+Балик свинячий|Pork balyk
+Бекон|Bacon
+Прошуто|Prosciutto
+Бастурма|Basturma
+Сосиски молочні|Milk sausages
+Сосиски курячі|Chicken sausages
+Крабові палички|Crab sticks
+Паштет печінковий|Liver pâté
+Хліб білий|White bread
+Хліб житній|Rye bread
+Хліб цільнозерновий|Wholegrain bread
+Хліб тостовий|Toast bread
+Багет|Baguette
+Чіабата|Ciabatta
+Лаваш тонкий|Thin lavash
+Тортилья пшенична|Wheat tortilla
+Хлібці рисові|Rice crispbread
+Хлібці гречані|Buckwheat crispbread
+Сухарі|Rusks
+Булочка для бургера|Bun for burger
+Яблуко, свіже|Apple, fresh
+Груша, свіжа|Pear, fresh
+Банан, свіжий|Banana, fresh
+Апельсин, свіжий|Orange, fresh
+Мандарин, свіжий|Mandarin, fresh
+Грейпфрут, свіжий|Grapefruit, fresh
+Лимон, свіжий|Lemon, fresh
+Ківі, свіже|Kiwi, fresh
+Ананас, свіжий|Pineapple, fresh
+Манго, свіже|Mango, fresh
+Виноград, свіжий|Grapes, fresh
+Персик, свіжий|Peach, fresh
+Нектарин, свіжий|Nectarine, fresh
+Абрикос, свіжий|Apricot, fresh
+Слива, свіжа|Plum, fresh
+Хурма, свіжа|Persimmon, fresh
+Гранат, свіжий|Pomegranate, fresh
+Кавун, свіжий|Watermelon, fresh
+Диня, свіжа|Melon, fresh
+Авокадо, свіже|Avocado, fresh
+Полуниця, свіжа|Strawberry, fresh
+Малина, свіжа|Raspberry, fresh
+Чорниця, свіжа|Bilberry, fresh
+Лохина, свіжа|Blueberry, fresh
+Вишня, свіжа|Cherry, fresh
+Черешня, свіжа|Sweet cherry, fresh
+Смородина чорна, свіжа|Black currant, fresh
+Журавлина, свіжа|Cranberry, fresh
+Родзинки|Raisins
+Курага|Dried apricots
+Чорнослив|Prunes
+Фініки|Dates
+Інжир сушений|Dried fig
+Банан сушений|Dried banana
+Мигдаль|Almonds
+Волоський горіх|Walnut
+Кеш’ю|Cashews
+Фундук|Hazelnuts
+Фісташки|Pistachios
+Арахіс|Peanuts
+Пекан|Pecan
+Бразильський горіх|Brazilian nut
+Насіння соняшнику|Seeds sunflower
+Насіння льону|Seeds flax
+Кунжут|Sesame
+Олія соняшникова|Sunflower oil
+Олія оливкова|Olive oil
+Масло вершкове 82%|Cream butter 82%
+Майонез легкий|Light mayonnaise
+Соєвий соус|Soy sauce
+Соус барбекю|Sauce BBQ
+Цукор|Sugar
+Варення|Jam
+Шоколад чорний|Black chocolate
+Чипси картопляні|Potato chips
+Попкорн солоний|Salted popcorn
+Крекер солоний|Salted cracker
+Гранола|Granola
+Протеїновий батончик|Protein bar
+Борщ український зі сметаною|Ukrainian borscht with sour cream
+Борщ без сметани|Borscht without sour cream
+Борщ пісний|Lean borscht
+Борщ зелений|Green borscht
+Капусняк|Cabbage soup
+Солянка м’ясна|Meat solyanka
+Розсольник|Rassolnik
+Юшка рибна|Fish yushka soup
+Курячий бульйон з локшиною|Chicken broth with noodles
+Гороховий суп|Pea soup
+Грибна юшка|Mushroom yushka soup
+Суп з фрикадельками|Soup with meatballs
+Суп гречаний|Buckwheat soup
+Суп квасолевий|Bean soup
+Окрошка на кефірі|Okroshka with kefir
+Окрошка на квасі|Okroshka with kvass
+Голубці з м’ясом і рисом|Cabbage rolls with meat and rice
+Ліниві голубці|Lazy cabbage rolls
+Перець фарширований|Stuffed pepper
+Котлета куряча|Chicken patty
+Котлета по-київськи|Patty Kyiv-style
+Тефтелі в соусі|Meatballs in sauce
+Фрикадельки|Meatballs
+Крученики м’ясні|Meat meat rolls
+Печеня по-домашньому|Roast home-style
+Тушкована капуста з м’ясом|Stewed cabbage with meat
+Курка тушкована з овочами|Stewed chicken with vegetables
+Індичка тушкована|Stewed turkey
+Гуляш яловичий|Beef goulash
+Підлива м’ясна|Meat gravy
+Печінка тушкована|Stewed liver
+Риба запечена з овочами|Baked fish with vegetables
+Хек смажений|Fried hake
+Деруни зі сметаною|Potato pancakes with sour cream
+Картопляники|Potato patties
+Зрази картопляні|Potato zrazy
+Млинці з м’ясом|Pancakes with meat
+Налисники з сиром|Crepes with cheese
+Вареники з капустою|Varenyky with cabbage
+Вареники з вишнями|Varenyky with cherries
+Пельмені зі сметаною|Pelmeni with sour cream
+Мамалига з бринзою|Mamalyga with bryndza
+Банош зі шкварками й бринзою|Banosh with cracklings and bryndza
+Бограч|Bograch
+Куліш|Kulish
+Токан з бринзою|Tokan with bryndza
+Пюре картопляне|Potato purée
+Картопля смажена|Fried potato
+Гречка з маслом|Buckwheat with butter
+Булгур з овочами|Bulgur with vegetables
+Кускус з овочами|Couscous with vegetables
+Перлова каша|Pearl barley porridge
+Пшоняна каша|Millet porridge
+Макарони з маслом|Pasta with butter
+Квасоля тушкована|Stewed beans
+Капуста тушкована|Stewed cabbage
+Овочеве рагу|Vegetable stew
+Том ям з морепродуктами|Tom yum with seafood
+Том кха з куркою|Tom kha with chicken
+Рамен з куркою|Ramen with chicken
+Рамен зі свининою|Ramen with pork
+Місо-суп|Miso soup
+Фо бо|Pho Bo
+Фо га|Pho ga
+Крем-суп грибний|Mushroom cream soup
+Крем-суп гарбузовий|Pumpkin cream soup
+Крем-суп сирний|Cheese cream soup
+Крем-суп броколі|Cream soup broccoli
+Цибулевий суп|Onion soup
+Мінестроне|Minestrone
+Гаспачо|Gazpacho
+Чаудер з морепродуктами|Chowder with seafood
+Чихіртма|Chikhirtma
+Шурпа|Shurpa
+Лагман|Lagman
+Суп сочевичний|Lentil soup
+Суп-пюре з цвітної капусти|Purée soup with cauliflower
+Суп з морепродуктами|Soup with seafood
+Уха з лососем|Fish soup with salmon
+Кімчі-чіге|Kimchi jjigae
+Цезар з креветками|Caesar with shrimp
+Цезар з лососем|Caesar with salmon
+Олів’є з ковбасою|Olivier with sausage
+Олів’є з куркою|Olivier with chicken
+Оселедець під шубою|Herring under coat
+Мімоза з тунцем|Mimosa with tuna
+Вінегрет|Vinaigrette salad
+Крабовий салат|Crab salad
+Капрезе|Caprese
+Нісуаз з тунцем|Niçoise with tuna
+Кобб-салат|Cobb salad
+Табуле|Tabbouleh
+Фатуш|Fattoush
+Коул слоу|Cole slaw
+Салат з печінкою та яблуком|Salad with liver and apple
+Теплий салат з телятиною|Warm salad with veal
+Салат з буряком і фетою|Salad with beetroot and feta
+Салат з хрустким баклажаном|Salad with crispy eggplant
+Салат з авокадо і креветками|Salad with avocado and shrimp
+Салат з тунцем і яйцем|Salad with tuna and egg
+Салат з лососем та авокадо|Salad with salmon and avocado
+Салат з куркою й ананасом|Salad with chicken and pineapple
+Салат з моцарелою і томатами|Salad with mozzarella and tomatoes
+Салат з кіноа та овочами|Salad with quinoa and vegetables
+Поке-салат з лососем|Poke salad with salmon
+Поке-салат з куркою|Poke salad with chicken
+Салат Чука з горіховим соусом|Salad Chuka with nut sauce
+Салат із морепродуктами|Salad with seafood
+Салат з міксом салату, куркою та овочами|Salad with mix lettuce, chicken and vegetables
+Салат з міксом салату, куркою та авокадо|Salad with mix lettuce, chicken and avocado
+Салат з міксом салату, куркою та печеним буряком|Salad with mix lettuce, chicken and roasted beetroot
+Салат з міксом салату, індичкою та овочами|Salad with mix lettuce, turkey and vegetables
+Салат з міксом салату, індичкою та авокадо|Salad with mix lettuce, turkey and avocado
+Салат з міксом салату, індичкою та печеним буряком|Salad with mix lettuce, turkey and roasted beetroot
+Салат з міксом салату, тунцем та овочами|Salad with mix lettuce, tuna and vegetables
+Салат з міксом салату, тунцем та авокадо|Salad with mix lettuce, tuna and avocado
+Салат з міксом салату, тунцем та печеним буряком|Salad with mix lettuce, tuna and roasted beetroot
+Салат з міксом салату, лососем та овочами|Salad with mix lettuce, salmon and vegetables
+Салат з міксом салату, лососем та авокадо|Salad with mix lettuce, salmon and avocado
+Салат з міксом салату, лососем та печеним буряком|Salad with mix lettuce, salmon and roasted beetroot
+Салат з міксом салату, креветками та овочами|Salad with mix lettuce, shrimp and vegetables
+Салат з міксом салату, креветками та авокадо|Salad with mix lettuce, shrimp and avocado
+Салат з міксом салату, креветками та печеним буряком|Salad with mix lettuce, shrimp and roasted beetroot
+Салат з міксом салату, телятиною та овочами|Salad with mix lettuce, veal and vegetables
+Салат з міксом салату, телятиною та авокадо|Salad with mix lettuce, veal and avocado
+Салат з міксом салату, телятиною та печеним буряком|Salad with mix lettuce, veal and roasted beetroot
+Салат з міксом салату, тофу та овочами|Salad with mix lettuce, tofu and vegetables
+Салат з міксом салату, тофу та авокадо|Salad with mix lettuce, tofu and avocado
+Салат з міксом салату, тофу та печеним буряком|Salad with mix lettuce, tofu and roasted beetroot
+Салат з міксом салату, фетою та овочами|Salad with mix lettuce, feta and vegetables
+Салат з міксом салату, фетою та авокадо|Salad with mix lettuce, feta and avocado
+Салат з міксом салату, фетою та печеним буряком|Salad with mix lettuce, feta and roasted beetroot
+Салат з руколою, куркою та овочами|Salad with arugula, chicken and vegetables
+Салат з руколою, куркою та авокадо|Salad with arugula, chicken and avocado
+Салат з руколою, куркою та печеним буряком|Salad with arugula, chicken and roasted beetroot
+Салат з руколою, індичкою та овочами|Salad with arugula, turkey and vegetables
+Салат з руколою, індичкою та авокадо|Salad with arugula, turkey and avocado
+Салат з руколою, індичкою та печеним буряком|Salad with arugula, turkey and roasted beetroot
+Салат з руколою, тунцем та овочами|Salad with arugula, tuna and vegetables
+Салат з руколою, тунцем та авокадо|Salad with arugula, tuna and avocado
+Салат з руколою, тунцем та печеним буряком|Salad with arugula, tuna and roasted beetroot
+Салат з руколою, лососем та овочами|Salad with arugula, salmon and vegetables
+Салат з руколою, лососем та авокадо|Salad with arugula, salmon and avocado
+Салат з руколою, лососем та печеним буряком|Salad with arugula, salmon and roasted beetroot
+Салат з руколою, креветками та овочами|Salad with arugula, shrimp and vegetables
+Салат з руколою, креветками та авокадо|Salad with arugula, shrimp and avocado
+Салат з руколою, креветками та печеним буряком|Salad with arugula, shrimp and roasted beetroot
+Салат з руколою, телятиною та овочами|Salad with arugula, veal and vegetables
+Салат з руколою, телятиною та авокадо|Salad with arugula, veal and avocado
+Салат з руколою, телятиною та печеним буряком|Salad with arugula, veal and roasted beetroot
+Салат з руколою, тофу та овочами|Salad with arugula, tofu and vegetables
+Салат з руколою, тофу та авокадо|Salad with arugula, tofu and avocado
+Салат з руколою, тофу та печеним буряком|Salad with arugula, tofu and roasted beetroot
+Салат з руколою, фетою та овочами|Salad with arugula, feta and vegetables
+Салат з руколою, фетою та авокадо|Salad with arugula, feta and avocado
+Салат з руколою, фетою та печеним буряком|Salad with arugula, feta and roasted beetroot
+Салат з пекінською капустою, куркою та овочами|Salad with napa cabbage, chicken and vegetables
+Салат з пекінською капустою, куркою та авокадо|Salad with napa cabbage, chicken and avocado
+Салат з пекінською капустою, куркою та печеним буряком|Salad with napa cabbage, chicken and roasted beetroot
+Салат з пекінською капустою, індичкою та овочами|Salad with napa cabbage, turkey and vegetables
+Салат з пекінською капустою, індичкою та авокадо|Salad with napa cabbage, turkey and avocado
+Салат з пекінською капустою, індичкою та печеним буряком|Salad with napa cabbage, turkey and roasted beetroot
+Салат з пекінською капустою, тунцем та овочами|Salad with napa cabbage, tuna and vegetables
+Салат з пекінською капустою, тунцем та авокадо|Salad with napa cabbage, tuna and avocado
+Салат з пекінською капустою, тунцем та печеним буряком|Salad with napa cabbage, tuna and roasted beetroot
+Салат з пекінською капустою, лососем та овочами|Salad with napa cabbage, salmon and vegetables
+Салат з пекінською капустою, лососем та авокадо|Salad with napa cabbage, salmon and avocado
+Салат з пекінською капустою, лососем та печеним буряком|Salad with napa cabbage, salmon and roasted beetroot
+Салат з пекінською капустою, креветками та овочами|Salad with napa cabbage, shrimp and vegetables
+Салат з пекінською капустою, креветками та авокадо|Salad with napa cabbage, shrimp and avocado
+Салат з пекінською капустою, креветками та печеним буряком|Salad with napa cabbage, shrimp and roasted beetroot
+Салат з пекінською капустою, телятиною та овочами|Salad with napa cabbage, veal and vegetables
+Салат з пекінською капустою, телятиною та авокадо|Salad with napa cabbage, veal and avocado
+Салат з пекінською капустою, телятиною та печеним буряком|Salad with napa cabbage, veal and roasted beetroot
+Салат з пекінською капустою, тофу та овочами|Salad with napa cabbage, tofu and vegetables
+Салат з пекінською капустою, тофу та авокадо|Salad with napa cabbage, tofu and avocado
+Салат з пекінською капустою, тофу та печеним буряком|Salad with napa cabbage, tofu and roasted beetroot
+Салат з пекінською капустою, фетою та овочами|Salad with napa cabbage, feta and vegetables
+Салат з пекінською капустою, фетою та авокадо|Salad with napa cabbage, feta and avocado
+Салат з пекінською капустою, фетою та печеним буряком|Salad with napa cabbage, feta and roasted beetroot
+Салат з шпинатом, куркою та овочами|Salad with spinach, chicken and vegetables
+Салат з шпинатом, куркою та авокадо|Salad with spinach, chicken and avocado
+Салат з шпинатом, куркою та печеним буряком|Salad with spinach, chicken and roasted beetroot
+Салат з шпинатом, індичкою та овочами|Salad with spinach, turkey and vegetables
+Салат з шпинатом, індичкою та авокадо|Salad with spinach, turkey and avocado
+Салат з шпинатом, індичкою та печеним буряком|Salad with spinach, turkey and roasted beetroot
+Салат з шпинатом, тунцем та овочами|Salad with spinach, tuna and vegetables
+Салат з шпинатом, тунцем та авокадо|Salad with spinach, tuna and avocado
+Салат з шпинатом, тунцем та печеним буряком|Salad with spinach, tuna and roasted beetroot
+Салат з шпинатом, лососем та овочами|Salad with spinach, salmon and vegetables
+Салат з шпинатом, лососем та авокадо|Salad with spinach, salmon and avocado
+Салат з шпинатом, лососем та печеним буряком|Salad with spinach, salmon and roasted beetroot
+Салат з шпинатом, креветками та овочами|Salad with spinach, shrimp and vegetables
+Салат з шпинатом, креветками та авокадо|Salad with spinach, shrimp and avocado
+Салат з шпинатом, креветками та печеним буряком|Salad with spinach, shrimp and roasted beetroot
+Салат з шпинатом, телятиною та овочами|Salad with spinach, veal and vegetables
+Салат з шпинатом, телятиною та авокадо|Salad with spinach, veal and avocado
+Салат з шпинатом, телятиною та печеним буряком|Salad with spinach, veal and roasted beetroot
+Салат з шпинатом, тофу та овочами|Salad with spinach, tofu and vegetables
+Салат з шпинатом, тофу та авокадо|Salad with spinach, tofu and avocado
+Салат з шпинатом, тофу та печеним буряком|Salad with spinach, tofu and roasted beetroot
+Салат з шпинатом, фетою та овочами|Salad with spinach, feta and vegetables
+Салат з шпинатом, фетою та авокадо|Salad with spinach, feta and avocado
+Салат з шпинатом, фетою та печеним буряком|Salad with spinach, feta and roasted beetroot
+Гункан з лососем|Gunkan with salmon
+Хосомакі з лососем|Hosomaki with salmon
+Футомакі з лососем|Futomaki with salmon
+Рол Філадельфія з лососем|Roll Philadelphia with salmon
+Рол Каліфорнія з лососем|Roll California with salmon
+Рол темпура з лососем|Roll tempura with salmon
+Запечений рол з лососем|Baked roll with salmon
+Нігірі з тунцем|Nigiri with tuna
+Гункан з тунцем|Gunkan with tuna
+Хосомакі з тунцем|Hosomaki with tuna
+Футомакі з тунцем|Futomaki with tuna
+Рол Філадельфія з тунцем|Roll Philadelphia with tuna
+Рол Каліфорнія з тунцем|Roll California with tuna
+Рол темпура з тунцем|Roll tempura with tuna
+Запечений рол з тунцем|Baked roll with tuna
+Нігірі з вугром|Nigiri with eel
+Гункан з вугром|Gunkan with eel
+Хосомакі з вугром|Hosomaki with eel
+Футомакі з вугром|Futomaki with eel
+Рол Філадельфія з вугром|Roll Philadelphia with eel
+Рол Каліфорнія з вугром|Roll California with eel
+Рол темпура з вугром|Roll tempura with eel
+Запечений рол з вугром|Baked roll with eel
+Нігірі з креветкою|Nigiri with shrimp
+Гункан з креветкою|Gunkan with shrimp
+Хосомакі з креветкою|Hosomaki with shrimp
+Футомакі з креветкою|Futomaki with shrimp
+Рол Філадельфія з креветкою|Roll Philadelphia with shrimp
+Рол Каліфорнія з креветкою|Roll California with shrimp
+Рол темпура з креветкою|Roll tempura with shrimp
+Запечений рол з креветкою|Baked roll with shrimp
+Нігірі з крабом|Nigiri with crab
+Гункан з крабом|Gunkan with crab
+Хосомакі з крабом|Hosomaki with crab
+Футомакі з крабом|Futomaki with crab
+Рол Філадельфія з крабом|Roll Philadelphia with crab
+Рол Каліфорнія з крабом|Roll California with crab
+Рол темпура з крабом|Roll tempura with crab
+Запечений рол з крабом|Baked roll with crab
+Нігірі з гребінцем|Nigiri with scallop
+Гункан з гребінцем|Gunkan with scallop
+Хосомакі з гребінцем|Hosomaki with scallop
+Футомакі з гребінцем|Futomaki with scallop
+Рол Філадельфія з гребінцем|Roll Philadelphia with scallop
+Рол Каліфорнія з гребінцем|Roll California with scallop
+Рол темпура з гребінцем|Roll tempura with scallop
+Запечений рол з гребінцем|Baked roll with scallop
+Нігірі з авокадо|Nigiri with avocado
+Гункан з авокадо|Gunkan with avocado
+Хосомакі з авокадо|Hosomaki with avocado
+Футомакі з авокадо|Futomaki with avocado
+Рол Філадельфія з авокадо|Roll Philadelphia with avocado
+Рол Каліфорнія з авокадо|Roll California with avocado
+Рол темпура з авокадо|Roll tempura with avocado
+Запечений рол з авокадо|Baked roll with avocado
+Нігірі з огірком|Nigiri with cucumber
+Гункан з огірком|Gunkan with cucumber
+Хосомакі з огірком|Hosomaki with cucumber
+Футомакі з огірком|Futomaki with cucumber
+Рол Філадельфія з огірком|Roll Philadelphia with cucumber
+Рол Каліфорнія з огірком|Roll California with cucumber
+Рол темпура з огірком|Roll tempura with cucumber
+Запечений рол з огірком|Baked roll with cucumber
+Нігірі з тофу|Nigiri with tofu
+Гункан з тофу|Gunkan with tofu
+Хосомакі з тофу|Hosomaki with tofu
+Футомакі з тофу|Futomaki with tofu
+Рол Філадельфія з тофу|Roll Philadelphia with tofu
+Рол Каліфорнія з тофу|Roll California with tofu
+Рол темпура з тофу|Roll tempura with tofu
+Запечений рол з тофу|Baked roll with tofu
+Сет класичних ролів|Set classic rolls
+Сет Філадельфія|Set Philadelphia
+Сет Каліфорнія|Set California
+Сет гарячих ролів|Set hot rolls
+Сет запечених ролів|Set baked rolls
+Сет з лососем|Set with salmon
+Сет з вугром|Set with eel
+Сет без сирої риби|Set without raw fish
+Вегетаріанський суші-сет|Vegetarian sushi set
+Суші-сет асорті|Sushi set assorted
+Сашимі асорті|Sashimi assorted
+Поке з лососем|Poke with salmon
+Поке з тунцем|Poke with tuna
+Поке з креветкою|Poke with shrimp
+Поке з куркою|Poke with chicken
+Поке з тофу|Poke with tofu
+WOK з яєчною локшиною, куркою та теріякі|WOK with egg noodles, chicken and teriyaki
+WOK з яєчною локшиною, куркою та кисло-солодким соусом|WOK with egg noodles, chicken and sweet and sour sauce
+WOK з яєчною локшиною, куркою та устричним соусом|WOK with egg noodles, chicken and oyster sauce
+WOK з яєчною локшиною, куркою та соусом пад тай|WOK with egg noodles, chicken and sauce pad Thai
+WOK з яєчною локшиною, куркою та вершковим соусом|WOK with egg noodles, chicken and creamy sauce
+WOK з яєчною локшиною, куркою та гострим соусом|WOK with egg noodles, chicken and spicy sauce
+WOK з яєчною локшиною, куркою та соусом карі|WOK with egg noodles, chicken and sauce curry
+WOK з яєчною локшиною, куркою та часниковим соусом|WOK with egg noodles, chicken and garlic sauce
+WOK з яєчною локшиною, індичкою та теріякі|WOK with egg noodles, turkey and teriyaki
+WOK з яєчною локшиною, індичкою та кисло-солодким соусом|WOK with egg noodles, turkey and sweet and sour sauce
+WOK з яєчною локшиною, індичкою та устричним соусом|WOK with egg noodles, turkey and oyster sauce
+WOK з яєчною локшиною, індичкою та соусом пад тай|WOK with egg noodles, turkey and sauce pad Thai
+WOK з яєчною локшиною, індичкою та вершковим соусом|WOK with egg noodles, turkey and creamy sauce
+WOK з яєчною локшиною, індичкою та гострим соусом|WOK with egg noodles, turkey and spicy sauce
+WOK з яєчною локшиною, індичкою та соусом карі|WOK with egg noodles, turkey and sauce curry
+WOK з яєчною локшиною, індичкою та часниковим соусом|WOK with egg noodles, turkey and garlic sauce
+WOK з яєчною локшиною, яловичиною та теріякі|WOK with egg noodles, beef and teriyaki
+WOK з яєчною локшиною, яловичиною та кисло-солодким соусом|WOK with egg noodles, beef and sweet and sour sauce
+WOK з яєчною локшиною, яловичиною та устричним соусом|WOK with egg noodles, beef and oyster sauce
+WOK з яєчною локшиною, яловичиною та соусом пад тай|WOK with egg noodles, beef and sauce pad Thai
+WOK з яєчною локшиною, яловичиною та вершковим соусом|WOK with egg noodles, beef and creamy sauce
+WOK з яєчною локшиною, яловичиною та гострим соусом|WOK with egg noodles, beef and spicy sauce
+WOK з яєчною локшиною, яловичиною та соусом карі|WOK with egg noodles, beef and sauce curry
+WOK з яєчною локшиною, яловичиною та часниковим соусом|WOK with egg noodles, beef and garlic sauce
+WOK з яєчною локшиною, свининою та теріякі|WOK with egg noodles, pork and teriyaki
+WOK з яєчною локшиною, свининою та кисло-солодким соусом|WOK with egg noodles, pork and sweet and sour sauce
+WOK з яєчною локшиною, свининою та устричним соусом|WOK with egg noodles, pork and oyster sauce
+WOK з яєчною локшиною, свининою та соусом пад тай|WOK with egg noodles, pork and sauce pad Thai
+WOK з яєчною локшиною, свининою та вершковим соусом|WOK with egg noodles, pork and creamy sauce
+WOK з яєчною локшиною, свининою та гострим соусом|WOK with egg noodles, pork and spicy sauce
+WOK з яєчною локшиною, свининою та соусом карі|WOK with egg noodles, pork and sauce curry
+WOK з яєчною локшиною, свининою та часниковим соусом|WOK with egg noodles, pork and garlic sauce
+WOK з яєчною локшиною, креветками та теріякі|WOK with egg noodles, shrimp and teriyaki
+WOK з яєчною локшиною, креветками та кисло-солодким соусом|WOK with egg noodles, shrimp and sweet and sour sauce
+WOK з яєчною локшиною, креветками та устричним соусом|WOK with egg noodles, shrimp and oyster sauce
+WOK з яєчною локшиною, креветками та соусом пад тай|WOK with egg noodles, shrimp and sauce pad Thai
+WOK з яєчною локшиною, креветками та вершковим соусом|WOK with egg noodles, shrimp and creamy sauce
+WOK з яєчною локшиною, креветками та гострим соусом|WOK with egg noodles, shrimp and spicy sauce
+WOK з яєчною локшиною, креветками та соусом карі|WOK with egg noodles, shrimp and sauce curry
+WOK з яєчною локшиною, креветками та часниковим соусом|WOK with egg noodles, shrimp and garlic sauce
+WOK з яєчною локшиною, морепродуктами та теріякі|WOK with egg noodles, seafood and teriyaki
+WOK з яєчною локшиною, морепродуктами та кисло-солодким соусом|WOK with egg noodles, seafood and sweet and sour sauce
+WOK з яєчною локшиною, морепродуктами та устричним соусом|WOK with egg noodles, seafood and oyster sauce
+WOK з яєчною локшиною, морепродуктами та соусом пад тай|WOK with egg noodles, seafood and sauce pad Thai
+WOK з яєчною локшиною, морепродуктами та вершковим соусом|WOK with egg noodles, seafood and creamy sauce
+WOK з яєчною локшиною, морепродуктами та гострим соусом|WOK with egg noodles, seafood and spicy sauce
+WOK з яєчною локшиною, морепродуктами та соусом карі|WOK with egg noodles, seafood and sauce curry
+WOK з яєчною локшиною, морепродуктами та часниковим соусом|WOK with egg noodles, seafood and garlic sauce
+WOK з яєчною локшиною, лососем та теріякі|WOK with egg noodles, salmon and teriyaki
+WOK з яєчною локшиною, лососем та кисло-солодким соусом|WOK with egg noodles, salmon and sweet and sour sauce
+WOK з яєчною локшиною, лососем та устричним соусом|WOK with egg noodles, salmon and oyster sauce
+WOK з яєчною локшиною, лососем та соусом пад тай|WOK with egg noodles, salmon and sauce pad Thai
+WOK з яєчною локшиною, лососем та вершковим соусом|WOK with egg noodles, salmon and creamy sauce
+WOK з яєчною локшиною, лососем та гострим соусом|WOK with egg noodles, salmon and spicy sauce
+WOK з яєчною локшиною, лососем та соусом карі|WOK with egg noodles, salmon and sauce curry
+WOK з яєчною локшиною, лососем та часниковим соусом|WOK with egg noodles, salmon and garlic sauce
+WOK з яєчною локшиною, тофу та теріякі|WOK with egg noodles, tofu and teriyaki
+WOK з яєчною локшиною, тофу та кисло-солодким соусом|WOK with egg noodles, tofu and sweet and sour sauce
+WOK з яєчною локшиною, тофу та устричним соусом|WOK with egg noodles, tofu and oyster sauce
+WOK з яєчною локшиною, тофу та соусом пад тай|WOK with egg noodles, tofu and sauce pad Thai
+WOK з яєчною локшиною, тофу та вершковим соусом|WOK with egg noodles, tofu and creamy sauce
+WOK з яєчною локшиною, тофу та гострим соусом|WOK with egg noodles, tofu and spicy sauce
+WOK з яєчною локшиною, тофу та соусом карі|WOK with egg noodles, tofu and sauce curry
+WOK з яєчною локшиною, тофу та часниковим соусом|WOK with egg noodles, tofu and garlic sauce
+WOK з яєчною локшиною, овочами та теріякі|WOK with egg noodles, vegetables and teriyaki
+WOK з яєчною локшиною, овочами та кисло-солодким соусом|WOK with egg noodles, vegetables and sweet and sour sauce
+WOK з яєчною локшиною, овочами та устричним соусом|WOK with egg noodles, vegetables and oyster sauce
+WOK з яєчною локшиною, овочами та соусом пад тай|WOK with egg noodles, vegetables and sauce pad Thai
+WOK з яєчною локшиною, овочами та вершковим соусом|WOK with egg noodles, vegetables and creamy sauce
+WOK з яєчною локшиною, овочами та гострим соусом|WOK with egg noodles, vegetables and spicy sauce
+WOK з яєчною локшиною, овочами та соусом карі|WOK with egg noodles, vegetables and sauce curry
+WOK з яєчною локшиною, овочами та часниковим соусом|WOK with egg noodles, vegetables and garlic sauce
+WOK з рисовою локшиною, куркою та теріякі|WOK with rice noodles, chicken and teriyaki
+WOK з рисовою локшиною, куркою та кисло-солодким соусом|WOK with rice noodles, chicken and sweet and sour sauce
+WOK з рисовою локшиною, куркою та устричним соусом|WOK with rice noodles, chicken and oyster sauce
+WOK з рисовою локшиною, куркою та соусом пад тай|WOK with rice noodles, chicken and sauce pad Thai
+WOK з рисовою локшиною, куркою та вершковим соусом|WOK with rice noodles, chicken and creamy sauce
+WOK з рисовою локшиною, куркою та гострим соусом|WOK with rice noodles, chicken and spicy sauce
+WOK з рисовою локшиною, куркою та соусом карі|WOK with rice noodles, chicken and sauce curry
+WOK з рисовою локшиною, куркою та часниковим соусом|WOK with rice noodles, chicken and garlic sauce
+WOK з рисовою локшиною, індичкою та теріякі|WOK with rice noodles, turkey and teriyaki
+WOK з рисовою локшиною, індичкою та кисло-солодким соусом|WOK with rice noodles, turkey and sweet and sour sauce
+WOK з рисовою локшиною, індичкою та устричним соусом|WOK with rice noodles, turkey and oyster sauce
+WOK з рисовою локшиною, індичкою та соусом пад тай|WOK with rice noodles, turkey and sauce pad Thai
+WOK з рисовою локшиною, індичкою та вершковим соусом|WOK with rice noodles, turkey and creamy sauce
+WOK з рисовою локшиною, індичкою та гострим соусом|WOK with rice noodles, turkey and spicy sauce
+WOK з рисовою локшиною, індичкою та соусом карі|WOK with rice noodles, turkey and sauce curry
+WOK з рисовою локшиною, індичкою та часниковим соусом|WOK with rice noodles, turkey and garlic sauce
+WOK з рисовою локшиною, яловичиною та теріякі|WOK with rice noodles, beef and teriyaki
+WOK з рисовою локшиною, яловичиною та кисло-солодким соусом|WOK with rice noodles, beef and sweet and sour sauce
+WOK з рисовою локшиною, яловичиною та устричним соусом|WOK with rice noodles, beef and oyster sauce
+WOK з рисовою локшиною, яловичиною та соусом пад тай|WOK with rice noodles, beef and sauce pad Thai
+WOK з рисовою локшиною, яловичиною та вершковим соусом|WOK with rice noodles, beef and creamy sauce
+WOK з рисовою локшиною, яловичиною та гострим соусом|WOK with rice noodles, beef and spicy sauce
+WOK з рисовою локшиною, яловичиною та соусом карі|WOK with rice noodles, beef and sauce curry
+WOK з рисовою локшиною, яловичиною та часниковим соусом|WOK with rice noodles, beef and garlic sauce
+WOK з рисовою локшиною, свининою та теріякі|WOK with rice noodles, pork and teriyaki
+WOK з рисовою локшиною, свининою та кисло-солодким соусом|WOK with rice noodles, pork and sweet and sour sauce
+WOK з рисовою локшиною, свининою та устричним соусом|WOK with rice noodles, pork and oyster sauce
+WOK з рисовою локшиною, свининою та соусом пад тай|WOK with rice noodles, pork and sauce pad Thai
+WOK з рисовою локшиною, свининою та вершковим соусом|WOK with rice noodles, pork and creamy sauce
+WOK з рисовою локшиною, свининою та гострим соусом|WOK with rice noodles, pork and spicy sauce
+WOK з рисовою локшиною, свининою та соусом карі|WOK with rice noodles, pork and sauce curry
+WOK з рисовою локшиною, свининою та часниковим соусом|WOK with rice noodles, pork and garlic sauce
+WOK з рисовою локшиною, креветками та теріякі|WOK with rice noodles, shrimp and teriyaki
+WOK з рисовою локшиною, креветками та кисло-солодким соусом|WOK with rice noodles, shrimp and sweet and sour sauce
+WOK з рисовою локшиною, креветками та устричним соусом|WOK with rice noodles, shrimp and oyster sauce
+WOK з рисовою локшиною, креветками та соусом пад тай|WOK with rice noodles, shrimp and sauce pad Thai
+WOK з рисовою локшиною, креветками та вершковим соусом|WOK with rice noodles, shrimp and creamy sauce
+WOK з рисовою локшиною, креветками та гострим соусом|WOK with rice noodles, shrimp and spicy sauce
+WOK з рисовою локшиною, креветками та соусом карі|WOK with rice noodles, shrimp and sauce curry
+WOK з рисовою локшиною, креветками та часниковим соусом|WOK with rice noodles, shrimp and garlic sauce
+WOK з рисовою локшиною, морепродуктами та теріякі|WOK with rice noodles, seafood and teriyaki
+WOK з рисовою локшиною, морепродуктами та кисло-солодким соусом|WOK with rice noodles, seafood and sweet and sour sauce
+WOK з рисовою локшиною, морепродуктами та устричним соусом|WOK with rice noodles, seafood and oyster sauce
+WOK з рисовою локшиною, морепродуктами та соусом пад тай|WOK with rice noodles, seafood and sauce pad Thai
+WOK з рисовою локшиною, морепродуктами та вершковим соусом|WOK with rice noodles, seafood and creamy sauce
+WOK з рисовою локшиною, морепродуктами та гострим соусом|WOK with rice noodles, seafood and spicy sauce
+WOK з рисовою локшиною, морепродуктами та соусом карі|WOK with rice noodles, seafood and sauce curry
+WOK з рисовою локшиною, морепродуктами та часниковим соусом|WOK with rice noodles, seafood and garlic sauce
+WOK з рисовою локшиною, лососем та теріякі|WOK with rice noodles, salmon and teriyaki
+WOK з рисовою локшиною, лососем та кисло-солодким соусом|WOK with rice noodles, salmon and sweet and sour sauce
+WOK з рисовою локшиною, лососем та устричним соусом|WOK with rice noodles, salmon and oyster sauce
+WOK з рисовою локшиною, лососем та соусом пад тай|WOK with rice noodles, salmon and sauce pad Thai
+WOK з рисовою локшиною, лососем та вершковим соусом|WOK with rice noodles, salmon and creamy sauce
+WOK з рисовою локшиною, лососем та гострим соусом|WOK with rice noodles, salmon and spicy sauce
+WOK з рисовою локшиною, лососем та соусом карі|WOK with rice noodles, salmon and sauce curry
+WOK з рисовою локшиною, лососем та часниковим соусом|WOK with rice noodles, salmon and garlic sauce
+WOK з рисовою локшиною, тофу та теріякі|WOK with rice noodles, tofu and teriyaki
+WOK з рисовою локшиною, тофу та кисло-солодким соусом|WOK with rice noodles, tofu and sweet and sour sauce
+WOK з рисовою локшиною, тофу та устричним соусом|WOK with rice noodles, tofu and oyster sauce
+WOK з рисовою локшиною, тофу та соусом пад тай|WOK with rice noodles, tofu and sauce pad Thai
+WOK з рисовою локшиною, тофу та вершковим соусом|WOK with rice noodles, tofu and creamy sauce
+WOK з рисовою локшиною, тофу та гострим соусом|WOK with rice noodles, tofu and spicy sauce
+WOK з рисовою локшиною, тофу та соусом карі|WOK with rice noodles, tofu and sauce curry
+WOK з рисовою локшиною, тофу та часниковим соусом|WOK with rice noodles, tofu and garlic sauce
+WOK з рисовою локшиною, овочами та теріякі|WOK with rice noodles, vegetables and teriyaki
+WOK з рисовою локшиною, овочами та кисло-солодким соусом|WOK with rice noodles, vegetables and sweet and sour sauce
+WOK з рисовою локшиною, овочами та устричним соусом|WOK with rice noodles, vegetables and oyster sauce
+WOK з рисовою локшиною, овочами та соусом пад тай|WOK with rice noodles, vegetables and sauce pad Thai
+WOK з рисовою локшиною, овочами та вершковим соусом|WOK with rice noodles, vegetables and creamy sauce
+WOK з рисовою локшиною, овочами та гострим соусом|WOK with rice noodles, vegetables and spicy sauce
+WOK з рисовою локшиною, овочами та соусом карі|WOK with rice noodles, vegetables and sauce curry
+WOK з рисовою локшиною, овочами та часниковим соусом|WOK with rice noodles, vegetables and garlic sauce
+WOK з локшиною удон, куркою та теріякі|WOK with noodles udon, chicken and teriyaki
+WOK з локшиною удон, куркою та кисло-солодким соусом|WOK with noodles udon, chicken and sweet and sour sauce
+WOK з локшиною удон, куркою та устричним соусом|WOK with noodles udon, chicken and oyster sauce
+WOK з локшиною удон, куркою та соусом пад тай|WOK with noodles udon, chicken and sauce pad Thai
+WOK з локшиною удон, куркою та вершковим соусом|WOK with noodles udon, chicken and creamy sauce
+WOK з локшиною удон, куркою та гострим соусом|WOK with noodles udon, chicken and spicy sauce
+WOK з локшиною удон, куркою та соусом карі|WOK with noodles udon, chicken and sauce curry
+WOK з локшиною удон, куркою та часниковим соусом|WOK with noodles udon, chicken and garlic sauce
+WOK з локшиною удон, індичкою та теріякі|WOK with noodles udon, turkey and teriyaki
+WOK з локшиною удон, індичкою та кисло-солодким соусом|WOK with noodles udon, turkey and sweet and sour sauce
+WOK з локшиною удон, індичкою та устричним соусом|WOK with noodles udon, turkey and oyster sauce
+WOK з локшиною удон, індичкою та соусом пад тай|WOK with noodles udon, turkey and sauce pad Thai
+WOK з локшиною удон, індичкою та вершковим соусом|WOK with noodles udon, turkey and creamy sauce
+WOK з локшиною удон, індичкою та гострим соусом|WOK with noodles udon, turkey and spicy sauce
+WOK з локшиною удон, індичкою та соусом карі|WOK with noodles udon, turkey and sauce curry
+WOK з локшиною удон, індичкою та часниковим соусом|WOK with noodles udon, turkey and garlic sauce
+WOK з локшиною удон, яловичиною та теріякі|WOK with noodles udon, beef and teriyaki
+WOK з локшиною удон, яловичиною та кисло-солодким соусом|WOK with noodles udon, beef and sweet and sour sauce
+WOK з локшиною удон, яловичиною та устричним соусом|WOK with noodles udon, beef and oyster sauce
+WOK з локшиною удон, яловичиною та соусом пад тай|WOK with noodles udon, beef and sauce pad Thai
+WOK з локшиною удон, яловичиною та вершковим соусом|WOK with noodles udon, beef and creamy sauce
+WOK з локшиною удон, яловичиною та гострим соусом|WOK with noodles udon, beef and spicy sauce
+WOK з локшиною удон, яловичиною та соусом карі|WOK with noodles udon, beef and sauce curry
+WOK з локшиною удон, яловичиною та часниковим соусом|WOK with noodles udon, beef and garlic sauce
+WOK з локшиною удон, свининою та теріякі|WOK with noodles udon, pork and teriyaki
+WOK з локшиною удон, свининою та кисло-солодким соусом|WOK with noodles udon, pork and sweet and sour sauce
+WOK з локшиною удон, свининою та устричним соусом|WOK with noodles udon, pork and oyster sauce
+WOK з локшиною удон, свининою та соусом пад тай|WOK with noodles udon, pork and sauce pad Thai
+WOK з локшиною удон, свининою та вершковим соусом|WOK with noodles udon, pork and creamy sauce
+WOK з локшиною удон, свининою та гострим соусом|WOK with noodles udon, pork and spicy sauce
+WOK з локшиною удон, свининою та соусом карі|WOK with noodles udon, pork and sauce curry
+WOK з локшиною удон, свининою та часниковим соусом|WOK with noodles udon, pork and garlic sauce
+WOK з локшиною удон, креветками та теріякі|WOK with noodles udon, shrimp and teriyaki
+WOK з локшиною удон, креветками та кисло-солодким соусом|WOK with noodles udon, shrimp and sweet and sour sauce
+WOK з локшиною удон, креветками та устричним соусом|WOK with noodles udon, shrimp and oyster sauce
+WOK з локшиною удон, креветками та соусом пад тай|WOK with noodles udon, shrimp and sauce pad Thai
+WOK з локшиною удон, креветками та вершковим соусом|WOK with noodles udon, shrimp and creamy sauce
+WOK з локшиною удон, креветками та гострим соусом|WOK with noodles udon, shrimp and spicy sauce
+WOK з локшиною удон, креветками та соусом карі|WOK with noodles udon, shrimp and sauce curry
+WOK з локшиною удон, креветками та часниковим соусом|WOK with noodles udon, shrimp and garlic sauce
+WOK з локшиною удон, морепродуктами та теріякі|WOK with noodles udon, seafood and teriyaki
+WOK з локшиною удон, морепродуктами та кисло-солодким соусом|WOK with noodles udon, seafood and sweet and sour sauce
+WOK з локшиною удон, морепродуктами та устричним соусом|WOK with noodles udon, seafood and oyster sauce
+WOK з локшиною удон, морепродуктами та соусом пад тай|WOK with noodles udon, seafood and sauce pad Thai
+WOK з локшиною удон, морепродуктами та вершковим соусом|WOK with noodles udon, seafood and creamy sauce
+WOK з локшиною удон, морепродуктами та гострим соусом|WOK with noodles udon, seafood and spicy sauce
+WOK з локшиною удон, морепродуктами та соусом карі|WOK with noodles udon, seafood and sauce curry
+WOK з локшиною удон, морепродуктами та часниковим соусом|WOK with noodles udon, seafood and garlic sauce
+WOK з локшиною удон, лососем та теріякі|WOK with noodles udon, salmon and teriyaki
+WOK з локшиною удон, лососем та кисло-солодким соусом|WOK with noodles udon, salmon and sweet and sour sauce
+WOK з локшиною удон, лососем та устричним соусом|WOK with noodles udon, salmon and oyster sauce
+WOK з локшиною удон, лососем та соусом пад тай|WOK with noodles udon, salmon and sauce pad Thai
+WOK з локшиною удон, лососем та вершковим соусом|WOK with noodles udon, salmon and creamy sauce
+WOK з локшиною удон, лососем та гострим соусом|WOK with noodles udon, salmon and spicy sauce
+WOK з локшиною удон, лососем та соусом карі|WOK with noodles udon, salmon and sauce curry
+WOK з локшиною удон, лососем та часниковим соусом|WOK with noodles udon, salmon and garlic sauce
+WOK з локшиною удон, тофу та теріякі|WOK with noodles udon, tofu and teriyaki
+WOK з локшиною удон, тофу та кисло-солодким соусом|WOK with noodles udon, tofu and sweet and sour sauce
+WOK з локшиною удон, тофу та устричним соусом|WOK with noodles udon, tofu and oyster sauce
+WOK з локшиною удон, тофу та соусом пад тай|WOK with noodles udon, tofu and sauce pad Thai
+WOK з локшиною удон, тофу та вершковим соусом|WOK with noodles udon, tofu and creamy sauce
+WOK з локшиною удон, тофу та гострим соусом|WOK with noodles udon, tofu and spicy sauce
+WOK з локшиною удон, тофу та соусом карі|WOK with noodles udon, tofu and sauce curry
+WOK з локшиною удон, тофу та часниковим соусом|WOK with noodles udon, tofu and garlic sauce
+WOK з локшиною удон, овочами та теріякі|WOK with noodles udon, vegetables and teriyaki
+WOK з локшиною удон, овочами та кисло-солодким соусом|WOK with noodles udon, vegetables and sweet and sour sauce
+WOK з локшиною удон, овочами та устричним соусом|WOK with noodles udon, vegetables and oyster sauce
+WOK з локшиною удон, овочами та соусом пад тай|WOK with noodles udon, vegetables and sauce pad Thai
+WOK з локшиною удон, овочами та вершковим соусом|WOK with noodles udon, vegetables and creamy sauce
+WOK з локшиною удон, овочами та гострим соусом|WOK with noodles udon, vegetables and spicy sauce
+WOK з локшиною удон, овочами та соусом карі|WOK with noodles udon, vegetables and sauce curry
+WOK з локшиною удон, овочами та часниковим соусом|WOK with noodles udon, vegetables and garlic sauce
+WOK з локшиною соба, куркою та теріякі|WOK with noodles soba, chicken and teriyaki
+WOK з локшиною соба, куркою та кисло-солодким соусом|WOK with noodles soba, chicken and sweet and sour sauce
+WOK з локшиною соба, куркою та устричним соусом|WOK with noodles soba, chicken and oyster sauce
+WOK з локшиною соба, куркою та соусом пад тай|WOK with noodles soba, chicken and sauce pad Thai
+WOK з локшиною соба, куркою та вершковим соусом|WOK with noodles soba, chicken and creamy sauce
+WOK з локшиною соба, куркою та гострим соусом|WOK with noodles soba, chicken and spicy sauce
+WOK з локшиною соба, куркою та соусом карі|WOK with noodles soba, chicken and sauce curry
+WOK з локшиною соба, куркою та часниковим соусом|WOK with noodles soba, chicken and garlic sauce
+WOK з локшиною соба, індичкою та теріякі|WOK with noodles soba, turkey and teriyaki
+WOK з локшиною соба, індичкою та кисло-солодким соусом|WOK with noodles soba, turkey and sweet and sour sauce
+WOK з локшиною соба, індичкою та устричним соусом|WOK with noodles soba, turkey and oyster sauce
+WOK з локшиною соба, індичкою та соусом пад тай|WOK with noodles soba, turkey and sauce pad Thai
+WOK з локшиною соба, індичкою та вершковим соусом|WOK with noodles soba, turkey and creamy sauce
+WOK з локшиною соба, індичкою та гострим соусом|WOK with noodles soba, turkey and spicy sauce
+WOK з локшиною соба, індичкою та соусом карі|WOK with noodles soba, turkey and sauce curry
+WOK з локшиною соба, індичкою та часниковим соусом|WOK with noodles soba, turkey and garlic sauce
+WOK з локшиною соба, яловичиною та теріякі|WOK with noodles soba, beef and teriyaki
+WOK з локшиною соба, яловичиною та кисло-солодким соусом|WOK with noodles soba, beef and sweet and sour sauce
+WOK з локшиною соба, яловичиною та устричним соусом|WOK with noodles soba, beef and oyster sauce
+WOK з локшиною соба, яловичиною та соусом пад тай|WOK with noodles soba, beef and sauce pad Thai
+WOK з локшиною соба, яловичиною та вершковим соусом|WOK with noodles soba, beef and creamy sauce
+WOK з локшиною соба, яловичиною та гострим соусом|WOK with noodles soba, beef and spicy sauce
+WOK з локшиною соба, яловичиною та соусом карі|WOK with noodles soba, beef and sauce curry
+WOK з локшиною соба, яловичиною та часниковим соусом|WOK with noodles soba, beef and garlic sauce
+WOK з локшиною соба, свининою та теріякі|WOK with noodles soba, pork and teriyaki
+WOK з локшиною соба, свининою та кисло-солодким соусом|WOK with noodles soba, pork and sweet and sour sauce
+WOK з локшиною соба, свининою та устричним соусом|WOK with noodles soba, pork and oyster sauce
+WOK з локшиною соба, свининою та соусом пад тай|WOK with noodles soba, pork and sauce pad Thai
+WOK з локшиною соба, свининою та вершковим соусом|WOK with noodles soba, pork and creamy sauce
+WOK з локшиною соба, свининою та гострим соусом|WOK with noodles soba, pork and spicy sauce
+WOK з локшиною соба, свининою та соусом карі|WOK with noodles soba, pork and sauce curry
+WOK з локшиною соба, свининою та часниковим соусом|WOK with noodles soba, pork and garlic sauce
+WOK з локшиною соба, креветками та теріякі|WOK with noodles soba, shrimp and teriyaki
+WOK з локшиною соба, креветками та кисло-солодким соусом|WOK with noodles soba, shrimp and sweet and sour sauce
+WOK з локшиною соба, креветками та устричним соусом|WOK with noodles soba, shrimp and oyster sauce
+WOK з локшиною соба, креветками та соусом пад тай|WOK with noodles soba, shrimp and sauce pad Thai
+WOK з локшиною соба, креветками та вершковим соусом|WOK with noodles soba, shrimp and creamy sauce
+WOK з локшиною соба, креветками та гострим соусом|WOK with noodles soba, shrimp and spicy sauce
+WOK з локшиною соба, креветками та соусом карі|WOK with noodles soba, shrimp and sauce curry
+WOK з локшиною соба, креветками та часниковим соусом|WOK with noodles soba, shrimp and garlic sauce
+WOK з локшиною соба, морепродуктами та теріякі|WOK with noodles soba, seafood and teriyaki
+WOK з локшиною соба, морепродуктами та кисло-солодким соусом|WOK with noodles soba, seafood and sweet and sour sauce
+WOK з локшиною соба, морепродуктами та устричним соусом|WOK with noodles soba, seafood and oyster sauce
+WOK з локшиною соба, морепродуктами та соусом пад тай|WOK with noodles soba, seafood and sauce pad Thai
+WOK з локшиною соба, морепродуктами та вершковим соусом|WOK with noodles soba, seafood and creamy sauce
+WOK з локшиною соба, морепродуктами та гострим соусом|WOK with noodles soba, seafood and spicy sauce
+WOK з локшиною соба, морепродуктами та соусом карі|WOK with noodles soba, seafood and sauce curry
+WOK з локшиною соба, морепродуктами та часниковим соусом|WOK with noodles soba, seafood and garlic sauce
+WOK з локшиною соба, лососем та теріякі|WOK with noodles soba, salmon and teriyaki
+WOK з локшиною соба, лососем та кисло-солодким соусом|WOK with noodles soba, salmon and sweet and sour sauce
+WOK з локшиною соба, лососем та устричним соусом|WOK with noodles soba, salmon and oyster sauce
+WOK з локшиною соба, лососем та соусом пад тай|WOK with noodles soba, salmon and sauce pad Thai
+WOK з локшиною соба, лососем та вершковим соусом|WOK with noodles soba, salmon and creamy sauce
+WOK з локшиною соба, лососем та гострим соусом|WOK with noodles soba, salmon and spicy sauce
+WOK з локшиною соба, лососем та соусом карі|WOK with noodles soba, salmon and sauce curry
+WOK з локшиною соба, лососем та часниковим соусом|WOK with noodles soba, salmon and garlic sauce
+WOK з локшиною соба, тофу та теріякі|WOK with noodles soba, tofu and teriyaki
+WOK з локшиною соба, тофу та кисло-солодким соусом|WOK with noodles soba, tofu and sweet and sour sauce
+WOK з локшиною соба, тофу та устричним соусом|WOK with noodles soba, tofu and oyster sauce
+WOK з локшиною соба, тофу та соусом пад тай|WOK with noodles soba, tofu and sauce pad Thai
+WOK з локшиною соба, тофу та вершковим соусом|WOK with noodles soba, tofu and creamy sauce
+WOK з локшиною соба, тофу та гострим соусом|WOK with noodles soba, tofu and spicy sauce
+WOK з локшиною соба, тофу та соусом карі|WOK with noodles soba, tofu and sauce curry
+WOK з локшиною соба, тофу та часниковим соусом|WOK with noodles soba, tofu and garlic sauce
+WOK з локшиною соба, овочами та теріякі|WOK with noodles soba, vegetables and teriyaki
+WOK з локшиною соба, овочами та кисло-солодким соусом|WOK with noodles soba, vegetables and sweet and sour sauce
+WOK з локшиною соба, овочами та устричним соусом|WOK with noodles soba, vegetables and oyster sauce
+WOK з локшиною соба, овочами та соусом пад тай|WOK with noodles soba, vegetables and sauce pad Thai
+WOK з локшиною соба, овочами та вершковим соусом|WOK with noodles soba, vegetables and creamy sauce
+WOK з локшиною соба, овочами та гострим соусом|WOK with noodles soba, vegetables and spicy sauce
+WOK з локшиною соба, овочами та соусом карі|WOK with noodles soba, vegetables and sauce curry
+WOK з локшиною соба, овочами та часниковим соусом|WOK with noodles soba, vegetables and garlic sauce
+WOK з рисом, куркою та теріякі|WOK with rice, chicken and teriyaki
+WOK з рисом, куркою та кисло-солодким соусом|WOK with rice, chicken and sweet and sour sauce
+WOK з рисом, куркою та устричним соусом|WOK with rice, chicken and oyster sauce
+WOK з рисом, куркою та соусом пад тай|WOK with rice, chicken and sauce pad Thai
+WOK з рисом, куркою та вершковим соусом|WOK with rice, chicken and creamy sauce
+WOK з рисом, куркою та гострим соусом|WOK with rice, chicken and spicy sauce
+WOK з рисом, куркою та соусом карі|WOK with rice, chicken and sauce curry
+WOK з рисом, куркою та часниковим соусом|WOK with rice, chicken and garlic sauce
+WOK з рисом, індичкою та теріякі|WOK with rice, turkey and teriyaki
+WOK з рисом, індичкою та кисло-солодким соусом|WOK with rice, turkey and sweet and sour sauce
+WOK з рисом, індичкою та устричним соусом|WOK with rice, turkey and oyster sauce
+WOK з рисом, індичкою та соусом пад тай|WOK with rice, turkey and sauce pad Thai
+WOK з рисом, індичкою та вершковим соусом|WOK with rice, turkey and creamy sauce
+WOK з рисом, індичкою та гострим соусом|WOK with rice, turkey and spicy sauce
+WOK з рисом, індичкою та соусом карі|WOK with rice, turkey and sauce curry
+WOK з рисом, індичкою та часниковим соусом|WOK with rice, turkey and garlic sauce
+WOK з рисом, яловичиною та теріякі|WOK with rice, beef and teriyaki
+WOK з рисом, яловичиною та кисло-солодким соусом|WOK with rice, beef and sweet and sour sauce
+WOK з рисом, яловичиною та устричним соусом|WOK with rice, beef and oyster sauce
+WOK з рисом, яловичиною та соусом пад тай|WOK with rice, beef and sauce pad Thai
+WOK з рисом, яловичиною та вершковим соусом|WOK with rice, beef and creamy sauce
+WOK з рисом, яловичиною та гострим соусом|WOK with rice, beef and spicy sauce
+WOK з рисом, яловичиною та соусом карі|WOK with rice, beef and sauce curry
+WOK з рисом, яловичиною та часниковим соусом|WOK with rice, beef and garlic sauce
+WOK з рисом, свининою та теріякі|WOK with rice, pork and teriyaki
+WOK з рисом, свининою та кисло-солодким соусом|WOK with rice, pork and sweet and sour sauce
+WOK з рисом, свининою та устричним соусом|WOK with rice, pork and oyster sauce
+WOK з рисом, свининою та соусом пад тай|WOK with rice, pork and sauce pad Thai
+WOK з рисом, свининою та вершковим соусом|WOK with rice, pork and creamy sauce
+WOK з рисом, свининою та гострим соусом|WOK with rice, pork and spicy sauce
+WOK з рисом, свининою та соусом карі|WOK with rice, pork and sauce curry
+WOK з рисом, свининою та часниковим соусом|WOK with rice, pork and garlic sauce
+WOK з рисом, креветками та теріякі|WOK with rice, shrimp and teriyaki
+WOK з рисом, креветками та кисло-солодким соусом|WOK with rice, shrimp and sweet and sour sauce
+WOK з рисом, креветками та устричним соусом|WOK with rice, shrimp and oyster sauce
+WOK з рисом, креветками та соусом пад тай|WOK with rice, shrimp and sauce pad Thai
+WOK з рисом, креветками та вершковим соусом|WOK with rice, shrimp and creamy sauce
+WOK з рисом, креветками та гострим соусом|WOK with rice, shrimp and spicy sauce
+WOK з рисом, креветками та соусом карі|WOK with rice, shrimp and sauce curry
+WOK з рисом, креветками та часниковим соусом|WOK with rice, shrimp and garlic sauce
+WOK з рисом, морепродуктами та теріякі|WOK with rice, seafood and teriyaki
+WOK з рисом, морепродуктами та кисло-солодким соусом|WOK with rice, seafood and sweet and sour sauce
+WOK з рисом, морепродуктами та устричним соусом|WOK with rice, seafood and oyster sauce
+WOK з рисом, морепродуктами та соусом пад тай|WOK with rice, seafood and sauce pad Thai
+WOK з рисом, морепродуктами та вершковим соусом|WOK with rice, seafood and creamy sauce
+WOK з рисом, морепродуктами та гострим соусом|WOK with rice, seafood and spicy sauce
+WOK з рисом, морепродуктами та соусом карі|WOK with rice, seafood and sauce curry
+WOK з рисом, морепродуктами та часниковим соусом|WOK with rice, seafood and garlic sauce
+WOK з рисом, лососем та теріякі|WOK with rice, salmon and teriyaki
+WOK з рисом, лососем та кисло-солодким соусом|WOK with rice, salmon and sweet and sour sauce
+WOK з рисом, лососем та устричним соусом|WOK with rice, salmon and oyster sauce
+WOK з рисом, лососем та соусом пад тай|WOK with rice, salmon and sauce pad Thai
+WOK з рисом, лососем та вершковим соусом|WOK with rice, salmon and creamy sauce
+WOK з рисом, лососем та гострим соусом|WOK with rice, salmon and spicy sauce
+WOK з рисом, лососем та соусом карі|WOK with rice, salmon and sauce curry
+WOK з рисом, лососем та часниковим соусом|WOK with rice, salmon and garlic sauce
+WOK з рисом, тофу та теріякі|WOK with rice, tofu and teriyaki
+WOK з рисом, тофу та кисло-солодким соусом|WOK with rice, tofu and sweet and sour sauce
+WOK з рисом, тофу та устричним соусом|WOK with rice, tofu and oyster sauce
+WOK з рисом, тофу та соусом пад тай|WOK with rice, tofu and sauce pad Thai
+WOK з рисом, тофу та вершковим соусом|WOK with rice, tofu and creamy sauce
+WOK з рисом, тофу та гострим соусом|WOK with rice, tofu and spicy sauce
+WOK з рисом, тофу та соусом карі|WOK with rice, tofu and sauce curry
+WOK з рисом, тофу та часниковим соусом|WOK with rice, tofu and garlic sauce
+WOK з рисом, овочами та теріякі|WOK with rice, vegetables and teriyaki
+WOK з рисом, овочами та кисло-солодким соусом|WOK with rice, vegetables and sweet and sour sauce
+WOK з рисом, овочами та устричним соусом|WOK with rice, vegetables and oyster sauce
+WOK з рисом, овочами та соусом пад тай|WOK with rice, vegetables and sauce pad Thai
+WOK з рисом, овочами та вершковим соусом|WOK with rice, vegetables and creamy sauce
+WOK з рисом, овочами та гострим соусом|WOK with rice, vegetables and spicy sauce
+WOK з рисом, овочами та соусом карі|WOK with rice, vegetables and sauce curry
+WOK з рисом, овочами та часниковим соусом|WOK with rice, vegetables and garlic sauce
+Піца Маргарита, тонке тісто|Pizza Margherita, thin dough
+Піца Маргарита, пишне тісто|Pizza Margherita, fluffy dough
+Піца Пепероні, тонке тісто|Pizza Pepperoni, thin dough
+Піца Пепероні, пишне тісто|Pizza Pepperoni, fluffy dough
+Піца Чотири сири, тонке тісто|Pizza Four cheeses, thin dough
+Піца Чотири сири, пишне тісто|Pizza Four cheeses, fluffy dough
+Піца Прошуто, тонке тісто|Pizza Prosciutto, thin dough
+Піца Прошуто, пишне тісто|Pizza Prosciutto, fluffy dough
+Піца Прошуто фунгі, тонке тісто|Pizza Prosciutto Funghi, thin dough
+Піца Прошуто фунгі, пишне тісто|Pizza Prosciutto Funghi, fluffy dough
+Піца Карбонара, тонке тісто|Pizza Carbonara, thin dough
+Піца Карбонара, пишне тісто|Pizza Carbonara, fluffy dough
+Піца Гавайська, тонке тісто|Hawaiian pizza, thin dough
+Піца Гавайська, пишне тісто|Hawaiian pizza, fluffy dough
+Піца Діабола, тонке тісто|Pizza Diavola, thin dough
+Піца Діабола, пишне тісто|Pizza Diavola, fluffy dough
+Піца Капрічоза, тонке тісто|Pizza Capricciosa, thin dough
+Піца Капрічоза, пишне тісто|Pizza Capricciosa, fluffy dough
+Піца Кватро стаджоні, тонке тісто|Pizza Quattro Stagioni, thin dough
+Піца Кватро стаджоні, пишне тісто|Pizza Quattro Stagioni, fluffy dough
+Піца З куркою та грибами, тонке тісто|Pizza With chicken and mushrooms, thin dough
+Піца З куркою та грибами, пишне тісто|Pizza With chicken and mushrooms, fluffy dough
+Піца З шинкою та грибами, тонке тісто|Pizza With ham and mushrooms, thin dough
+Піца З шинкою та грибами, пишне тісто|Pizza With ham and mushrooms, fluffy dough
+Піца З морепродуктами, тонке тісто|Pizza With seafood, thin dough
+Піца З морепродуктами, пишне тісто|Pizza With seafood, fluffy dough
+Піца З тунцем, тонке тісто|Pizza With tuna, thin dough
+Піца З тунцем, пишне тісто|Pizza With tuna, fluffy dough
+Піца З лососем, тонке тісто|Pizza With salmon, thin dough
+Піца З лососем, пишне тісто|Pizza With salmon, fluffy dough
+Піца З грушею та горгонзолою, тонке тісто|Pizza With pear and Gorgonzola, thin dough
+Піца З грушею та горгонзолою, пишне тісто|Pizza With pear and Gorgonzola, fluffy dough
+Піца М’ясна, тонке тісто|Meat pizza, thin dough
+Піца М’ясна, пишне тісто|Meat pizza, fluffy dough
+Піца Овочева, тонке тісто|Vegetable pizza, thin dough
+Піца Овочева, пишне тісто|Vegetable pizza, fluffy dough
+Піца Баварська, тонке тісто|Bavarian pizza, thin dough
+Піца Баварська, пишне тісто|Bavarian pizza, fluffy dough
+Піца Барбекю, тонке тісто|Pizza BBQ, thin dough
+Піца Барбекю, пишне тісто|Pizza BBQ, fluffy dough
+Піца Цезар, тонке тісто|Pizza Caesar, thin dough
+Піца Цезар, пишне тісто|Pizza Caesar, fluffy dough
+Піца Буфаліна, тонке тісто|Pizza Bufalina, thin dough
+Піца Буфаліна, пишне тісто|Pizza Bufalina, fluffy dough
+Паста Карбонара|Pasta Carbonara
+Паста Альфредо з куркою|Pasta Alfredo with chicken
+Паста з креветками у вершковому соусі|Pasta with shrimp in creamy sauce
+Паста з лососем у вершковому соусі|Pasta with salmon in creamy sauce
+Паста з морепродуктами|Pasta with seafood
+Паста з грибами|Pasta with mushrooms
+Паста Араб’ята|Pasta Arrabbiata
+Паста Аматрічана|Pasta Amatriciana
+Паста Песто|Pasta Pesto
+Паста Чотири сири|Pasta Four cheeses
+Паста з томатами та моцарелою|Pasta with tomatoes and mozzarella
+Паста Лазанья м’ясна|Pasta Meat lasagna
+Паста Лазанья овочева|Pasta Vegetable lasagna
+Паста Равіолі з сиром|Pasta Ravioli with cheese
+Паста Равіолі з м’ясом|Pasta Ravioli with meat
+Паста Ньокі у вершковому соусі|Pasta Gnocchi in creamy sauce
+Ризото з грибами|Risotto with mushrooms
+Ризото з морепродуктами|Risotto with seafood
+Ризото з куркою|Risotto with chicken
+Ризото з креветками|Risotto with shrimp
+Ризото чотири сири|Risotto four cheeses
+Паелья з морепродуктами|Paella with seafood
+Паелья з куркою|Paella with chicken
+Хачапурі по-мегрельськи|Khachapuri Megrelian-style
+Кубдарі з м’ясом|Kubdari with meat
+Лобіані|Lobiani
+Хінкалі з яловичиною|Khinkali with beef
+Хінкалі зі свининою та яловичиною|Khinkali with pork and beef
+Хінкалі з бараниною|Khinkali with lamb
+Хінкалі з сиром|Khinkali with cheese
+Чашушулі|Chashushuli
+Оджахурі|Ojakhuri
+Сациві з куркою|Satsivi with chicken
+Долма|Dolma
+Плов узбецький|Uzbek pilaf
+Манти з м’ясом|Manti with meat
+Самса з м’ясом|Samsa with meat
+Фалафель з хумусом|Falafel with hummus
+Хумус з пітою|Hummus with pita
+Бабагануш з пітою|Baba ganoush with pita
+Кебаб з куркою|Kebab with chicken
+Кебаб з яловичиною|Kebab with beef
+Люля-кебаб|Lula kebab
+Шашлик з курки|Shashlik of chicken
+Шашлик з телятини|Shashlik of veal
+Шашлик з баранини|Shashlik of lamb
+Шаурма маленька з куркою|Small shawarma with chicken
+Донер маленька з куркою|Small doner with chicken
+Шаурма середня з куркою|Medium shawarma with chicken
+Донер середня з куркою|Medium doner with chicken
+Шаурма велика з куркою|Large shawarma with chicken
+Донер велика з куркою|Large doner with chicken
+Шаурма маленька з індичкою|Small shawarma with turkey
+Донер маленька з індичкою|Small doner with turkey
+Шаурма середня з індичкою|Medium shawarma with turkey
+Донер середня з індичкою|Medium doner with turkey
+Шаурма велика з індичкою|Large shawarma with turkey
+Донер велика з індичкою|Large doner with turkey
+Шаурма маленька з яловичиною|Small shawarma with beef
+Донер маленька з яловичиною|Small doner with beef
+Шаурма середня з яловичиною|Medium shawarma with beef
+Донер середня з яловичиною|Medium doner with beef
+Шаурма велика з яловичиною|Large shawarma with beef
+Донер велика з яловичиною|Large doner with beef
+Шаурма маленька з свининою|Small shawarma with pork
+Донер маленька з свининою|Small doner with pork
+Шаурма середня з свининою|Medium shawarma with pork
+Донер середня з свининою|Medium doner with pork
+Шаурма велика з свининою|Large shawarma with pork
+Донер велика з свининою|Large doner with pork
+Шаурма маленька з фалафелем|Small shawarma with falafel
+Донер маленька з фалафелем|Small doner with falafel
+Шаурма середня з фалафелем|Medium shawarma with falafel
+Донер середня з фалафелем|Medium doner with falafel
+Шаурма велика з фалафелем|Large shawarma with falafel
+Донер велика з фалафелем|Large doner with falafel
+Шаурма маленька з міксом м’яса|Small shawarma with mix meat
+Донер маленька з міксом м’яса|Small doner with mix meat
+Шаурма середня з міксом м’яса|Medium shawarma with mix meat
+Донер середня з міксом м’яса|Medium doner with mix meat
+Шаурма велика з міксом м’яса|Large shawarma with mix meat
+Донер велика з міксом м’яса|Large doner with mix meat
+Бургер класичний з яловичиною|Classic burger with beef
+Бургер з сиром з яловичиною|Burger with cheese with beef
+Бургер з беконом з яловичиною|Burger with bacon with beef
+Бургер з грибами з яловичиною|Burger with mushrooms with beef
+Бургер з гострим соусом з яловичиною|Burger with spicy sauce with beef
+Бургер класичний з куркою|Classic burger with chicken
+Бургер з сиром з куркою|Burger with cheese with chicken
+Бургер з беконом з куркою|Burger with bacon with chicken
+Бургер з грибами з куркою|Burger with mushrooms with chicken
+Бургер з гострим соусом з куркою|Burger with spicy sauce with chicken
+Бургер класичний з рибою|Classic burger with fish
+Бургер з сиром з рибою|Burger with cheese with fish
+Бургер з беконом з рибою|Burger with bacon with fish
+Бургер з грибами з рибою|Burger with mushrooms with fish
+Бургер з гострим соусом з рибою|Burger with spicy sauce with fish
+Бургер класичний з рослинною котлетою|Classic burger with vegetable patty
+Бургер з сиром з рослинною котлетою|Burger with cheese with vegetable patty
+Бургер з беконом з рослинною котлетою|Burger with bacon with vegetable patty
+Бургер з грибами з рослинною котлетою|Burger with mushrooms with vegetable patty
+Бургер з гострим соусом з рослинною котлетою|Burger with spicy sauce with vegetable patty
+Бургер класичний з подвійною яловичиною|Classic burger with double beef
+Бургер з сиром з подвійною яловичиною|Burger with cheese with double beef
+Бургер з беконом з подвійною яловичиною|Burger with bacon with double beef
+Бургер з грибами з подвійною яловичиною|Burger with mushrooms with double beef
+Бургер з гострим соусом з подвійною яловичиною|Burger with spicy sauce with double beef
+Картопля фрі середня|Medium fries
+Картопля фрі велика|Large fries
+Картопляні діпи|Potato dips
+Картопля по-селянськи з соусом|Potato country-style with sauce
+Нагетси курячі|Chicken nuggets
+Курячі стріпси|Chicken strips
+Курячі крильця гострі|Chicken wings spicy
+Сирні палички|Cheese sticks
+Цибулеві кільця|Onion rings
+Хот-дог класичний|Classic hot dog
+Хот-дог французький|French hot dog
+Корн-дог|Corn dog
+Кесадилья з куркою|Quesadilla with chicken
+Кесадилья з сиром|Quesadilla with cheese
+Буріто з яловичиною|Burrito with beef
+Буріто з куркою|Burrito with chicken
+Тако з яловичиною|Taco with beef
+Тако з куркою|Taco with chicken
+Начос із сирним соусом|Nachos with cheese sauce
+Куряче філе на грилі|Chicken fillet grilled
+Куряче філе запечений|Baked chicken fillet
+Куряче філе у вершковому соусі|Chicken fillet in creamy sauce
+Куряче філе з овочами|Chicken fillet with vegetables
+Куряче філе у медово-гірчичному соусі|Chicken fillet in honey mustard sauce
+Куряче стегно на грилі|Chicken thigh grilled
+Куряче стегно запечений|Chicken thigh baked
+Куряче стегно у вершковому соусі|Chicken thigh in creamy sauce
+Куряче стегно з овочами|Chicken thigh with vegetables
+Куряче стегно у медово-гірчичному соусі|Chicken thigh in honey mustard sauce
+Індичка на грилі|Turkey grilled
+Індичка запечений|Baked turkey
+Індичка у вершковому соусі|Turkey in creamy sauce
+Індичка з овочами|Turkey with vegetables
+Індичка у медово-гірчичному соусі|Turkey in honey mustard sauce
+Свиняча вирізка на грилі|Pork tenderloin grilled
+Свиняча вирізка запечений|Baked pork tenderloin
+Свиняча вирізка у вершковому соусі|Pork tenderloin in creamy sauce
+Свиняча вирізка з овочами|Pork tenderloin with vegetables
+Свиняча вирізка у медово-гірчичному соусі|Pork tenderloin in honey mustard sauce
+Свинячі ребра на грилі|Pork ribs grilled
+Свинячі ребра запечений|Baked pork ribs
+Свинячі ребра у вершковому соусі|Pork ribs in creamy sauce
+Свинячі ребра з овочами|Pork ribs with vegetables
+Свинячі ребра у медово-гірчичному соусі|Pork ribs in honey mustard sauce
+Телятина на грилі|Veal grilled
+Телятина запечений|Baked veal
+Телятина у вершковому соусі|Veal in creamy sauce
+Телятина з овочами|Veal with vegetables
+Телятина у медово-гірчичному соусі|Veal in honey mustard sauce
+Яловичий стейк на грилі|Beef steak grilled
+Яловичий стейк запечений|Baked beef steak
+Яловичий стейк у вершковому соусі|Beef steak in creamy sauce
+Яловичий стейк з овочами|Beef steak with vegetables
+Яловичий стейк у медово-гірчичному соусі|Beef steak in honey mustard sauce
+Лосось на грилі|Salmon grilled
+Лосось запечений|Baked salmon
+Лосось у вершковому соусі|Salmon in creamy sauce
+Лосось з овочами|Salmon with vegetables
+Лосось у медово-гірчичному соусі|Salmon in honey mustard sauce
+Форель на грилі|Trout grilled
+Форель запечений|Baked trout
+Форель у вершковому соусі|Trout in creamy sauce
+Форель з овочами|Trout with vegetables
+Форель у медово-гірчичному соусі|Trout in honey mustard sauce
+Дорадо на грилі|Dorado grilled
+Дорадо запечений|Baked dorado
+Дорадо у вершковому соусі|Dorado in creamy sauce
+Дорадо з овочами|Dorado with vegetables
+Дорадо у медово-гірчичному соусі|Dorado in honey mustard sauce
+Сібас на грилі|Sea bass grilled
+Сібас запечений|Baked sea bass
+Сібас у вершковому соусі|Sea bass in creamy sauce
+Сібас з овочами|Sea bass with vegetables
+Сібас у медово-гірчичному соусі|Sea bass in honey mustard sauce
+Тунець на грилі|Tuna grilled
+Тунець запечений|Baked tuna
+Тунець у вершковому соусі|Tuna in creamy sauce
+Тунець з овочами|Tuna with vegetables
+Тунець у медово-гірчичному соусі|Tuna in honey mustard sauce
+Креветки на грилі|Shrimp grilled
+Креветки запечений|Baked shrimp
+Креветки у вершковому соусі|Shrimp in creamy sauce
+Креветки з овочами|Shrimp with vegetables
+Креветки у медово-гірчичному соусі|Shrimp in honey mustard sauce
+Кальмар на грилі|Squid grilled
+Кальмар запечений|Baked squid
+Кальмар у вершковому соусі|Squid in creamy sauce
+Кальмар з овочами|Squid with vegetables
+Кальмар у медово-гірчичному соусі|Squid in honey mustard sauce
+Восьминіг на грилі|Octopus grilled
+Восьминіг запечений|Baked octopus
+Восьминіг у вершковому соусі|Octopus in creamy sauce
+Восьминіг з овочами|Octopus with vegetables
+Восьминіг у медово-гірчичному соусі|Octopus in honey mustard sauce
+Омлет класичний|Classic omelette
+Омлет із шинкою та сиром|Omelette with ham and cheese
+Омлет з овочами|Omelette with vegetables
+Яєчня з двох яєць|Fried eggs with two eggs
+Яєчня з беконом|Fried eggs with bacon
+Шакшука|Shakshuka
+Яйця Бенедикт з лососем|Eggs Benedict with salmon
+Яйця Бенедикт з беконом|Eggs Benedict with bacon
+Англійський сніданок|English breakfast
+Сирники зі сметаною|Syrnyky with sour cream
+Сирники з варенням|Syrnyky with jam
+Ліниві вареники|Lazy varenyky
+Вівсянка на молоці|Oatmeal with milk
+Вівсянка з фруктами та горіхами|Oatmeal with fruit and nuts
+Гранола з йогуртом|Granola with yogurt
+Авокадо-тост з яйцем|Avocado toast with egg
+Авокадо-тост з лососем|Avocado toast with salmon
+Круасан з лососем|Croissant with salmon
+Круасан з шинкою та сиром|Croissant with ham and cheese
+Круасан з куркою|Croissant with chicken
+Сендвіч з тунцем|Sandwich with tuna
+Сендвіч з куркою|Sandwich with chicken
+Паніні з шинкою та сиром|Panini with ham and cheese
+Брускета з томатами|Bruschetta with tomatoes
+Брускета з лососем|Bruschetta with salmon
+Млинці з сиром|Pancakes with cheese
+Млинці з бананом і шоколадом|Pancakes with banana and chocolate
+Вафлі з яйцем і лососем|Waffles with egg and salmon
+Вафлі з ягодами|Waffles with berries
+Чізкейк класичний|Classic cheesecake
+Чізкейк шоколадний|Chocolate cheesecake
+Тірамісу|Tiramisu
+Київський торт|Kyiv cake
+Морквяний торт|Carrot cake
+Шоколадний фондан|Chocolate fondant
+Брауні|Brownie
+Панакота|Panna cotta
+Крем-брюле|Crème brûlée
+Павлова|Pavlova
+Еклер ванільний|Vanilla eclair
+Еклер шоколадний|Chocolate eclair
+Макарон|Macaron
+Тарт лимонний|Lemon tart
+Тарт ягідний|Berry tart
+Штрудель вишневий|Cherry strudel
+Синнабон|Cinnabon
+Донат з глазур’ю|Donut with glaze
+Пончик з начинкою|Donut with filling
+Морозиво пломбір|Ice cream plombir ice cream
+Морозиво шоколадне|Chocolate ice cream
+Сорбет фруктовий|Fruit sorbet
+Моті з морозивом|Mochi with ice cream
+Трайфл|Trifle
+Профітролі|Profiteroles
+Меренговий рулет|Meringue roll
+Баскський чізкейк|Basque cheesecake
+Круасан класичний|Classic croissant
+Круасан мигдальний|Almond croissant
+Круасан шоколадний|Chocolate croissant
+Круасан фісташковий|Pistachio croissant
+Круасан з кремом|Croissant with cream
+Булочка з корицею|Bun with cinnamon
+Печиво шоколадне|Chocolate cookies
+Вафельна трубочка з кремом|Waffle cream horn with cream
+Айс-лате|Iced latte
+Раф кава|Raf coffee coffee
+Матча-лате|Matcha latte
+Айс матча-лате|Ice matcha latte
+Какао з молоком|Cocoa with milk
+Гарячий шоколад|Hot chocolate
+Мокачино|Mochaccino
+Фрапе|Frappé
+Фрапучино|Frappuccino
+Бамбл кава|Bumble coffee
+Еспресо-тонік|Espresso tonic
+Лимонад класичний|Classic lemonade
+Лимонад ягідний|Berry lemonade
+Лимонад цитрусовий|Citrus lemonade
+Мохіто безалкогольний|Non-alcoholic mojito
+Смузі ягідний|Berry smoothie
+Смузі банановий|Banana smoothie
+Мілкшейк ванільний|Vanilla milkshake
+Мілкшейк шоколадний|Chocolate milkshake
+Мілкшейк полуничний|Strawberry milkshake
+Компот|Compote
+Узвар|Uzvar
+Квас|Kvass
+Сік апельсиновий|Orange juice
+Сік яблучний|Apple juice
+Фреш апельсиновий|Orange fresh
+Пиво світле|Light beer
+Пиво темне|Dark beer
+Сидр|Cider
+Вино біле сухе|White dry wine
+Вино червоне сухе|Red dry wine
+Вино рожеве|Rosé wine
+Просекко|Prosecco
+Шампанське брют|Champagne brut
+Глінтвейн|Mulled wine
+Апероль шприц|Aperol spritz
+Джин-тонік|Gin and tonic
+Мохіто алкогольний|Alcoholic mojito
+Віскі-кола|Whisky cola
+Маргарита коктейль|Margherita cocktail
+Лонг-айленд|Long Island

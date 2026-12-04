@@ -91,3 +91,98 @@
 .mp-shop li { font-size: 13px; padding: 5px 0; border-top: 1px solid #f0eff5; display: flex; gap: 8px; align-items: baseline; }
 .mp-shop li small { font-size: 10px; font-weight: 800; letter-spacing: .4px; color: #6a6294; min-width: 72px; }
 .mp-shop li b { margin-left: auto; font-size: 12px; color: #2f2f48; }
+
+/* swap one movement session right on the plan */
+.mp-session-actions { display: grid; gap: 6px; justify-items: end; }
+.mp-session.open { border-color: #6a6294; }
+.mp-move-swap { border: 1px solid #e2e1e9; border-radius: 14px; background: #f8f7fb; padding: 10px 12px; margin: -2px 0 10px; }
+.mp-move-swap > p { font-size: 12px; color: #4d4e63; margin: 0 0 8px; }
+.mp-move-swap > b { display: block; font-size: 10px; letter-spacing: .8px; text-transform: uppercase; font-weight: 900; color: #6a6294; margin: 10px 0 4px; }
+.mp-move-opts { display: grid; gap: 6px; }
+.mp-move-opts button { text-align: left; border: 1px solid #d9d8e2; background: #fff; border-radius: 10px; padding: 8px 10px; color: #262641; }
+.mp-move-opts button strong { display: block; font-size: 13px; }
+.mp-move-opts button small { display: block; font-size: 11px; color: #5a7a2c; margin-top: 2px; }
+.mp-move-reset { margin-top: 10px; border: 0; background: none; color: #35335d; font-size: 12px; font-weight: 800; text-decoration: underline; padding: 4px 0; }
+
+/* ---------- the plan as four short tabs ---------- */
+.mp-head { flex: none; display: flex; align-items: baseline; justify-content: space-between; gap: 10px; padding: 2px 16px 8px; color: var(--studio-ink, #262641); }
+.mp-head b { font-size: 17px; letter-spacing: -.3px; white-space: nowrap; }
+.mp-head span { font-size: 12px; color: var(--studio-muted, #6d6c80); text-align: right; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; min-width: 0; }
+.mp-tabs { flex: none; display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: 4px; margin: 0 16px 8px; padding: 4px; border-radius: 14px; background: var(--studio-soft, #eceaf4); }
+.start-scroll .mp-tabs { position: sticky; top: 0; z-index: 3; margin: 0 0 10px; }
+.mp-tabs button { border: 0; background: transparent; border-radius: 10px; min-height: 38px; padding: 0 4px; font-size: 13px; font-weight: 800; color: var(--studio-muted, #5c5d72); white-space: nowrap; }
+.mp-tabs button.active { background: var(--studio-card, #fff); color: var(--studio-ink, #262641); box-shadow: 0 1px 4px #0000001f; }
+.mp-tab { padding-top: 4px; }
+.mp-block > h3 { color: var(--studio-ink, #262641); }
+.mp-lead, .mp-fine, .mp-day-sum, .mp-rest { color: var(--studio-muted, #545568); }
+.mp-rest { font-size: 13px; line-height: 1.45; margin: 4px 0 0; padding: 12px 14px; border-radius: 14px; background: var(--studio-card, #fff); border: 1px solid var(--studio-line, #e2e1e9); color: var(--studio-ink, #2f2f48); }
+.mp-day-sum { font-weight: 600; line-height: 1.45; }
+
+.mp-energy { background: #fff; border-radius: 20px; padding: 14px 16px 4px; margin: 4px 0 14px; color: #262641; }
+.mp-energy-top { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 12px; align-items: end; }
+.mp-kcal small { display: block; font-size: 10px; font-weight: 900; letter-spacing: 1.1px; color: #6a6294; }
+.mp-kcal strong { display: block; font-size: 46px; line-height: 1; letter-spacing: -2px; margin: 4px 0 2px; }
+.mp-kcal span { font-size: 12px; font-weight: 700; color: #5c5d72; }
+.mp-macros { display: grid; gap: 4px; }
+.mp-macros b { display: flex; justify-content: space-between; gap: 12px; font-size: 13px; padding: 4px 9px; border-radius: 9px; background: #e7f6c8; }
+.mp-macros b:nth-child(2) { background: #fff1d8; }
+.mp-macros b:nth-child(3) { background: #ece9ff; }
+.mp-macros i { font-style: normal; font-weight: 600; color: #55546a; }
+.mp-more { margin: 10px 0 8px; border-top: 1px solid #ecebf2; }
+.mp-more > summary { list-style: none; cursor: pointer; padding: 11px 0 7px; font-size: 13px; font-weight: 800; color: #4439a4; display: flex; justify-content: space-between; }
+.mp-more > summary::-webkit-details-marker { display: none; }
+.mp-more > summary::after { content: "⌄"; font-size: 15px; line-height: 1; }
+.mp-more[open] > summary::after { content: "⌃"; }
+.mp-more-body { padding-bottom: 6px; }
+.mp-tab > .mp-more { background: #fff; border: 1px solid #e2e1e9; border-radius: 14px; padding: 0 14px; margin: 12px 0; }
+.mp-tab > .mp-more .mp-more-body p { font-size: 12px; line-height: 1.45; color: #545568; }
+
+.mp-meal { border: 1px solid #e2e1e9; border-radius: 14px; background: #fff; margin: 6px 0; padding: 0; overflow: hidden; }
+.mp-meal > summary { list-style: none; cursor: pointer; display: grid; grid-template-columns: minmax(0, 1fr) auto; column-gap: 10px; align-items: center; padding: 10px 13px; }
+.mp-meal > summary::-webkit-details-marker { display: none; }
+.mp-meal > summary small { grid-column: 1; font-size: 10px; letter-spacing: .8px; font-weight: 900; text-transform: uppercase; color: #6a6294; }
+.mp-meal > summary strong { grid-column: 1; font-size: 14px; line-height: 1.25; color: #262641; }
+.mp-meal > summary b { grid-column: 2; grid-row: 1 / span 2; font-size: 15px; color: #262641; white-space: nowrap; }
+.mp-meal > summary b i { font-style: normal; font-size: 11px; font-weight: 600; color: #6d6c80; }
+.mp-meal.logged > summary small { color: #4f6b2a; }
+.mp-meal[open] > summary { background: #f5f4ff; }
+.mp-meal-body { padding: 8px 13px 12px; }
+.mp-meal-body em { display: block; font-style: normal; font-size: 12px; color: #4d4e63; }
+.mp-meal-body span { display: block; font-size: 11px; color: #5a7a2c; margin-top: 3px; }
+.mp-meal-actions { margin-top: 10px; }
+.mp-meal-actions button { min-height: 36px; padding: 6px 10px; font-size: 12px; }
+.mp-meal-actions button.main { background: #262641; border-color: #262641; color: #fff; }
+.mp-meal-actions button.done { background: #eef6d4; border-color: #cfe39a; color: #3d5a17; }
+
+.mp-days { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: 5px; margin: 2px 0 12px; }
+.mp-days button { position: relative; border: 1px solid var(--studio-line, #e2e1e9); background: var(--studio-card, #fff); border-radius: 12px; min-height: 54px; padding: 6px 0 9px; color: var(--studio-ink, #262641); display: grid; gap: 1px; justify-items: center; }
+.mp-days small { font-size: 10px; font-weight: 800; color: var(--studio-muted, #6d6c80); }
+.mp-days b { font-size: 16px; }
+.mp-days i { position: absolute; bottom: 5px; width: 5px; height: 5px; border-radius: 50%; background: #7fae2e; }
+.mp-days button.now { border-color: #7fae2e; }
+.mp-days button.active { background: #5144e8; border-color: #5144e8; color: #fff; }
+.mp-days button.active small { color: #e4e1ff; }
+.mp-days button.active i { background: #ddfa82; }
+
+.mp-group { border: 1px solid #e2e1e9; border-radius: 14px; background: #fff; margin: 8px 0; overflow: hidden; color: #262641; }
+.mp-group > summary { list-style: none; cursor: pointer; display: flex; align-items: center; gap: 10px; padding: 14px; font-size: 15px; font-weight: 800; }
+.mp-group > summary::-webkit-details-marker { display: none; }
+.mp-group > summary span { flex: 1; }
+.mp-group > summary em { font-style: normal; font-size: 12px; font-weight: 600; color: #6d6c80; }
+.mp-group > summary::after { content: "⌄"; color: #6a6294; }
+.mp-group[open] > summary::after { content: "⌃"; }
+.mp-group-body { padding: 0 14px 12px; border-top: 1px solid #f0eff5; }
+.mp-row { width: 100%; display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: 10px; align-items: center; border: 0; border-bottom: 1px solid #f0eff5; background: none; padding: 12px 0; min-height: 44px; text-align: left; color: #262641; }
+.mp-group-body > .mp-row:last-child { border-bottom: 0; }
+.mp-row span { font-size: 14px; font-weight: 700; }
+.mp-row em { font-style: normal; font-size: 13px; color: #6d6c80; text-align: right; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.mp-row i { font-style: normal; color: #a5a3b8; font-size: 18px; line-height: 1; }
+.mp-row.active span { color: #4439a4; }
+.mp-row.active i { transform: rotate(90deg); }
+.mp-group .mp-edit { margin: 4px 0 12px; }
+.mp-group .mp-edit > b { display: none; }
+.mp-session-actions button { min-height: 36px; }
+.mp-diff .mp-fine, .mp-energy .mp-fine, .mp-group .mp-lead, .mp-group .mp-fine, .mp-more .mp-fine, .mp-review .mp-fine { color: #6d6c80; }
+
+/* The plan sheet keeps its own top bar; give it the look of the page under it. */
+[data-studio] #modal.plan-sheet .modal-top { background: var(--studio-bg); color: var(--studio-ink); padding: 10px 16px; box-shadow: none; border: 0; }

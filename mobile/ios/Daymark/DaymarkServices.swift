@@ -2,6 +2,7 @@ import AuthenticationServices
 import AVFoundation
 import CryptoKit
 import Foundation
+import HealthKit
 import Security
 import Speech
 import UIKit
@@ -38,6 +39,12 @@ enum DaymarkServices {
       return Answer(status: 200, body: MarkBridge.chat(body))
     case ("POST", "/mark/plate"):
       return Answer(status: 200, body: MarkBridge.plate(body))
+    case ("GET", "/health/status"):
+      return Answer(status: 200, body: HealthBridge.status())
+    case ("POST", "/health/connect"):
+      return Answer(status: 200, body: HealthBridge.connect())
+    case ("GET", "/health/summary"):
+      return Answer(status: 200, body: HealthBridge.summary(path: path))
     default:
       return nil
     }
@@ -447,5 +454,195 @@ private final class SpeechListen: NSObject, SFSpeechRecognizerDelegate {
     result = value
     gate?.signal()
     gate = nil
+  }
+}
+
+/* Apple Health, read only: weight, steps, active energy, workouts and sleep.
+   The page asks this local server, the server asks HealthKit, and the answer goes back to the page.
+   Nothing is sent anywhere else. HealthKit never says whether reading was allowed, only whether the
+   question was asked, so an empty answer can mean "no data" or "not allowed". */
+enum HealthBridge {
+  private static let store = HKHealthStore()
+
+  private static var readTypes: Set<HKObjectType> {
+    var types: Set<HKObjectType> = [HKObjectType.workoutType()]
+    let quantities: [HKQuantityTypeIdentifier] = [.bodyMass, .stepCount, .activeEnergyBurned]
+    for id in quantities { if let type = HKObjectType.quantityType(forIdentifier: id) { types.insert(type) } }
+    if let sleep = HKObjectType.categoryType(forIdentifier: .sleepAnalysis) { types.insert(sleep) }
+    return types
+  }
+
+  private static func dayString(_ date: Date) -> String {
+    let parts = Calendar.current.dateComponents([.year, .month, .day], from: date)
+    return String(format: "%04d-%02d-%02d", parts.year ?? 0, parts.month ?? 0, parts.day ?? 0)
+  }
+
+  private static func clock(_ date: Date) -> String {
+    let parts = Calendar.current.dateComponents([.hour, .minute], from: date)
+    return String(format: "%02d:%02d", parts.hour ?? 0, parts.minute ?? 0)
+  }
+
+  static func status() -> Data {
+    guard HKHealthStore.isHealthDataAvailable() else { return serviceJSON(["ok": true, "available": false]) }
+    let gate = DispatchSemaphore(value: 0)
+    var asked = false
+    store.getRequestStatusForAuthorization(toShare: [], read: readTypes) { status, _ in
+      asked = status == .unnecessary
+      gate.signal()
+    }
+    _ = gate.wait(timeout: .now() + 3)
+    return serviceJSON(["ok": true, "available": true, "asked": asked])
+  }
+
+  static func connect() -> Data {
+    guard HKHealthStore.isHealthDataAvailable() else { return serviceJSON(["ok": false, "reason": "unavailable"]) }
+    let gate = DispatchSemaphore(value: 0)
+    var done = false
+    DispatchQueue.main.async {
+      store.requestAuthorization(toShare: [], read: readTypes) { success, _ in
+        done = success
+        gate.signal()
+      }
+    }
+    _ = gate.wait(timeout: .now() + 180)
+    return serviceJSON(done ? ["ok": true] : ["ok": false, "reason": "cancelled"])
+  }
+
+  static func summary(path: String) -> Data {
+    guard HKHealthStore.isHealthDataAvailable() else { return serviceJSON(["ok": false, "reason": "unavailable"]) }
+    var days = 14
+    if let query = path.split(separator: "?").dropFirst().first {
+      for pair in query.split(separator: "&") where pair.hasPrefix("days=") {
+        days = min(90, max(1, Int(pair.dropFirst(5)) ?? 14))
+      }
+    }
+    let calendar = Calendar.current
+    let end = Date()
+    guard let start = calendar.date(byAdding: .day, value: -(days - 1), to: calendar.startOfDay(for: end)) else { return serviceJSON(["ok": false, "reason": "dates"]) }
+    let range = HKQuery.predicateForSamples(withStart: start, end: end, options: [])
+    let group = DispatchGroup()
+    let lock = NSLock()
+    var steps: [[String: Any]] = []
+    var energy: [[String: Any]] = []
+    var weight: [[String: Any]] = []
+    var workouts: [[String: Any]] = []
+    var sleep: [[String: Any]] = []
+
+    func daily(_ id: HKQuantityTypeIdentifier, unit: HKUnit, into write: @escaping ([[String: Any]]) -> Void) {
+      guard let type = HKQuantityType.quantityType(forIdentifier: id) else { return }
+      group.enter()
+      let query = HKStatisticsCollectionQuery(quantityType: type, quantitySamplePredicate: range, options: .cumulativeSum, anchorDate: start, intervalComponents: DateComponents(day: 1))
+      query.initialResultsHandler = { _, results, _ in
+        var rows: [[String: Any]] = []
+        results?.enumerateStatistics(from: start, to: end) { item, _ in
+          if let sum = item.sumQuantity() {
+            let value = Int(sum.doubleValue(for: unit).rounded())
+            if value > 0 { rows.append(["date": dayString(item.startDate), "value": value]) }
+          }
+        }
+        write(rows)
+        group.leave()
+      }
+      store.execute(query)
+    }
+    daily(.stepCount, unit: .count()) { rows in lock.lock(); steps = rows; lock.unlock() }
+    daily(.activeEnergyBurned, unit: .kilocalorie()) { rows in lock.lock(); energy = rows; lock.unlock() }
+
+    let oldestFirst = [NSSortDescriptor(key: HKSampleSortIdentifierStartDate, ascending: true)]
+    if let type = HKQuantityType.quantityType(forIdentifier: .bodyMass) {
+      group.enter()
+      let query = HKSampleQuery(sampleType: type, predicate: range, limit: 400, sortDescriptors: oldestFirst) { _, samples, _ in
+        var byDay: [String: Double] = [:]
+        var order: [String] = []
+        for sample in (samples as? [HKQuantitySample]) ?? [] {
+          let day = dayString(sample.startDate)
+          if byDay[day] == nil { order.append(day) }
+          byDay[day] = (sample.quantity.doubleValue(for: .gramUnit(with: .kilo)) * 10).rounded() / 10
+        }
+        lock.lock(); weight = order.map { ["date": $0, "kg": byDay[$0] ?? 0] }; lock.unlock()
+        group.leave()
+      }
+      store.execute(query)
+    }
+
+    group.enter()
+    let workoutQuery = HKSampleQuery(sampleType: HKObjectType.workoutType(), predicate: range, limit: 200, sortDescriptors: oldestFirst) { _, samples, _ in
+      var rows: [[String: Any]] = []
+      for workout in (samples as? [HKWorkout]) ?? [] {
+        var row: [String: Any] = [
+          "id": workout.uuid.uuidString,
+          "date": dayString(workout.startDate),
+          "start": clock(workout.startDate),
+          "minutes": max(1, Int((workout.duration / 60).rounded())),
+          "kind": workoutKind(workout.workoutActivityType),
+          "source": workout.sourceRevision.source.name
+        ]
+        if let type = HKQuantityType.quantityType(forIdentifier: .activeEnergyBurned), let burned = workout.statistics(for: type)?.sumQuantity() {
+          row["kcal"] = Int(burned.doubleValue(for: .kilocalorie()).rounded())
+        }
+        if let distance = workout.totalDistance {
+          row["km"] = (distance.doubleValue(for: .meterUnit(with: .kilo)) * 100).rounded() / 100
+        }
+        rows.append(row)
+      }
+      lock.lock(); workouts = rows; lock.unlock()
+      group.leave()
+    }
+    store.execute(workoutQuery)
+
+    if let type = HKObjectType.categoryType(forIdentifier: .sleepAnalysis) {
+      group.enter()
+      let nightStart = calendar.date(byAdding: .hour, value: -6, to: start) ?? start
+      let nights = HKQuery.predicateForSamples(withStart: nightStart, end: end, options: [])
+      let query = HKSampleQuery(sampleType: type, predicate: nights, limit: 3000, sortDescriptors: oldestFirst) { _, samples, _ in
+        /* A night belongs to the day it ends on. Only time actually asleep counts, not time in bed. */
+        var first: [String: Date] = [:]
+        var last: [String: Date] = [:]
+        var order: [String] = []
+        for sample in (samples as? [HKCategorySample]) ?? [] {
+          guard sample.value != HKCategoryValueSleepAnalysis.inBed.rawValue, sample.value != HKCategoryValueSleepAnalysis.awake.rawValue else { continue }
+          let hour = calendar.component(.hour, from: sample.endDate)
+          let wakeDay = hour >= 18 ? calendar.date(byAdding: .day, value: 1, to: sample.endDate) ?? sample.endDate : sample.endDate
+          let day = dayString(wakeDay)
+          if first[day] == nil { first[day] = sample.startDate; order.append(day) }
+          if let known = last[day] { if sample.endDate > known { last[day] = sample.endDate } } else { last[day] = sample.endDate }
+        }
+        let rows: [[String: Any]] = order.compactMap { day in
+          guard let bed = first[day], let wake = last[day], wake.timeIntervalSince(bed) >= 3600 else { return nil }
+          return ["date": day, "bed": clock(bed), "wake": clock(wake)]
+        }
+        lock.lock(); sleep = rows; lock.unlock()
+        group.leave()
+      }
+      store.execute(query)
+    }
+
+    let finished = group.wait(timeout: .now() + 8) == .success
+    lock.lock()
+    let answer: [String: Any] = ["ok": true, "complete": finished, "days": days, "steps": steps, "energy": energy, "weight": weight, "workouts": workouts, "sleep": sleep]
+    lock.unlock()
+    return serviceJSON(answer)
+  }
+
+  private static func workoutKind(_ type: HKWorkoutActivityType) -> String {
+    switch type {
+    case .walking: return "walk"
+    case .running: return "run"
+    case .cycling: return "cycle"
+    case .hiking: return "hike"
+    case .swimming: return "swim"
+    case .traditionalStrengthTraining, .functionalStrengthTraining: return "strength"
+    case .highIntensityIntervalTraining: return "hiit"
+    case .yoga: return "yoga"
+    case .pilates: return "pilates"
+    case .elliptical: return "elliptical"
+    case .rowing: return "rowing"
+    case .stairClimbing, .stairs: return "stairs"
+    case .coreTraining: return "core"
+    case .flexibility, .cooldown: return "stretch"
+    case .dance, .cardioDance, .socialDance: return "dance"
+    case .mixedCardio: return "cardio"
+    default: return "other"
+    }
   }
 }

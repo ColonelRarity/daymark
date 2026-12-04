@@ -23,6 +23,7 @@ const MY_PLAN_EDITS = {
   gear: { label: "Обладнання", group: "Рух" },
   formats: { label: "Формати", group: "Рух" },
   weekdays: { label: "Зручні дні", group: "Рух" },
+  level: { label: "Підготовка", group: "Рух" },
   intensity: { label: "Інтенсивність", group: "Рух" },
   limits: { label: "Обмеження", group: "Рух" }
 };
@@ -82,32 +83,90 @@ function myPlanMeal(meal, date, index, mode) {
   if (!recipe) return "";
   const logged = state.logs && state.logs[date] && Array.isArray(state.logs[date].meals) && state.logs[date].meals.some(x => x.name === recipe.title);
   const actions = mode === "active"
-    ? '<div class="mp-meal-actions"><button type="button" data-action="week-recipe" data-id="' + recipe.id + '" data-servings="' + meal.servings + '">Рецепт ↗</button><button type="button" data-action="week-swap" data-date="' + date + '" data-index="' + index + '">Замінити ↻</button>' + (date <= today() ? '<button type="button" data-action="week-log" data-date="' + date + '" data-id="' + recipe.id + '" data-servings="' + meal.servings + '" data-slot="' + esc(meal.slot || "") + '">' + (logged ? "✓ У щоденнику" : "Внести після їжі +") + '</button>' : '') + '</div>'
+    ? '<div class="mp-meal-actions"><button type="button" data-action="week-recipe" data-id="' + recipe.id + '" data-servings="' + meal.servings + '">Рецепт ↗</button><button type="button" data-action="week-swap" data-date="' + date + '" data-index="' + index + '">Замінити ↻</button>' + (date <= today() ? '<button type="button" class="' + (logged ? "done" : "main") + '" data-action="week-log" data-date="' + date + '" data-id="' + recipe.id + '" data-servings="' + meal.servings + '" data-slot="' + esc(meal.slot || "") + '">' + (logged ? "✓ У щоденнику" : "Записати в щоденник +") + '</button>' : '') + '</div>'
     : "";
-  return '<article class="mp-meal"><div class="mp-meal-head"><small>' + esc(meal.name) + ' · ' + recipe.minutes + ' хв</small><strong>' + esc(recipe.title) + '</strong><em>≈ ' + num(meal.kcal) + ' ккал · ' + num(meal.servings, 1) + ' порц. · Б ' + num(meal.p) + ' · Ж ' + num(meal.f) + ' · В ' + num(meal.c) + '</em>' + (meal.reasons && meal.reasons.length ? '<span>' + esc(meal.reasons.join(" · ")) + '</span>' : '') + '</div>' + actions + '</article>';
+  return '<details class="mp-meal' + (logged ? " logged" : "") + '"><summary><small>' + esc(meal.name) + ' · ' + recipe.minutes + ' хв' + (logged ? ' · ✓' : '') + '</small><strong>' + esc(recipe.title) + '</strong><b>' + num(meal.kcal) + ' <i>ккал</i></b></summary><div class="mp-meal-body"><em>' + num(meal.servings, 1) + ' порц. · білки ' + num(meal.p) + ' г · жири ' + num(meal.f) + ' г · вуглеводи ' + num(meal.c) + ' г</em>' + (meal.reasons && meal.reasons.length ? '<span>' + esc(meal.reasons.join(" · ")) + '</span>' : '') + actions + '</div></details>';
 }
 
-function myPlanDay(day, dayIndex, plan, mode, open) {
-  const session = plan.move.sessions.find(s => s.date === day.date);
-  const weekday = PlanEngine.WEEKDAY_NAMES[dt(day.date).getUTCDay()];
-  const sessionLine = session ? '🏃 ' + esc(session.name) + (/\d+\s*хв/.test(session.name) ? '' : ' · ' + session.minutes + ' хв') : 'відпочинок від тренувань';
-  const head = '<summary><span>' + esc(weekday) + ' · ' + fdate(day.date) + (day.date === today() ? ' · сьогодні' : '') + '</span><strong>' + (day.target ? '≈ ' + num(day.sum.kcal) + ' із ' + num(day.target) + ' ккал' : '≈ ' + num(day.sum.kcal) + ' ккал · без норми') + '</strong><em>' + sessionLine + '</em></summary>';
-  const added = session && session.kcal ? Math.round(session.kcal / 10) * 10 : 0;
-  return '<details class="mp-day"' + (open ? " open" : "") + '>' + head + '<div class="mp-day-body">' + day.meals.map((meal, index) => myPlanMeal(meal, day.date, index, mode)).join("") + '<p class="mp-day-sum">Разом: ' + num(day.sum.kcal) + ' ккал · Б ' + num(day.sum.p) + ' г · Ж ' + num(day.sum.f) + ' г · В ' + num(day.sum.c) + ' г' + (added ? ' · день із тренуванням, +' + num(added) + ' ккал' : '') + '</p></div></details>';
-}
+/* Which session's swap list is open on the plan screen (by weekday), or null. */
+let myPlanMoveOpen = null;
 
-function myPlanSession(session, mode) {
+function myPlanSession(session, mode, plan) {
   const place = { home: "вдома", gym: "у залі", outdoor: "надворі" }[session.place] || "";
-  return '<article class="mp-session"><div><small>' + esc(session.weekdayName) + ' · ' + fdate(session.date) + '</small><strong>' + esc(session.name) + '</strong><em>' + session.minutes + ' хв · ' + place + ' · ' + esc(PlanEngine.GEAR[session.gear] || "без інвентарю").toLowerCase() + '</em>' + (session.reasons.length ? '<span>' + esc(session.reasons.join(" · ")) + '</span>' : '') + '</div>' + (mode === "active" ? '<button type="button" data-action="training-open" data-id="' + session.id + '">Відкрити ↗</button>' : '') + '</article>';
+  const open = myPlanMoveOpen === session.weekday;
+  const buttons = '<div class="mp-session-actions">' + (mode === "active" ? '<button type="button" data-action="training-open" data-id="' + session.id + '">Відкрити ↗</button>' : '') + '<button type="button" data-mp-move-swap="' + session.weekday + '" aria-expanded="' + open + '">' + (open ? "Згорнути" : "Замінити ↻") + '</button></div>';
+  const card = '<article class="mp-session' + (open ? " open" : "") + '"><div><small>' + esc(session.weekdayName) + ' · ' + fdate(session.date) + '</small><strong>' + esc(session.name) + '</strong><em>' + session.minutes + ' хв · ' + place + ' · ' + esc(PlanEngine.GEAR[session.gear] || "без інвентарю").toLowerCase() + '</em>' + (session.reasons.length ? '<span>' + esc(session.reasons.join(" · ")) + '</span>' : '') + '</div>' + buttons + '</article>';
+  return card + (open && plan ? myPlanMoveOptions(session, plan) : "");
 }
 
-function myPlanToday(plan) {
-  const day = plan.food.days.find(d => d.date === today());
-  const session = plan.move.sessions.find(s => s.date === today());
-  if (!day && !session) return "";
-  const sessionText = session ? '🏃 ' + esc(session.name) + (/\d+\s*хв/.test(session.name) ? '. ' : ' · ' + session.minutes + ' хв. ') + esc(session.stopRule || "") : 'Сьогодні без тренування — це частина плану, не пропуск.';
-  return '<section class="mp-today"><span>СЬОГОДНІ</span>' + (day ? '<ul>' + day.meals.map(meal => { const recipe = myPlanRecipe(meal.id); return '<li><small>' + esc(meal.name) + '</small> ' + esc(recipe ? recipe.title : meal.id) + ' <b>≈ ' + num(meal.kcal) + '</b></li>'; }).join("") + '</ul>' : '') + '<p>' + sessionText + '</p><p class="mp-fine">Заплановане ≠ з’їдене ≠ зроблене: у щоденник потрапляє лише те, що ти внесеш сама / сам.</p></section>';
+function myPlanMoveOptions(session, plan) {
+  const groups = typeof PlanEngine.moveAlternatives === "function" ? PlanEngine.moveAlternatives(plan.answers, plan.move.sessions, session.weekday) : [];
+  const place = { home: "вдома", gym: "зал", outdoor: "надворі" };
+  const list = groups.map(group => '<b>' + esc(group.label) + '</b><div class="mp-move-opts">' + group.options.map(option => '<button type="button" data-mp-move-pick="' + esc(option.id) + '" data-weekday="' + session.weekday + '"><strong>' + esc(option.name) + '</strong><small>' + option.minutes + ' хв · ' + place[option.place] + ' · ' + esc(option.focus) + '</small></button>').join("") + '</div>').join("");
+  const back = session.picked ? '<button type="button" class="mp-move-reset" data-mp-move-pick="" data-weekday="' + session.weekday + '">Повернути те, що пропонував план</button>' : "";
+  return '<div class="mp-move-swap"><p>Що поставити на ' + esc(["неділю", "понеділок", "вівторок", "середу", "четвер", "п’ятницю", "суботу"][session.weekday]) + '? Тут лише те, що підходить під твоє місце, інвентар і обмеження.</p>' + (list || '<p>Інших програм під ці умови немає.</p>') + back + '</div>';
 }
+
+/* Swap one session by hand. The choice lives in the answers, so a rebuilt plan keeps it. */
+function myPlanMovePick(weekday, id) {
+  const setPick = answers => {
+    answers.move.picks = Object.assign({}, answers.move.picks || {});
+    if (id) answers.move.picks[weekday] = id; else delete answers.move.picks[weekday];
+  };
+  myPlanMoveOpen = null;
+  if ($("modal").classList.contains("start-flow")) {
+    readStartFields();
+    setPick(startDraft.answers);
+    const keep = document.querySelector(".start-scroll") ? document.querySelector(".start-scroll").scrollTop : 0;
+    paintStart();
+    const scroller = document.querySelector(".start-scroll");
+    if (scroller) scroller.scrollTop = keep;
+    startDraftSave();
+    return;
+  }
+  const plan = myPlanActive();
+  if (!plan) return;
+  setPick(plan.answers);
+  if (state.startChoices && state.startChoices.move) setPick(state.startChoices);
+  plan.move = PlanEngine.buildMove(PlanEngine.normalizeAnswers(plan.answers), plan.energy, plan.food.start);
+  myPlanWriteTraining(plan);
+  persist();
+  openMyPlan();
+  try { render(); } catch (error) {}
+  toast(id ? "Заняття замінено." : "Повернуто заняття з плану.");
+}
+
+function myPlanRepaint(top) {
+  const modal = $("modal");
+  const pick = () => document.querySelector(".start-scroll") || document.querySelector(".plan-scroll");
+  const keep = pick() ? pick().scrollTop : 0;
+  if (modal.classList.contains("start-flow")) { readStartFields(); paintStart(); } else openMyPlan();
+  if (pick()) pick().scrollTop = top ? 0 : keep;
+}
+
+document.addEventListener("click", event => {
+  const modal = $("modal");
+  if (!modal.classList.contains("start-flow") && !modal.classList.contains("plan-sheet")) return;
+  const tab = event.target.closest("[data-mp-tab]");
+  if (tab) { myPlanTab = tab.dataset.mpTab; myPlanMoveOpen = null; myPlanEdit = null; myPlanRepaint(!modal.classList.contains("start-flow")); return; }
+  const dayPick = event.target.closest("[data-mp-day]");
+  if (dayPick) { myPlanDayPick = dayPick.dataset.mpDay; myPlanRepaint(false); return; }
+  const swap = event.target.closest("[data-mp-move-swap]");
+  const pick = event.target.closest("[data-mp-move-pick]");
+  if (pick) { myPlanMovePick(Number(pick.dataset.weekday), pick.dataset.mpMovePick); return; }
+  if (!swap) return;
+  const weekday = Number(swap.dataset.mpMoveSwap);
+  myPlanMoveOpen = myPlanMoveOpen === weekday ? null : weekday;
+  const scroller = document.querySelector(".start-scroll") || document.querySelector(".plan-scroll");
+  const keep = scroller ? scroller.scrollTop : 0;
+  if (modal.classList.contains("start-flow")) { readStartFields(); paintStart(); } else openMyPlan();
+  const again = document.querySelector(".start-scroll") || document.querySelector(".plan-scroll");
+  if (again) again.scrollTop = keep;
+  const panel = document.querySelector(".mp-move-swap");
+  if (panel) panel.scrollIntoView({ block: "nearest", behavior: "smooth" });
+});
+
+
 
 function myPlanShortages(plan, mode) {
   if (!plan.food.shortages.length && !plan.move.relax.length) return "";
@@ -116,11 +175,11 @@ function myPlanShortages(plan, mode) {
   return '<section class="mp-block"><h3>Рецептів замало</h3><p class="mp-lead">Жорсткі умови (алергії, «ніколи», обладнання) не послаблюємо. Нижче — лише м’які.</p>' + food + move + '</section>';
 }
 
-function myPlanHero(plan, mode) {
-  const name = String(plan.answers.body.name || "").trim();
-  const title = typeof goal === "function" && mode === "active" ? goal().title : (typeof startTitle === "function" ? startTitle() : "Мій план");
+function myPlanHead(plan, mode) {
   const dates = fdate(plan.food.start) + " — " + fdate(offset(plan.food.start, Math.max(0, (plan.food.days.length || 7) - 1)));
-  return '<div class="start-hero"><span>МІЙ ПЛАН · ' + esc(title).toUpperCase() + '</span><h3>' + esc(name ? name + ", ось план, з якого можна жити." : "Ось план, з якого можна жити.") + '</h3><p>' + esc(dates) + ' · правила ' + esc(plan.rulesVersion) + ' · розрахунок ' + esc(plan.energyVersion || "—") + '. Будь-яку страву можна замінити, будь-яку умову — змінити окремо.</p></div>';
+  if (mode === "active") return '<div class="mp-head"><b>' + esc(dates) + '</b><span>' + esc(typeof goal === "function" ? goal().title : "") + '</span></div>';
+  const name = String(plan.answers.body.name || "").trim();
+  return '<div class="start-hero"><span>ПЛАН НА ТИЖДЕНЬ · ' + esc(dates).toUpperCase() + '</span><h3>' + esc(name ? name + ", твій план готовий." : "Твій план готовий.") + '</h3><p>Подивись, чи все підходить. Будь-яку страву чи тренування можна замінити.</p></div>';
 }
 
 function myPlanShopping(plan) {
@@ -141,27 +200,75 @@ function myPlanShopping(plan) {
   return '<details class="mp-shop"><summary>Список покупок · ' + list.length + '</summary><ul>' + rows + '</ul><p class="mp-fine">З інгредієнтів плану. Вже з’їдене в щоденнику цей список не змінює.</p></details>';
 }
 
+/* The plan is four short tabs. Nothing on a tab is longer than about two screens. */
+const MY_PLAN_TABS = [["today", "Сьогодні"], ["food", "Їжа"], ["move", "Рух"], ["edit", "Налаштування"]];
+let myPlanTab = "today";
+let myPlanDayPick = null;   // the day shown on the food tab
+let myPlanGroupOpen = null; // the settings group that is unfolded
+
+function myPlanTabs(mode) {
+  const tabs = mode === "active" ? MY_PLAN_TABS : MY_PLAN_TABS.slice(0, 3);
+  const current = tabs.some(([id]) => id === myPlanTab) ? myPlanTab : "today";
+  return '<nav class="mp-tabs" role="tablist">' + tabs.map(([id, label]) => '<button type="button" role="tab" aria-selected="' + (id === current) + '" class="' + (id === current ? "active" : "") + '" data-mp-tab="' + id + '">' + label + '</button>').join("") + '</nav>';
+}
+
+function myPlanEnergy(compat, health) {
+  if (!compat.calories) return '<section class="mp-block">' + smartPlanBody(compat) + health + '</section>';
+  const range = compat.energy && compat.energy.range;
+  return '<section class="mp-energy"><div class="mp-energy-top"><div class="mp-kcal"><small>ОРІЄНТИР НА ДЕНЬ</small><strong>' + num(compat.calories) + '</strong><span>ккал' + (range ? ' · від ' + num(range.low) + ' до ' + num(range.high) : '') + '</span></div><div class="mp-macros"><b><i>Білки</i>' + num(compat.p) + ' г</b><b><i>Жири</i>' + num(compat.f) + ' г</b><b><i>Вуглеводи</i>' + num(compat.c) + ' г</b></div></div><details class="mp-more"><summary>Як це пораховано</summary><div class="mp-more-body">' + smartPlanBody(compat, { bare: true }) + health + '</div></details></section>';
+}
+
+function myPlanDayView(day, plan, mode) {
+  const session = plan.move.sessions.find(s => s.date === day.date);
+  const added = session && session.kcal ? Math.round(session.kcal / 10) * 10 : 0;
+  return day.meals.map((meal, index) => myPlanMeal(meal, day.date, index, mode)).join("") + '<p class="mp-day-sum">Разом ' + num(day.sum.kcal) + (day.target ? ' із ' + num(day.target) : '') + ' ккал · Б ' + num(day.sum.p) + ' · Ж ' + num(day.sum.f) + ' · В ' + num(day.sum.c) + (added ? '<br>День із тренуванням, тому на ' + num(added) + ' ккал більше.' : '') + '</p>';
+}
+
+function myPlanTabToday(plan, mode, compat, health, banner) {
+  const day = plan.food.days.find(d => d.date === today());
+  const session = plan.move.sessions.find(s => s.date === today());
+  const food = day ? '<section class="mp-block"><h3>Їжа сьогодні</h3>' + myPlanDayView(day, plan, mode) + '</section>' : "";
+  const next = plan.move.sessions.find(s => s.date > today());
+  const move = '<section class="mp-block"><h3>Рух сьогодні</h3>' + (session ? myPlanSession(session, mode, plan) : '<p class="mp-rest">Сьогодні без тренування.' + (next ? ' Наступне: ' + esc(next.weekdayName) + ', ' + esc(next.name) + '.' : '') + (plan.move.steps ? ' Пройдись, якщо є настрій: орієнтир ' + num(plan.move.steps) + ' кроків.' : '') + '</p>') + '</section>';
+  return banner + (mode === "active" ? myPlanReviewBlock(plan) : "") + myPlanEnergy(compat, health) + food + move + myPlanShortages(plan, mode)
+    + (mode === "active" ? '<p class="mp-fine">У щоденник потрапляє тільки те, що ти вносиш після їжі чи тренування.</p>' : "");
+}
+
+function myPlanTabFood(plan, mode) {
+  const days = plan.food.days;
+  if (!days.length) return '<p class="mp-lead">Меню на цей тиждень не зібране.</p>' + myPlanShortages(plan, mode);
+  const picked = days.find(d => d.date === myPlanDayPick) || days.find(d => d.date === today()) || days[0];
+  const short = Object.fromEntries(START_WEEKDAYS);
+  const strip = '<div class="mp-days">' + days.map(day => { const weekday = dt(day.date).getUTCDay(); const trains = plan.move.sessions.some(s => s.date === day.date); return '<button type="button" class="' + (day.date === picked.date ? "active" : "") + (day.date === today() ? " now" : "") + '" data-mp-day="' + day.date + '"><small>' + short[weekday] + '</small><b>' + dt(day.date).getUTCDate() + '</b>' + (trains ? '<i></i>' : '') + '</button>'; }).join("") + '</div>';
+  const weekday = PlanEngine.WEEKDAY_NAMES[dt(picked.date).getUTCDay()];
+  return strip + '<section class="mp-block"><h3>' + esc(weekday.charAt(0).toUpperCase() + weekday.slice(1)) + ', ' + fdate(picked.date) + (picked.date === today() ? ' · сьогодні' : '') + '</h3>' + myPlanDayView(picked, plan, mode) + '</section>' + myPlanShopping(plan) + myPlanShortages(plan, mode)
+    + '<p class="mp-fine">Крапка під днем означає тренування.' + (plan.food.repeats ? ' Страв, що повторюються за тиждень: ' + plan.food.repeats + '.' : '') + '</p>';
+}
+
+function myPlanTabMove(plan, mode) {
+  const sessions = plan.move.sessions;
+  const list = sessions.length
+    ? sessions.map(s => myPlanSession(s, mode, plan)).join("") + '<p class="mp-day-sum">Відпочинок: ' + plan.move.restDays.map(d => PlanEngine.WEEKDAY_NAMES[d]).join(", ") + '.' + (plan.move.steps ? '<br>Щодня орієнтир ' + num(plan.move.steps) + ' кроків.' : '') + '</p>'
+    : '<p class="mp-rest">' + esc(plan.move.notes[0] || "Тренувань у плані немає.") + (plan.move.steps ? ' Орієнтир на день: ' + num(plan.move.steps) + ' кроків.' : '') + '</p>';
+  const notes = plan.move.notes.length && sessions.length ? '<p>' + esc(plan.move.notes.join(" ")) + '</p>' : "";
+  const why = '<details class="mp-more"><summary>Чому план саме такий</summary><div class="mp-more-body"><ol class="mp-reasons">' + plan.reasons.map(r => '<li>' + esc(r) + '</li>').join("") + '</ol>' + notes + '</div></details>';
+  return '<section class="mp-block">' + list + '</section>' + why + (sessions.length ? '<p class="mp-fine">Якщо болить, паморочиться голова чи різко стало зле, зупинись. Замінити тренування прогулянкою можна завжди.</p>' : "");
+}
+
+function myPlanTabEdit(plan) {
+  return myPlanEditBlock(plan) + myPlanWeighBlock() + myPlanHistoryBlock() + '<p class="mp-fine"><button type="button" class="text-btn" data-action="start-continue">Пройти анкету заново</button></p>';
+}
+
 function myPlanBody(plan, options) {
   const mode = options && options.mode || "active";
   const compat = computeSmartPlan(plan.answers, { move: plan.move });
-  const todayIndex = plan.food.days.findIndex(d => d.date === today());
-  const foodDays = plan.food.days.map((day, index) => myPlanDay(day, index, plan, mode, index === Math.max(0, todayIndex))).join("");
-  const moveBlock = plan.move.sessions.length
-    ? plan.move.sessions.map(s => myPlanSession(s, mode)).join("") + '<p class="mp-day-sum">Відпочинок: ' + plan.move.restDays.map(d => PlanEngine.WEEKDAY_NAMES[d]).join(", ") + (plan.move.steps ? ' · кроки ≈ ' + num(plan.move.steps) + ' на день, без штрафу' : '') + '</p>'
-    : '<p class="mp-lead">' + esc(plan.move.notes[0] || "Тренувань у плані немає.") + (plan.move.steps ? ' Кроки ≈ ' + num(plan.move.steps) + ' на день — орієнтир, не норма.' : '') + '</p>';
-  const notes = plan.move.notes.length && plan.move.sessions.length ? '<p class="mp-fine">' + esc(plan.move.notes.join(" ")) + '</p>' : "";
-  const stop = plan.move.sessions.length ? '<p class="mp-fine">Правило зупинки: біль, запаморочення чи різке погіршення самопочуття — зупинись. Заміна заняття прогулянкою — не провал.</p>' : "";
-  const reasons = '<section class="mp-block"><h3>Чому так</h3><ol class="mp-reasons">' + plan.reasons.map(r => '<li>' + esc(r) + '</li>').join("") + '</ol></section>';
-  const health = plan.answers.health.private === false && Object.entries(plan.answers.health).some(([key, value]) => value === true && !["private", "skipped"].includes(key))
+  const flagged = Object.entries(plan.answers.health).some(([key, value]) => value === true && !["private", "skipped"].includes(key));
+  const health = !flagged ? "" : plan.answers.health.private === false
     ? '<p class="mp-fine">Враховано зі здоров’я: ' + esc(START_HEALTH.filter(([key]) => plan.answers.health[key]).map(([, label]) => label).join(", ")) + '.</p>'
-    : (Object.entries(plan.answers.health).some(([key, value]) => value === true && !["private", "skipped"].includes(key)) ? '<p class="mp-fine">Відповіді про здоров’я враховано й приховано на твоє прохання.</p>' : "");
-  return myPlanHero(plan, mode)
-    + '<section class="mp-block"><h3>Орієнтир енергії</h3>' + smartPlanBody(compat) + health + '</section>'
-    + myPlanToday(plan)
-    + '<section class="mp-block"><h3>Їжа на ' + plan.food.days.length + ' ' + (plan.food.days.length === 7 ? "днів" : "дні") + '</h3><p class="mp-lead">Порції зібрано під орієнтир; день із тренуванням щільніший на одне заняття. Повторів: ' + plan.food.repeats + '.</p>' + foodDays + myPlanShopping(plan) + '</section>'
-    + '<section class="mp-block"><h3>Рух на тиждень</h3>' + moveBlock + notes + stop + '</section>'
-    + reasons
-    + myPlanShortages(plan, mode);
+    : '<p class="mp-fine">Відповіді про здоров’я враховано. Тут їх не показуємо, як ти й просив / просила.</p>';
+  const tab = mode !== "active" && myPlanTab === "edit" ? "today" : myPlanTab;
+  const body = tab === "food" ? myPlanTabFood(plan, mode) : tab === "move" ? myPlanTabMove(plan, mode) : tab === "edit" ? myPlanTabEdit(plan) : myPlanTabToday(plan, mode, compat, health, options && options.banner || "");
+  return (mode === "active" ? "" : myPlanHead(plan, mode) + myPlanTabs(mode)) + '<div class="mp-tab" data-tab="' + tab + '">' + body + '</div>';
 }
 
 /* ---------- compatibility: week studio and training week read the same plan ---------- */
@@ -243,32 +350,72 @@ function startMyPlan(plan, options) {
 
 /* ---------- the live screen ---------- */
 
-function openMyPlan() {
+function openMyPlan(tab) {
+  if (typeof tab === "string" && MY_PLAN_TABS.some(([id]) => id === tab)) myPlanTab = tab;
   const plan = myPlanActive();
   const scroller = document.querySelector(".plan-scroll");
   const keep = scroller ? scroller.scrollTop : 0;
-  let html;
+  let html, head = "";
   if (!plan) {
-    html = '<div class="start-hero"><span>МІЙ ПЛАН</span><h3>Плану ще немає.</h3><p>Коротка анкета — і буде орієнтир енергії, сім днів страв і рух на твоєму обладнанні.</p></div>' + (state.dayPlan ? '<section class="mp-block"><h3>Орієнтир енергії</h3>' + smartPlanBody(state.dayPlan) + '</section>' : '') + '<button type="button" class="mp-wide primary" data-action="start-continue">' + (startHasDraft() ? "Продовжити анкету ↗" : "Скласти мій план ↗") + '</button>';
+    html = '<div class="start-hero"><span>МІЙ ПЛАН</span><h3>Плану ще немає.</h3><p>Кілька запитань, і в тебе буде орієнтир калорій, меню на тиждень і тренування під твої умови.</p></div>' + (state.dayPlan ? myPlanEnergy(state.dayPlan, "") : '') + '<button type="button" class="mp-wide primary" data-action="start-continue">' + (startHasDraft() ? "Продовжити анкету ↗" : "Скласти мій план ↗") + '</button>';
   } else {
     const stale = myPlanStale(plan);
     const drift = state.dayPlan && state.dayPlan.calories && plan.energy && plan.energy.ok && Math.abs(state.dayPlan.calories - plan.energy.target) >= 80;
-    const banner = stale ? '<div class="mp-alert"><b>Цей тиждень завершився.</b> Новий збирається лише за твоєю згодою — поточний лишається в історії.<button type="button" data-myplan-next>Зібрати наступний тиждень ↗</button></div>'
-      : drift ? '<div class="mp-alert"><b>Орієнтир тепер ' + num(state.dayPlan.calories) + ' ккал</b>, а меню зібрано під ' + num(plan.energy.target) + '. Можна лишити як є або перезібрати порції.<button type="button" data-myplan-next>Перезібрати під нову цифру ↗</button></div>' : "";
-    html = banner + myPlanBody(plan, { mode: "active" }) + myPlanEditBlock(plan) + myPlanReviewBlock(plan) + myPlanWeighBlock() + myPlanHistoryBlock() + '<p class="mp-fine"><button type="button" class="text-btn" data-action="start-continue">Пройти анкету заново</button> — лише якщо змінилось багато. Одну умову краще міняти вище.</p>';
+    const banner = stale ? '<div class="mp-alert"><b>Цей тиждень закінчився.</b> Зібрати меню й тренування на наступний? Старий тиждень лишиться в історії.<button type="button" data-myplan-next>Зібрати наступний тиждень ↗</button></div>'
+      : drift ? '<div class="mp-alert"><b>Орієнтир тепер ' + num(state.dayPlan.calories) + ' ккал</b>, а меню зібране під ' + num(plan.energy.target) + '. Можна лишити як є або перерахувати порції.<button type="button" data-myplan-next>Перерахувати меню ↗</button></div>' : "";
+    head = myPlanHead(plan, "active") + myPlanTabs("active");
+    html = myPlanBody(plan, { mode: "active", banner });
   }
-  openModal("МІЙ ПЛАН", '<div class="plan-page"><div class="plan-scroll">' + html + '</div></div>');
+  openModal("МІЙ ПЛАН", '<div class="plan-page">' + head + '<div class="plan-scroll">' + html + '</div></div>');
   $("modal").classList.remove("start-flow");
   $("modal").classList.add("plan-sheet");
   const next = document.querySelector(".plan-scroll");
   if (next && keep) next.scrollTop = keep;
 }
 
+/* What the person answered, in a few words, so a setting shows its value before it is opened. */
+function myPlanValue(key, a) {
+  const count = (n, one, few, many) => n + " " + (n % 10 === 1 && n % 100 !== 11 ? one : n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 12 || n % 100 > 14) ? few : many);
+  const names = (ids, dict) => ids.map(id => dict[id]).filter(Boolean).join(", ");
+  const bags = a.food.exclude || {};
+  const excluded = new Set([].concat(bags.never || [], bags.week || [], bags.sometimes || [])).size;
+  const days = Object.fromEntries(START_WEEKDAYS);
+  switch (key) {
+    case "weight": return a.body.weight ? num(Number(a.body.weight), 1) + " кг" : "не вказано";
+    case "targetWeight": return a.goal.targetWeight ? num(Number(a.goal.targetWeight), 1) + " кг" : "без цілі";
+    case "deadline": return validDate(a.goal.deadline) ? fdate(a.goal.deadline, true) : "без строку";
+    case "dailyActivity": return (EnergyCalc.DAILY_ACTIVITY[a.body.dailyActivity] || {}).label || "не вказано";
+    case "meals": return count(a.food.meals, "прийом", "прийоми", "прийомів") + (a.food.snacks ? " і перекуси" : "");
+    case "mode": return (START_FOOD_MODES[a.food.mode] || [""])[0];
+    case "cookTime": return a.food.cookTime ? "до " + a.food.cookTime + " хв" : "неважливо";
+    case "budget": return { low: "економно", mid: "середньо", any: "не обмежую" }[a.food.budget] || "";
+    case "exclude": return excluded ? count(excluded, "продукт", "продукти", "продуктів") : "нічого";
+    case "allergies": return a.food.allergies.length ? names(a.food.allergies, Object.assign({ unsure: "не впевнений" }, Object.fromEntries(START_ALLERGENS))) : "немає";
+    case "likes": return a.food.likes.length ? a.food.likes.map(sGroupLabel).join(", ") : (a.food.likesText || "не вказано");
+    case "wants": return { yes: "так", light: "лише легкий рух", no: "ні" }[a.move.wants] || "";
+    case "days": return a.move.days + " на тиждень";
+    case "minutes": return a.move.minutes + " хв";
+    case "gear": return a.move.gear.length ? names(a.move.gear, PlanEngine.GEAR) : "без інвентарю";
+    case "formats": return a.move.like.length ? a.move.like.map(id => (PlanEngine.FORMATS[id] || {}).label).filter(Boolean).join(", ") : "будь-які";
+    case "weekdays": return a.move.weekdays.length ? START_WEEKDAYS.filter(([d]) => a.move.weekdays.includes(d)).map(([, label]) => label).join(", ") : "будь-які";
+    case "level": return ((TRAINING_LEVELS.find(([id]) => id === Number(a.move.level)) || [])[1] || "не вказано");
+    case "intensity": return { easy: "м’яко", moderate: "помірно", hard: "щільно" }[a.move.intensity] || "";
+    case "limits": return a.move.limits.length ? names(a.move.limits, Object.fromEntries(Object.entries(PlanEngine.LIMIT_RULES).map(([id, item]) => [id, item.label]))) : "немає";
+  }
+  return "";
+}
+
 function myPlanEditBlock(plan) {
+  const answers = PlanEngine.normalizeAnswers(state.startChoices || plan.answers);
   const groups = {};
-  Object.entries(MY_PLAN_EDITS).forEach(([key, item]) => { (groups[item.group] = groups[item.group] || []).push('<button type="button" class="start-pill' + (myPlanEdit && myPlanEdit.key === key ? " active" : "") + '" data-myplan-edit="' + key + '">' + item.label + '</button>'); });
-  const form = myPlanEdit ? myPlanEditForm(myPlanEdit.key) : "";
-  return '<section class="mp-block" id="mpEdit"><h3>Змінити одну умову</h3><p class="mp-lead">Без повторної анкети. Спочатку покажемо, що зміниться, потім спитаємо.</p>' + Object.entries(groups).map(([title, items]) => sKicker(title.toUpperCase()) + '<div class="start-pills">' + items.join("") + '</div>').join("") + form + '</section>';
+  Object.entries(MY_PLAN_EDITS).forEach(([key, item]) => { (groups[item.group] = groups[item.group] || []).push(key); });
+  const editing = myPlanEdit ? MY_PLAN_EDITS[myPlanEdit.key].group : null;
+  const row = key => {
+    let value = ""; try { value = myPlanValue(key, answers); } catch (error) {}
+    return '<button type="button" class="mp-row' + (myPlanEdit && myPlanEdit.key === key ? " active" : "") + '" data-myplan-edit="' + key + '"><span>' + MY_PLAN_EDITS[key].label + '</span><em>' + esc(value) + '</em><i>›</i></button>' + (myPlanEdit && myPlanEdit.key === key ? myPlanEditForm(key) : "");
+  };
+  return '<p class="mp-lead">Обери, що змінити. Спершу покажемо, як зміниться план, і тільки потім спитаємо, чи зберігати.</p>'
+    + Object.entries(groups).map(([title, keys]) => '<details class="mp-group" data-group="' + esc(title) + '"' + (editing === title || myPlanGroupOpen === title ? " open" : "") + '><summary><span>' + title + '</span><em>' + keys.length + '</em></summary><div class="mp-group-body">' + keys.map(row).join("") + '</div></details>').join("");
 }
 
 function myPlanEditForm(key) {
@@ -291,6 +438,7 @@ function myPlanEditForm(key) {
   if (key === "gear") body = sPills("move.gear", Object.entries(PlanEngine.GEAR), true);
   if (key === "formats") body = sKicker("ПОДОБАЄТЬСЯ") + sPills("move.like", Object.entries(PlanEngine.FORMATS).map(([id, item]) => [id, item.label]), true) + sKicker("НЕ ХОЧУ") + sPills("move.dislike", Object.entries(PlanEngine.FORMATS).map(([id, item]) => [id, item.label]), true);
   if (key === "weekdays") body = sPills("move.weekdays", START_WEEKDAYS, true);
+  if (key === "level") body = sLevels();
   if (key === "intensity") body = sPills("move.intensity", [["easy", "М’яко"], ["moderate", "Помірно"], ["hard", "Щільно"]]);
   if (key === "limits") body = sPills("move.limits", Object.entries(PlanEngine.LIMIT_RULES).map(([id, item]) => [id, item.label]), true);
   const preview = myPlanEdit.preview ? myPlanDiff(myPlanActive(), myPlanEdit.preview) : "";
@@ -380,13 +528,21 @@ function myPlanReviewDecide(decision) {
 
 function myPlanWeighBlock() {
   const reminder = weighReminder();
-  return '<section class="mp-block"><h3>Вага</h3><p class="mp-lead">' + esc(weighStatusLine()) + '</p><button type="button" class="mp-wide" data-action="weigh-in">Зважитись зараз ↗</button>' + sKicker("НАГАДУВАННЯ", "за бажанням") + '<div class="start-pills"><button type="button" class="start-pill' + (!reminder.enabled ? " active" : "") + '" data-myplan-remind="off">Вимкнено</button><button type="button" class="start-pill' + (reminder.enabled && reminder.everyDays === 7 ? " active" : "") + '" data-myplan-remind="7">Раз на 7 днів</button><button type="button" class="start-pill' + (reminder.enabled && reminder.everyDays === 14 ? " active" : "") + '" data-myplan-remind="14">Раз на 14 днів</button></div>' + (reminder.enabled ? '<label class="start-field">Час нагадування<input type="time" id="mpRemindTime" value="' + esc(reminder.time) + '"></label>' : '') + '<p class="mp-fine">Фото прогресу — сценарій на потім, не вимірювання. Вага — одна ранкова цифра, без оцінок.</p></section>';
+  const pill = (on, value, label) => '<button type="button" class="start-pill' + (on ? " active" : "") + '" data-myplan-remind="' + value + '">' + label + '</button>';
+  return '<details class="mp-group" data-group="weigh"' + (myPlanGroupOpen === "weigh" ? " open" : "") + '><summary><span>Вага</span><em>' + esc(myPlanWeighShort()) + '</em></summary><div class="mp-group-body"><p class="mp-lead">' + esc(weighStatusLine()) + '</p><button type="button" class="mp-wide" data-action="weigh-in">Зважитись зараз ↗</button>' + sKicker("НАГАДУВАТИ ПРО ЗВАЖУВАННЯ") + '<div class="start-pills">' + pill(!reminder.enabled, "off", "Не треба") + pill(reminder.enabled && reminder.everyDays === 7, "7", "Раз на тиждень") + pill(reminder.enabled && reminder.everyDays === 14, "14", "Раз на два тижні") + '</div>' + (reminder.enabled ? '<label class="start-field">О котрій<input type="time" id="mpRemindTime" value="' + esc(reminder.time) + '"></label>' : '') + '</div></details>';
+}
+
+function myPlanWeighShort() {
+  const last = typeof latestWeightCheck === "function" ? latestWeightCheck() : null;
+  if (last) return num(last.kg, 1) + " кг · " + fdate(last.date, true);
+  const weight = state.profile && Number(state.profile.weight);
+  return weight ? num(weight, 1) + " кг" : "ще не зважувались";
 }
 
 function myPlanHistoryBlock() {
   const list = planHistoryList().slice(0, 8);
   if (!list.length) return "";
-  return '<section class="mp-block"><h3>Історія</h3>' + list.map(entry => '<div class="mp-history"><div><small>' + fdate(entry.date, true) + '</small><b>' + esc(entry.title) + '</b>' + (entry.reason ? '<em>' + esc(entry.reason) + '</em>' : '') + '</div>' + (entry.rollback && (entry.snapshot || entry.rollbackAdjust !== undefined) ? '<button type="button" data-myplan-rollback="' + esc(entry.id) + '">Повернути</button>' : '') + '</div>').join("") + '</section>';
+  return '<details class="mp-group" data-group="history"' + (myPlanGroupOpen === "history" ? " open" : "") + '><summary><span>Історія змін</span><em>' + list.length + '</em></summary><div class="mp-group-body">' + list.map(entry => '<div class="mp-history"><div><small>' + fdate(entry.date, true) + '</small><b>' + esc(entry.title) + '</b>' + (entry.reason ? '<em>' + esc(entry.reason) + '</em>' : '') + '</div>' + (entry.rollback && (entry.snapshot || entry.rollbackAdjust !== undefined) ? '<button type="button" data-myplan-rollback="' + esc(entry.id) + '">Повернути</button>' : '') + '</div>').join("") + '</div></details>';
 }
 
 function myPlanRollback(id) {
@@ -494,10 +650,12 @@ document.addEventListener("click", event => {
   if (plan && myPlanEdit && startHandleControl(event.target)) { myPlanEdit.preview = null; openMyPlan(); return; }
   if (edit) {
     startDraft = { step: 0, answers: PlanEngine.normalizeAnswers(state.startChoices), relaxed: plan ? plan.food.relaxed.slice() : [], savedAt: "" };
+    if (myPlanEdit && myPlanEdit.key === edit.dataset.myplanEdit) { myPlanEdit = null; openMyPlan(); return; }
     myPlanEdit = { key: edit.dataset.myplanEdit, preview: null };
-    openMyPlan();
-    const block = document.getElementById("mpEdit");
-    if (block) block.scrollIntoView({ block: "start", behavior: "smooth" });
+    myPlanGroupOpen = MY_PLAN_EDITS[myPlanEdit.key].group;
+    openMyPlan("edit");
+    const block = document.querySelector(".mp-edit");
+    if (block) block.scrollIntoView({ block: "nearest", behavior: "smooth" });
     return;
   }
   if (cancel) { myPlanEdit = null; openMyPlan(); return; }
@@ -561,7 +719,12 @@ document.addEventListener("change", event => {
   }
 });
 
-$("modal").addEventListener("close", () => { myPlanEdit = null; });
+$("modal").addEventListener("close", () => { myPlanEdit = null; myPlanTab = "today"; myPlanDayPick = null; myPlanGroupOpen = null; });
+document.addEventListener("toggle", event => {
+  const group = event.target;
+  if (!group.classList || !group.classList.contains("mp-group")) return;
+  if (group.open) myPlanGroupOpen = group.dataset.group; else if (myPlanGroupOpen === group.dataset.group) myPlanGroupOpen = null;
+}, true);
 
 /* The recipe browser reads the plan. It does not ask meal count, exclusions, pantry, time or budget again. */
 const matchedFromPlan = typeof matchedRecipes === "function" ? matchedRecipes : null;

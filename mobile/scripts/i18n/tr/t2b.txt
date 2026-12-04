@@ -1,0 +1,366 @@
+9798|Step sideways without letting the band go slack between steps.|Шагай в сторону, не давая ленте провиснуть между шагами.
+9799|The legs come fully together and the tension disappears.|Ноги сводятся полностью, и натяжение исчезает.
+9800|A standing band chest press. A home replacement for the machine press.|Жим ленты от груди стоя. Замена жима в тренажёре дома.
+9801|Fix the band behind you at chest level or pass it behind your back.|Закрепи ленту сзади на уровне груди или пропусти за спиной.
+9802|Take the ends at the chest, one foot slightly in front.|Возьми концы у груди, одна нога чуть впереди.
+9803|Press the arms forward and return slowly.|Выжми руки вперёд и медленно верни.
+9804|The shoulders rise.|Плечи поднимаются.
+9805|The torso leans forward.|Корпус наклоняется вперёд.
+9806|A dumbbell press lying on the floor. The floor limits the range and protects the shoulders.|Жим гантелей лёжа на полу. Пол ограничивает амплитуду и бережёт плечи.
+9807|Lie on your back, knees bent, dumbbells above the chest.|Ляг на спину, колени согнуты, гантели над грудью.
+9808|Lower the dumbbells until the elbows touch the floor.|Опусти гантели, пока локти не коснутся пола.
+9809|Press up.|Выжми вверх.
+9810|The elbows hit the floor.|Локти бьются о пол.
+9811|A bent-over dumbbell fly. The rear delts and upper back work.|Разведение гантелей в наклоне. Работают задние пучки плеч и верх спины.
+9812|Lean forward with a straight back, dumbbells hanging under the chest.|Наклонись вперёд с ровной спиной, гантели свисают под грудью.
+9813|Take slightly bent arms out to the sides to shoulder level.|Разведи слегка согнутые руки в стороны до уровня плеч.
+9814|Too much weight and a jerk of the torso.|Слишком большой вес и рывок корпусом.
+9815|A rope pull to the face. Strengthens the rear of the shoulders and helps posture.|Тяга каната к лицу. Укрепляет заднюю часть плеч и помогает осанке.
+9816|Set the pulley slightly above the head, attach the rope.|Поставь блок чуть выше головы, прицепи канат.
+9817|Take the ends of the rope, step back, arms straight.|Возьми концы каната, отступи на шаг, руки прямые.
+9818|Pull the rope to the face, spreading the ends to the ears, elbows high.|Потяни канат к лицу, разводя концы к ушам, локти высоко.
+9819|Return slowly.|Медленно верни.
+9820|Leaning the torso back.|Отклонение корпуса назад.
+9821|The elbows drop below the shoulders.|Локти опускаются ниже плеч.
+9822|A chest-supported machine row. The back works while the lower back is unloaded.|Тяга в тренажёре с упором в грудь. Спина работает, а поясница разгружена.
+9823|Adjust the seat so the handles are at the level of the lower chest.|Отрегулируй сиденье так, чтобы рукояти были на уровне низа груди.
+9824|Press the chest to the pad, grip the handles.|Прижмись грудью к подушке, возьмись за рукояти.
+9825|Pull the elbows back, squeeze the shoulder blades and return slowly.|Потяни локти назад, сведи лопатки и медленно верни.
+9826|The chest lifts off the pad.|Грудь отрывается от подушки.
+9827|A seated leg extension. Isolates the front of the thigh.|Разгибание ног сидя. Изолирует переднюю поверхность бедра.
+9828|Sit so the knees are in line with the machine’s pivot, the pad above the feet.|Сядь так, чтобы колени были напротив оси тренажёра, валик над стопами.
+9829|Straighten the legs almost fully.|Разогни ноги почти до прямых.
+9830|Hold for a second and lower slowly.|Задержись на секунду и медленно опусти.
+9831|A jerk and dropping the weight.|Рывок и бросание веса.
+9832|The hips lift off the seat.|Таз отрывается от сиденья.
+9833|Riding an exercise bike at a calm pace. Cardio without impact on the knees.|Езда на велотренажёре в спокойном темпе. Кардио без удара по коленям.
+9834|Set the saddle so the knee is slightly bent at the bottom of the pedal stroke.|Поставь седло так, чтобы в нижней точке педали колено было слегка согнуто.
+9835|Start with a light resistance, 60–80 revolutions per minute.|Начни с лёгкого сопротивления, 60–80 оборотов в минуту.
+9836|Keep the back straight, shoulders relaxed.|Держи спину ровной, плечи расслабленными.
+9837|The saddle is too low, the knees bend a lot.|Седло слишком низко, колени сильно согнуты.
+9838|The resistance is such that the hips rock from side to side.|Сопротивление такое, что таз качается из стороны в сторону.
+9839|Calm breathing at the end. Lowers the heart rate and helps the body switch to rest.|Спокойное дыхание в конце. Снижает пульс и помогает телу перейти к отдыху.
+9840|Sit or lie comfortably, put one palm on the belly.|Сядь или ляг удобно, одну ладонь положи на живот.
+9841|Breathe in through the nose for four seconds so the belly rises.|Вдыхай носом четыре секунды, чтобы поднимался живот.
+9842|Breathe out for six seconds.|Выдыхай шесть секунд.
+9843|Breathing only with the chest.|Дыхание только грудью.
+9844|Breaths so deep that you get dizzy.|Слишком глубокие вдохи до головокружения.
+9845|In for four, out for six.|Вдох на четыре, выдох на шесть.
+9846|A thoracic opener. Useful after a day at the computer.|Раскрытие грудного отдела. Полезно после дня за компьютером.
+9847|Lie on your side, knees bent, arms stretched in front palm to palm.|Ляг на бок, колени согнуты, руки вытянуты перед собой ладонь к ладони.
+9848|With the top arm draw an arc overhead and lay it on the other side, turning the chest.|Верхней рукой опиши дугу через верх и положи её с другой стороны, поворачивая грудь.
+9849|Hold for two breaths and return.|Задержись на два дыхания и верни.
+9850|The knees slide apart.|Колени разъезжаются.
+9851|Forcing the movement through shoulder pain.|Движение силой, через боль в плече.
+9852|Breathe out as you open.|Выдох, когда раскрываешься.
+9853|Walking with dumbbells in the hands. Trains grip, core and posture.|Ходьба с гантелями в руках. Тренирует хват, корпус и осанку.
+9854|Pick the dumbbells up from the floor with a straight back.|Возьми гантели с пола с ровной спиной.
+9855|Stand tall, shoulders back and down.|Выпрямись, плечи назад и вниз.
+9856|Walk in even short steps without swaying.|Иди ровными короткими шагами, не раскачиваясь.
+9857|The shoulders pull forward.|Плечи тянутся вперёд.
+9858|The torso leans to the side.|Корпус клонится вбок.
+9859|Breathe evenly.|Дыши ровно.
+9860|A band curl. A biceps exercise without dumbbells.|Сгибание рук с лентой. Упражнение для бицепса без гантелей.
+9861|Stand on the middle of the band, take the ends with the palms forward.|Встань на середину ленты, возьми концы ладонями вперёд.
+9862|Bend the arms to the shoulders, elbows by the sides.|Согни руки к плечам, локти у боков.
+9863|The elbows move away from the torso.|Локти отходят от туловища.
+9864|The band is released abruptly.|Лента отпускается резко.
+9865|A hinge with the band under the feet. The back of the thighs and the glutes work.|Наклон с лентой под стопами. Работают задняя поверхность бёдер и ягодицы.
+9866|Stand on the band, take the ends by the thighs.|Встань на ленту, возьми концы у бёдер.
+9867|Push the hips back and lean with a straight back.|Отведи таз назад и наклонись с ровной спиной.
+9868|Stand up, driving the hips forward against the band.|Выпрямись, подавая таз вперёд против сопротивления ленты.
+9869|A rounded back.|Округлённая спина.
+9870|Pulling with the arms instead of working the hips.|Тяга руками вместо работы таза.
+9871|A band overhead press. A shoulder exercise at home.|Жим ленты над головой. Упражнение для плеч дома.
+9872|Stand on the band, ends at the shoulders, palms forward.|Встань на ленту, концы у плеч, ладони вперёд.
+9873|Press the arms up.|Выжми руки вверх.
+9874|Slowly lower to the shoulders.|Медленно опусти к плечам.
+9875|An arch in the lower back.|Прогиб в пояснице.
+9876|The arms go forward, not up.|Руки идут вперёд, а не вверх.
+9877|A dumbbell curl. An isolated exercise for the biceps.|Сгибание рук с гантелями. Изолированное упражнение для бицепса.
+9878|Stand straight, dumbbells in lowered hands.|Встань прямо, гантели в опущенных руках.
+9879|Bend the arms to the shoulders, elbows still.|Согни руки к плечам, локти неподвижны.
+9880|Not lowering fully.|Неполное опускание.
+9881|A dumbbell lateral raise. Builds the width of the shoulders.|Подъём гантелей в стороны. Формирует ширину плеч.
+9882|Stand straight, dumbbells by the thighs, elbows slightly bent.|Встань прямо, гантели у бёдер, локти слегка согнуты.
+9883|Lift the arms to the sides to shoulder level.|Подними руки в стороны до уровня плеч.
+9884|The dumbbells go above the shoulders.|Гантели выше плеч.
+9885|A jerk of the torso because the weight is too heavy.|Рывок корпусом из-за слишком большого веса.
+9886|An overhead dumbbell triceps extension. An isolated exercise for the triceps.|Разгибание руки с гантелью из-за головы. Изолированное упражнение для трицепса.
+9887|Sit straight, lift the dumbbell overhead with one hand.|Сядь ровно, подними гантель над головой одной рукой.
+9888|Bend the elbow, lowering the dumbbell behind the head.|Согни локоть, опуская гантель за голову.
+9889|Straighten the arm. The elbow points up all the time.|Разогни руку. Локоть смотрит вверх всё время.
+9890|The elbow wanders to the sides.|Локоть гуляет в стороны.
+9891|A step-up with dumbbells. Loads the legs more than a plain step.|Шаг на платформу с гантелями. Нагружает ноги сильнее, чем обычный степ.
+9892|Stand in front of the platform with dumbbells in lowered hands.|Встань перед платформой с гантелями в опущенных руках.
+9893|Put the whole foot on the platform and step up.|Поставь всю стопу на платформу и поднимись.
+9894|Slowly step down with the same leg, then change legs.|Медленно спустись той же ногой, затем смени ногу.
+9895|Pushing off with the lower leg.|Толчок нижней ногой.
+9896|The knee of the upper leg goes inward.|Колено верхней ноги идёт внутрь.
+9897|A supported step back. The gentlest lunge option for the knees.|Шаг назад с опорой. Самый мягкий вариант выпада для коленей.
+9898|Stand by a wall or a chair.|Встань у стены или стула.
+9899|Step back onto the toes and slightly bend both knees.|Сделай шаг назад на носок и слегка согни оба колена.
+9900|Return to standing and change legs.|Вернись в стойку и смени ногу.
+9901|Leaning the torso forward.|Наклон корпуса вперёд.
+9902|The step is too short.|Слишком короткий шаг.
+9903|A side plank from the knees. The obliques work.|Боковая планка с коленей. Работают косые мышцы живота.
+9904|Lie on your side, lean on the forearm, elbow under the shoulder, knees bent.|Ляг на бок, обопрись на предплечье, локоть под плечом, колени согнуты.
+9905|Lift the hips so the body is straight from knees to head.|Подними таз, чтобы тело стало прямым от коленей до головы.
+9906|Hold and change sides.|Держи и смени сторону.
+9907|The hips sag.|Таз провисает.
+9908|The shoulder drops to the ear.|Плечо падает к уху.
+9909|A standing leg kickback. The glute works and balance is trained.|Отведение ноги стоя. Работает ягодица и тренируется равновесие.
+9910|Stand by a support and hold it with one hand.|Встань у опоры и возьмись рукой.
+9911|Take the straight leg back and slightly to the side without leaning the torso.|Отведи прямую ногу назад и немного в сторону, не наклоняя корпус.
+9912|Return slowly and change legs after the set.|Медленно верни и после подхода смени ногу.
+9913|The torso falls forward.|Корпус падает вперёд.
+9914|Swinging the leg instead of a slow movement.|Мах ногой вместо медленного движения.
+9915|A seated machine overhead press. Loads the shoulders, and the path is fixed.|Жим вверх сидя в тренажёре. Нагружает плечи, а траектория задана.
+9916|Adjust the seat so the handles are at shoulder level.|Отрегулируй сиденье так, чтобы рукояти были на уровне плеч.
+9917|Press your back to the backrest, grip the handles.|Прижми спину к спинке, возьмись за рукояти.
+9918|Press up without fully straightening the elbows and lower slowly.|Выжми вверх, не выпрямляя локти до конца, и медленно опусти.
+9919|Bringing the arms together in front of the chest. Isolates the chest muscles.|Сведение рук перед грудью. Изолирует грудные мышцы.
+9920|Adjust the seat so the handles are at chest level.|Отрегулируй сиденье так, чтобы рукояти были на уровне груди.
+9921|Press the back in, elbows slightly bent.|Прижми спину, локти слегка согнуты.
+9922|Bring the arms together in front of you and slowly open to a light stretch.|Сведи руки перед собой и медленно разведи до лёгкого растяжения.
+9923|The arms open too far back.|Руки разводятся слишком далеко назад.
+9924|The shoulders move forward.|Плечи уходят вперёд.
+9925|A seated hip abduction. The outer part of the glutes works.|Разведение ног сидя. Работает внешняя часть ягодиц.
+9926|Sit down, pads on the outside of the knees.|Сядь, подушки с внешней стороны коленей.
+9927|Open the legs as wide as you can.|Разведи ноги как можно шире.
+9928|Hold for a second and slowly bring them together.|Задержись на секунду и медленно сведи.
+9929|A seated hip adduction. The inner thigh works.|Сведение ног сидя. Работает внутренняя поверхность бедра.
+9930|Sit down, pads on the inside of the knees. Choose a starting width without pain.|Сядь, подушки с внутренней стороны коленей. Выбери стартовую ширину без боли.
+9931|Bring the legs together.|Сведи ноги вместе.
+9932|Open slowly.|Медленно разведи.
+9933|Too wide a start.|Слишком широкий старт.
+9934|The weight drops without control.|Вес падает без контроля.
+9935|A high-pulley triceps pushdown. An isolated exercise for the triceps.|Разгибание рук на верхнем блоке. Изолированное упражнение для трицепса.
+9936|Set the pulley high, attach a rope or a straight handle.|Поставь блок вверх, прицепи канат или прямую рукоять.
+9937|Grip it, press the elbows to the sides, lean slightly.|Возьмись, прижми локти к бокам, слегка наклонись.
+9938|Straighten the arms all the way down and slowly return to a right angle.|Разогни руки вниз до конца и медленно верни до прямого угла.
+9939|You push with your body weight.|Давишь весом тела.
+9940|A low-pulley curl. The cable keeps the biceps loaded through the whole movement.|Сгибание рук на нижнем блоке. Трос держит бицепс под нагрузкой всё движение.
+9941|Set the pulley low, attach a straight handle.|Поставь блок вниз, прицепи прямую рукоять.
+9942|Stand a step away from the pulley, arms straight.|Встань в шаге от блока, руки прямые.
+9943|Bend the arms to the shoulders, elbows still, and lower slowly.|Согни руки к плечам, локти неподвижны, и медленно опусти.
+9944|A squat in the Smith machine. The bar runs on rails, so you do not need to balance.|Приседания в машине Смита. Гриф ходит по рельсам, поэтому держать равновесие не нужно.
+9945|Set the bar at shoulder level, stand under it, feet slightly in front.|Поставь гриф на уровне плеч, встань под него, стопы чуть впереди.
+9946|Unrack the bar with a turn of the wrists.|Сними гриф поворотом кистей.
+9947|Squat until the thighs are parallel to the floor and stand up.|Присядь до параллели бёдер с полом и встань.
+9948|After the set return the bar to the hooks.|После подхода верни гриф на крюки.
+9949|The feet are too far back, the knees go far forward.|Стопы слишком далеко сзади, колени выходят далеко вперёд.
+9950|The bar is not locked after the set.|Гриф не зафиксирован после подхода.
+9951|A back extension on an incline bench. Strengthens the lower back, glutes and the back of the thighs.|Разгибание спины на наклонной скамье. Укрепляет поясницу, ягодицы и заднюю поверхность бёдер.
+9952|Adjust the pads so their edge is slightly below the hip bones.|Отрегулируй подушки так, чтобы их край был чуть ниже тазовых костей.
+9953|Cross the arms on the chest, body straight.|Скрести руки на груди, тело прямое.
+9954|Lean forward with a straight back and lift the torso to a straight line with the legs.|Наклонись вперёд с ровной спиной и подними корпус до прямой линии с ногами.
+9955|Overextending backwards at the top.|Переразгибание назад вверху.
+9956|Elliptical: a movement like running but without impact. The legs and arms work.|Эллипсоид: движение, похожее на бег, но без удара. Работают ноги и руки.
+9957|Stand on the pedals, holding the fixed rails.|Встань на педали, держась за неподвижные поручни.
+9958|Start moving, then take the moving handles.|Начни движение, затем возьмись за подвижные рукояти.
+9959|Keep the torso straight, do not lift the feet off the pedals.|Держи корпус ровно, стопы не отрывай от педалей.
+9960|Leaning forward with the weight on the arms.|Наклон вперёд и вес на руках.
+9961|Moving on the toes.|Движение на носках.
+9962|Rowing: cardio that loads the legs, back and arms at once.|Гребля: кардио, которое нагружает ноги, спину и руки сразу.
+9963|Fix the feet with the straps, take the handle, knees bent.|Закрепи стопы ремешками, возьми рукоять, колени согнуты.
+9964|First push with the legs, then lean the torso back and at the end pull the handle to the lower ribs.|Сначала толкни ногами, затем отклони корпус и в конце подтяни рукоять к низу рёбер.
+9965|Back in reverse order: arms, torso, legs.|Назад в обратном порядке: руки, корпус, ноги.
+9966|Pulling with the arms before the legs have worked.|Тяга руками раньше, чем сработали ноги.
+9967|Breathe out on the pull, in on the return.|Выдох на тяге, вдох на возврате.
+9968|Walking on moving stairs. Loads the legs and heart rate strongly.|Ходьба по движущимся ступенькам. Сильно нагружает ноги и пульс.
+9969|Stand on a step holding the rails and start a low speed.|Встань на ступеньку, держась за поручни, и запусти низкую скорость.
+9970|Put the whole foot on the step.|Ставь всю стопу на ступеньку.
+9971|Keep the torso straight, only touch the rails with your hands.|Держи корпус ровно, руками только касайся поручней.
+9972|The weight hangs on the rails.|Вес висит на поручнях.
+9973|Stepping only with the toes.|Шаг только носком.
+9974|Breathe so that you can speak in short phrases.|Дыши так, чтобы можно было говорить короткими фразами.
+9975|An easy bike ride outdoors. Cardio that spares the joints.|Спокойная езда на велосипеде на улице. Кардио, которое щадит суставы.
+9976|Check the brakes and the saddle height.|Проверь тормоза и высоту седла.
+9977|Ride the first minutes in an easy gear.|Первые минуты едь на лёгкой передаче.
+9978|Keep an even pace at which you can talk.|Держи ровный темп, в котором можешь разговаривать.
+9979|A heavy gear and slow revolutions.|Тяжёлая передача и медленные обороты.
+9980|Locked straight elbows.|Заблокированные прямые локти.
+9981|Free movement to music. Cardio where you do not need to count reps.|Свободное движение под музыку. Кардио, в котором не нужно считать повторы.
+9982|Put on music with an even rhythm.|Включи музыку с ровным ритмом.
+9983|Start with side steps and arm movements.|Начни с шагов в сторону и движений руками.
+9984|Add range until the heart rate rises, and slow down at the end.|Добавляй амплитуду, пока пульс не поднимется, а в конце замедлись.
+9985|Sharp turns on a slippery floor.|Резкие повороты на скользком полу.
+9986|Starting without a warm-up.|Старт без разогрева.
+9987|Breathe freely.|Дыши свободно.
+9988|A calf stretch by the wall. Restores ankle mobility.|Растяжка икры у стены. Возвращает подвижность голеностопу.
+9989|Stand facing the wall, palms on the wall.|Встань лицом к стене, ладони на стене.
+9990|Put one leg back, heel on the floor, knee straight.|Отставь одну ногу назад, пятка на полу, колено прямое.
+9991|Push the hips forward until the calf stretches, hold and change legs.|Подай таз вперёд до натяжения в икре, подержи и смени ногу.
+9992|The heel lifts off.|Пятка отрывается.
+9993|Bouncing jerks.|Пружинящие рывки.
+9994|A slow breath out in the stretch.|Медленный выдох в растяжке.
+9995|The classic push-up. The chest, shoulders, triceps and core work.|Классическое отжимание. Работают грудь, плечи, трицепс и корпус.
+9996|Take a push-up position: palms slightly wider than the shoulders, body straight.|Прими упор лёжа: ладони чуть шире плеч, тело прямое.
+9997|Tighten the belly and glutes.|Напряги живот и ягодицы.
+9998|Bend the elbows at about 45° to the torso until the chest is close to the floor.|Сгибай локти под углом около 45° к туловищу, пока грудь не приблизится к полу.
+9999|Push up to straight arms.|Вытолкнись до прямых рук.
+10000|The head reaches for the floor before the chest.|Голова тянется к полу раньше груди.
+10001|Knee push-ups. The same technique with less weight.|Отжимания с колен. Та же техника с меньшим весом.
+10002|Get on your knees and palms, palms slightly wider than the shoulders.|Встань на колени и ладони, ладони чуть шире плеч.
+10003|Push the hips forward so the body is straight from knees to head.|Подай таз вперёд, чтобы тело стало прямым от коленей до головы.
+10004|Lower the chest to the floor and push up.|Опусти грудь к полу и вытолкнись.
+10005|The hips stay behind and only the arms work.|Таз остаётся сзади, и работают только руки.
+10006|Chair dips. The triceps works.|Обратные отжимания от стула. Работает трицепс.
+10007|Sit on the edge of a steady chair, palms next to the hips.|Сядь на край устойчивого стула, ладони рядом с бёдрами.
+10008|Slide the hips forward, legs bent.|Сдвинь таз вперёд, ноги согнуты.
+10009|Bend the elbows back to a right angle and straighten the arms.|Сгибай локти назад до прямого угла и выпрямляй руки.
+10010|The chair slides.|Стул скользит.
+10011|The shoulders move forward, the lowering is too deep.|Плечи уходят вперёд, опускание слишком глубокое.
+10012|Holding the body straight on the forearms. A basic core exercise.|Удержание тела прямым на предплечьях. Базовое упражнение для корпуса.
+10013|Put the elbows under the shoulders, straighten the legs back onto the toes.|Поставь локти под плечи, ноги выпрями назад на носки.
+10014|Tighten the belly and glutes, body in one line.|Напряги живот и ягодицы, тело — одна линия.
+10015|Look at the floor and hold.|Смотри в пол и держи.
+10016|The hips sag or are piked up.|Таз провисает или поднят «домиком».
+10017|Holding the breath.|Задержка дыхания.
+10018|Breathe evenly all the time.|Дыши ровно всё время.
+10019|Lying crunches. The rectus abdominis works.|Скручивания лёжа. Работает прямая мышца живота.
+10020|Lie on your back, knees bent, hands behind the head or on the chest.|Ляг на спину, колени согнуты, руки за головой или на груди.
+10021|Lift the shoulder blades, curling the ribs towards the hips.|Подними лопатки, скручивая рёбра к тазу.
+10022|Hold for a second and lower slowly.|Задержись на секунду и медленно опустись.
+10023|The hands pull the head.|Руки тянут голову.
+10024|Lifting the whole torso with a jerk.|Подъём всего корпуса рывком.
+10025|A lying leg raise. Loads the lower belly.|Подъём ног лёжа. Нагружает нижнюю часть живота.
+10026|Lie on your back, arms along the body, lower back pressed down.|Ляг на спину, руки вдоль тела, поясница прижата.
+10027|Lift straight legs to vertical.|Подними прямые ноги до вертикали.
+10028|Lower slowly without touching the floor.|Медленно опусти, не касаясь пола.
+10029|The lower back lifts off.|Поясница отрывается.
+10030|The legs drop down.|Ноги падают вниз.
+10031|Lifting the arms and legs lying on the stomach. Strengthens the back extensors and glutes.|Подъём рук и ног лёжа на животе. Укрепляет разгибатели спины и ягодицы.
+10032|Lie on your stomach, arms stretched forward.|Ляг на живот, руки вытянуты вперёд.
+10033|Lift the arms, chest and legs a few centimetres at once.|Одновременно подними руки, грудь и ноги на несколько сантиметров.
+10034|Hold for a second and lower.|Задержись на секунду и опустись.
+10035|Throwing the head back.|Запрокидывание головы.
+10036|A jerk.|Рывок.
+10037|Alternating knee pulls in a push-up position. Core and heart rate at once.|Поочерёдное подтягивание коленей в упоре. Корпус и пульс одновременно.
+10038|Take a push-up position on straight arms.|Прими упор лёжа на прямых руках.
+10039|Pull one knee to the chest.|Подтяни одно колено к груди.
+10040|Quickly switch legs and keep an even pace.|Быстро смени ноги и держи ровный темп.
+10041|The hips bounce.|Таз подпрыгивает.
+10042|The shoulders move back behind the palms.|Плечи уходят назад за ладони.
+10043|Short even breaths in rhythm.|Короткие ровные вдохи в ритм.
+10044|A stepped burpee. A whole-body exercise that quickly raises the heart rate.|Берпи шагами. Упражнение на всё тело, которое быстро поднимает пульс.
+10045|Squat and put the palms on the floor.|Присядь и поставь ладони на пол.
+10046|Step the legs back one at a time into a push-up position.|По одной отставь ноги назад в упор лёжа.
+10047|Bring the legs back to the hands the same way.|Так же верни ноги к рукам.
+10048|Stand up and reach the arms overhead.|Встань и потянись руками вверх.
+10049|The lower back sags in the push-up position.|Провис поясницы в упоре.
+10050|A pace that makes you dizzy.|Темп, при котором кружится голова.
+10051|Breathe out as you stand up.|Выдох, когда встаёшь.
+10052|Jumps with the arms and legs apart. Classic warm-up cardio.|Прыжки с разведением рук и ног. Классическое кардио для разогрева.
+10053|Stand straight, arms along the body.|Встань прямо, руки вдоль тела.
+10054|Jump the legs apart and lift the arms overhead.|Прыжком разведи ноги и подними руки над головой.
+10055|With the next jump come back.|Следующим прыжком вернись.
+10056|Landing hard on the heels.|Приземление на пятки с ударом.
+10057|Breathe in the rhythm of the jumps.|Дыши в ритм прыжков.
+10058|Running in place with high knees. Cardio without moving around.|Бег на месте с высоким подъёмом коленей. Кардио без перемещения.
+10059|Stand straight, elbows bent.|Встань прямо, локти согнуты.
+10060|Run in place, lifting the knees to hip level.|Беги на месте, поднимая колени до уровня таза.
+10061|Land on the front of the foot.|Приземляйся на переднюю часть стопы.
+10062|Loud landing.|Громкое приземление.
+10063|Short even breaths.|Короткие ровные вдохи.
+10064|A forward lunge. Loads the thighs and glutes in turn and trains balance.|Выпад вперёд. Нагружает бёдра и ягодицы по очереди и тренирует равновесие.
+10065|Stand straight, hands on the waist.|Встань прямо, руки на поясе.
+10066|Take a wide step forward and lower the back knee almost to the floor.|Сделай широкий шаг вперёд и опусти заднее колено почти до пола.
+10067|Push off with the front leg and return. Change legs.|Оттолкнись передней ногой и вернись. Смени ногу.
+10068|The step is too short.|Шаг слишком короткий.
+10069|A side lunge. The glutes and the inner thigh work.|Выпад в сторону. Работают ягодицы и внутренняя поверхность бедра.
+10070|Stand straight, feet together.|Встань прямо, стопы вместе.
+10071|Take a wide step to the side, push the hips back and bend the supporting knee. The other leg is straight.|Сделай широкий шаг в сторону, отведи таз назад и согни опорное колено. Вторая нога прямая.
+10072|Push off and return.|Оттолкнись и вернись.
+10073|The heel of the supporting leg lifts off.|Пятка опорной ноги отрывается.
+10074|The torso rounds.|Корпус округляется.
+10075|Holding a “chair” position by the wall. Trains the endurance of the thighs.|Удержание «на стуле» у стены. Тренирует выносливость бёдер.
+10076|Press your back to the wall.|Прижмись спиной к стене.
+10077|Slide down until the thighs are parallel to the floor.|Сползи вниз, пока бёдра не станут параллельны полу.
+10078|Hold. Knees over the feet, hands do not rest on the thighs.|Держи. Колени над стопами, руки не опираются на бёдра.
+10079|Hands on the knees.|Руки на коленях.
+10080|A hip thrust with the shoulder blades on a bench. One of the best exercises for the glutes.|Ягодичный мост с опорой лопатками на скамью. Одно из лучших упражнений для ягодиц.
+10081|Sit on the floor with your back to the bench, shoulder blades on its edge.|Сядь на пол спиной к скамье, лопатки на её краю.
+10082|Feet on the floor hip-width apart.|Стопы на полу на ширине таза.
+10083|Lift the hips to a straight line from shoulders to knees, squeeze the glutes and lower slowly.|Подними таз до прямой линии от плеч до коленей, сожми ягодицы и медленно опустись.
+10084|An arch in the lower back at the top.|Прогиб в пояснице вверху.
+10085|The feet are too far or too close: at the top the shins should be vertical.|Стопы слишком далеко или близко: голени вверху должны быть вертикальны.
+10086|A kickback on hands and knees. Isolates the glute.|Отведение ноги назад в упоре на коленях. Изолирует ягодичную мышцу.
+10087|Get on your palms and knees.|Встань на ладони и колени.
+10088|Lift the bent leg with the heel to the ceiling until the thigh is in line with the back.|Подними согнутую ногу пяткой к потолку, пока бедро не встанет в линию со спиной.
+10089|Lower slowly and change legs after the set.|Медленно опусти и после подхода смени ногу.
+10090|Turning the hips to the side.|Разворот таза в сторону.
+10091|Lifting the barbell from the floor. A basic exercise for the back, glutes and legs.|Подъём штанги с пола. Базовое упражнение для спины, ягодиц и ног.
+10092|Stand so the bar is over the middle of the foot, feet hip-width apart.|Встань так, чтобы гриф был над серединой стопы, стопы на ширине таза.
+10093|Lean with a straight back and grip the bar outside the legs.|Наклонись с ровной спиной и возьмись за гриф снаружи от ног.
+10094|Tighten the back, push with the legs and stand up, keeping the bar along the legs.|Напряги спину, оттолкнись ногами и выпрямись, ведя гриф вдоль ног.
+10095|Lower along the same path.|Опусти тем же путём.
+10096|The bar drifts away from the legs.|Гриф отходит от ног.
+10097|Breathe in before the lift, out at the top.|Вдох перед подъёмом, выдох вверху.
+10098|A squat with the barbell on the back. The main strength exercise for the legs.|Приседания со штангой на спине. Главное силовое упражнение для ног.
+10099|Step under the bar in the rack, place it on the upper back and take it off the uprights.|Подойди под гриф в раме, положи его на верх спины и сними со стоек.
+10100|Take a step back, feet slightly wider than the shoulders.|Сделай шаг назад, стопы чуть шире плеч.
+10101|Squat until the thighs are parallel to the floor, chest open.|Присядь до параллели бёдер с полом, грудь раскрыта.
+10102|Stand up through the whole foot and return the bar to the hooks.|Встань через всю стопу и верни гриф на крюки.
+10103|The heels lift off, the torso falls forward.|Пятки отрываются, корпус падает вперёд.
+10104|Breathe in before lowering, out on the way up.|Вдох перед опусканием, выдох на подъёме.
+10105|A barbell press lying on a bench. A basic exercise for the chest, shoulders and triceps.|Жим штанги лёжа на скамье. Базовое упражнение для груди, плеч и трицепса.
+10106|Lie so that your eyes are under the bar. Squeeze the shoulder blades, feet on the floor.|Ляг так, чтобы глаза были под грифом. Сведи лопатки, стопы на полу.
+10107|Grip slightly wider than the shoulders and unrack the bar.|Возьмись чуть шире плеч и сними гриф.
+10108|Lower it to the lower chest.|Опусти его к низу груди.
+10109|Press up and return it to the uprights.|Выжми вверх и верни на стойки.
+10110|The bar bounces off the chest.|Гриф отбивается от груди.
+10111|The hips lift off the bench.|Таз отрывается от скамьи.
+10112|A standing overhead barbell press. Shoulder strength and core stability.|Жим штанги над головой стоя. Сила плеч и стабильность корпуса.
+10113|Take the bar from the uprights at collarbone level, grip slightly wider than the shoulders.|Возьми гриф со стоек на уровне ключиц, хват чуть шире плеч.
+10114|Tighten the glutes and belly.|Напряги ягодицы и живот.
+10115|Press the bar overhead, moving the head out of its path.|Выжми гриф над головой, убирая голову с траектории.
+10116|Lower to the collarbones.|Опусти к ключицам.
+10117|Leaning back.|Отклонение назад.
+10118|Pressing forward, not up.|Жим вперёд, а не вверх.
+10119|Pull-ups on a bar. The best bodyweight exercise for the back.|Подтягивания на перекладине. Лучшее упражнение с собственным весом для спины.
+10120|Take an overhand grip slightly wider than the shoulders and hang on straight arms.|Возьмись хватом сверху чуть шире плеч и повисни на прямых руках.
+10121|Drop the shoulders away from the ears and pull the elbows down.|Опусти плечи от ушей и тяни локти вниз.
+10122|Lift the chin over the bar and lower slowly.|Подними подбородок над перекладиной и медленно опустись.
+10123|Swinging and kicking the legs.|Раскачивание и рывки ногами.
+10124|A resting pose. Stretches the back and calms the breathing.|Поза отдыха. Растягивает спину и успокаивает дыхание.
+10125|Kneel and sit on your heels.|Встань на колени и сядь на пятки.
+10126|Lean forward, stretch the arms, forehead on the mat.|Наклонись вперёд, руки вытяни, лоб на коврик.
+10127|Breathe slowly and stay in the pose.|Дыши медленно и оставайся в позе.
+10128|The glutes are high above the heels.|Ягодицы высоко над пятками.
+10129|Tense shoulders.|Напряжённые плечи.
+10130|A slow breath into the back, a long breath out.|Медленный вдох в спину, длинный выдох.
+10131|A seated bend to straight legs. Stretches the back of the thighs.|Наклон к прямым ногам сидя. Растягивает заднюю поверхность бёдер.
+10132|Sit down, legs straight in front of you.|Сядь, ноги прямые перед собой.
+10133|On the inhale stretch up.|На вдохе вытянись вверх.
+10134|On the exhale lean from the hips, reaching the chest to the thighs, and hold.|На выдохе наклонись от таза, тянясь грудью к бёдрам, и подержи.
+10135|Rounding the back and pulling the head to the knees.|Округление спины и тяга головой к коленям.
+10136|Go deeper only on the exhale.|Глубже иди только на выдохе.
+10137|A joint and heart-rate warm-up. Prepares the body for load.|Разминка суставов и пульса. Готовит тело к нагрузке.
+10138|Do eight circles each way: neck, shoulders, elbows, hips, knees, feet.|Сделай по восемь кругов в каждую сторону: шея, плечи, локти, таз, колени, стопы.
+10139|A minute of marching in place.|Минута марша на месте.
+10140|Ten easy squats.|Десять лёгких приседаний.
+10141|Sharp neck movements.|Резкие движения шеей.
+10142|Skipping the warm-up.|Пропуск разминки.
+10143|A bodyweight squat. The basis of all leg exercises.|Приседания с собственным весом. Основа всех упражнений для ног.
+10144|Stand with the feet shoulder-width apart, toes slightly out.|Встань, стопы на ширине плеч, носки чуть наружу.
+10145|Push the hips back and down, arms forward for balance.|Отведи таз назад и вниз, руки вперёд для равновесия.
+10146|Lower until the thighs are parallel to the floor and stand up through the whole foot.|Опустись до параллели бёдер с полом и встань через всю стопу.
+10147|A stretch for the front of the thigh in a lunge. Useful if you sit a lot.|Растяжка передней поверхности бедра в выпаде. Полезна, если много сидишь.
+10148|From a lunge lower the back knee to the mat.|Из выпада опусти заднее колено на коврик.
+10149|Tuck the hips under and gently push them forward.|Подкрути таз под себя и мягко подай его вперёд.
+10150|Hold and change legs.|Подержи и смени ногу.
+10151|The front knee is far past the toes.|Переднее колено далеко за носком.
+10152|How to set up.|Как настроить.
+10153|Photo:|Фото:
+10154|WHAT YOU NEED|ЧТО НУЖНО
+10155|Photo and setup|Фото и настройка
+10156|Photo|Фото
+10157|How to do it|Как выполнять
+10158|Breathing.|Дыхание.
+10159|Common mistakes|Частые ошибки
+10160|Safety|Безопасность
+10161|Common mistakes and safety|Частые ошибки и безопасность
+10162|The animation shows only the direction of the movement. If the exercise is new, ask a trainer in the gym to look at your technique.|Анимация показывает только направление движения. Если упражнение новое, попроси тренера в зале посмотреть на технику.
+10163|If it hurts, stop. The exercise can be skipped or replaced.|Если больно, остановись. Упражнение можно пропустить или заменить.

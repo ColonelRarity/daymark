@@ -1,0 +1,610 @@
+10427|Lose weight and see the change|Похудеть и увидеть изменения
+10428|Build a strong body|Построить сильное тело
+10429|Gain weight with confidence|Уверенно набрать вес
+10430|Keep my shape and rhythm|Сохранить форму и ритм
+10431|Get back to a comfortable weight|Вернуться к комфортному весу
+10432|Get through the first month|Пройти первый месяц
+10433|Change body composition|Изменить состав тела
+10434|Hold on to the result|Закрепить результат
+10435|Get stronger|Стать сильнее
+10436|Build endurance|Стать выносливее
+10437|Get back to training|Вернуться к тренировкам
+10438|Move regularly|Двигаться регулярно
+10439|Walk more often|Чаще гулять
+10440|Eat regularly|Есть регулярно
+10441|Overeat less in the evening|Меньше переедать вечером
+10442|Eat fewer sweets|Есть меньше сладкого
+10443|Drink more water|Пить больше воды
+10444|See the change|Увидеть изменения
+10445|Food and well-being|Питание и самочувствие
+10446|Regular rhythm|Обычный ритм
+10447|No special mode. This is a way of eating, not a goal.|Без отдельного режима. Это способ питания, не цель.
+10448|Fewer carbs|Меньше углеводов
+10449|Dishes with a lower carb estimate. It does not mean weight loss by itself.|Блюда с более низкой оценкой углеводов. Само по себе не означает похудение.
+10450|Eating window|Окно питания
+10451|You eat during set hours, for example 12–20. The amount of food is the same.|Ешь в определённые часы, например 12–20. Количество еды то же.
+10452|Gluten|Глютен
+10453|Stove|Плита
+10454|Oven|Духовка
+10455|Microwave|Микроволновка
+10456|Blender|Блендер
+10457|Nothing — only no-cook food|Ничего — только без готовки
+10458|Pregnancy|Беременность
+10459|Breastfeeding|Грудное вскармливание
+10460|A history of an eating disorder|История расстройства пищевого поведения
+10461|A diagnosis or a medical diet|Диагноз или лечебное питание
+10462|Medication that affects weight or appetite|Лекарства, влияющие на вес или аппетит
+10463|An injury or recovery after surgery|Травма или восстановление после операции
+10464|WHAT TO CHANGE|ЧТО ИЗМЕНИТЬ
+10465|HOW I LIVE AND EAT|КАК ЖИВУ И ЕМ
+10466|WHAT MOVEMENT|КАКОЕ ДВИЖЕНИЕ
+10467|MY PLAN|МОЙ ПЛАН
+10468|4 weeks|4 недели
+10469|8 weeks|8 недель
+10470|12 weeks|12 недель
+10471|6 months|6 месяцев
+10472|What change do you want?|Какого изменения ты хочешь?
+10473|Do not pick a diet. First comes the result you are heading for. Everything below can be changed later, one item at a time.|Не выбирай диету. Сначала — результат, к которому идёшь. Всё ниже можно изменить позже по одному пункту.
+10474|To my desired weight at my own pace|К желаемому весу в моём темпе
+10475|Muscle, strength and recovery|Мышцы, сила и восстановление
+10476|Regularity and gradual progress|Регулярность и постепенный прогресс
+10477|Maintain my result|Поддерживать свой результат
+10478|Show 17 more goals|Показать ещё 17 целей
+10479|For example, run my first 5 km|Например, пробежать первые 5 км
+10480|My goal in my own words|Моя цель своими словами
+10481|ABOUT ME|ОБО МНЕ
+10482|the numbers are only needed for the guide|цифры нужны только для ориентира
+10483|My name|Моё имя
+10484|years|лет
+10485|Height|Рост
+10486|cm|см
+10487|Weight now|Вес сейчас
+10488|kg|кг
+10489|Desired weight|Желаемый вес
+10490|kg, if any|кг, если есть
+10491|SEX|ПОЛ
+10492|Female|Женский
+10493|Male|Мужской
+10494|The metabolism formula (Mifflin–St Jeor) has two constants: +5 for a male body and −161 for a female body, a difference of ≈ 166 kcal at rest. So without sex there is no personal number. Sex also decides how Daymark addresses you.|В формуле обмена (Mifflin–St Jeor) две константы: +5 для мужского тела и −161 для женского, разница ≈ 166 ккал в покое. Поэтому без пола персональной цифры нет. Ещё пол определяет, как Daymark к тебе обращается.
+10495|EVERYDAY MOVEMENT|ПОВСЕДНЕВНОЕ ДВИЖЕНИЕ
+10496|without workouts — those are counted separately|без тренировок — их посчитаем отдельно
+10497|I do not know yet|Пока не знаю
+10498|MY DEADLINE|МОЙ СРОК
+10499|optional; a deadline does not speed up the plan, it only checks that it is realistic|необязательно; срок не ускоряет план, только проверяет реалистичность
+10500|Or my own date|Или своя дата
+10501|Measurements stay on your device. You can change them later in “My plan” without going through the questions again.|Замеры остаются на твоём устройстве. Их можно изменить позже в «Моём плане», не проходя анкету снова.
+10502|never|никогда
+10503|less often|реже
+10504|How do you live and eat?|Как ты живёшь и ешь?
+10505|The way of eating is separate from the goal. Allergies and medical bans are separate from tastes: the plan rejects the first and only ranks the second.|Способ питания — отдельно от цели. Аллергии и медицинские запреты — отдельно от вкусов: первые план отбрасывает, вторые только ранжирует.
+10506|MEALS|ПРИЁМЫ ПИЩИ
+10507|4 or more|4 и больше
+10508|There are snacks between meals|Есть перекусы между приёмами
+10509|MODE|РЕЖИМ
+10510|My window, for example 12–20|Моё окно, например 12–20
+10511|ALLERGIES|АЛЛЕРГИИ
+10512|a hard rule: such dishes are rejected|жёсткое условие: такие блюда отбрасываются
+10513|Not sure|Не {уверена|уверен}
+10514|A medical ban or a medical diet (briefly)|Медицинский запрет или лечебная диета (коротко)
+10515|For example, no salt as prescribed|Например, без соли по назначению
+10516|WHAT NOT TO SUGGEST|ЧЕГО НЕ ПРЕДЛАГАТЬ
+10517|choose how long: “never” rejects, “not this week” too, “less often” only moves it lower|выбери срок: «никогда» отбрасывает, «не на этой неделе» тоже, «реже» только опускает ниже
+10518|WHAT I LIKE|ЧТО ЛЮБЛЮ
+10519|a soft rule: moves it up, forbids nothing|мягкое условие: поднимает выше, ничего не запрещает
+10520|Favourite dishes in my own words|Любимые блюда своими словами
+10521|For example, syrnyky, borscht, pasta|Например, сырники, борщ, паста
+10522|What I already have at home and what I will buy this week|Что уже есть дома и что куплю на этой неделе
+10523|optional|необязательно
+10524|ALREADY AT HOME|УЖЕ ДОМА
+10525|WILL BUY THIS WEEK|КУПЛЮ НА ЭТОЙ НЕДЕЛЕ
+10526|BUDGET|БЮДЖЕТ
+10527|Thrifty|Экономно
+10528|Medium|Средне
+10529|No limit|Не ограничиваю
+10530|TIME FOR COOKING|ВРЕМЯ НА ГОТОВКУ
+10531|up to 15 min|до 15 мин
+10532|up to 30 min|до 30 мин
+10533|up to an hour|до часа
+10534|does not matter|неважно
+10535|WHAT IS IN THE KITCHEN|ЧТО ЕСТЬ НА КУХНЕ
+10536|If there are not enough recipes for your conditions, the plan will say which soft rule to relax or suggest a shorter week. Instead of inventing dishes.|Если для твоих условий рецептов не хватит, план скажет, какое мягкое условие ослабить, или предложит более короткую неделю. Вместо того чтобы выдумывать блюда.
+10537|All right. The plan will have no workouts — only steps with no set amount. You can bring movement back any time in “My plan”.|Хорошо. В плане тренировок не будет — только шаги без нормы. Вернуть движение можно в любой момент в «Моём плане».
+10538|WHAT I LIKE|ЧТО НРАВИТСЯ
+10539|WHAT I DO NOT WANT|ЧЕГО НЕ ХОЧУ
+10540|GYM EXPERIENCE|ОПЫТ В ЗАЛЕ
+10541|None|Не было
+10542|A little|Немного
+10543|Regular|Регулярно
+10544|EQUIPMENT I HAVE|ЧТО ЕСТЬ ИЗ ОБОРУДОВАНИЯ
+10545|programmes use only what you have|программы только на том, что есть
+10546|DAYS PER WEEK|ДНЕЙ В НЕДЕЛЮ
+10547|DURATION|ДЛИТЕЛЬНОСТЬ
+10548|CONVENIENT DAYS|УДОБНЫЕ ДНИ
+10549|optional; otherwise we spread them with rest in between|необязательно; иначе разложим с отдыхом между
+10550|INTENSITY|ИНТЕНСИВНОСТЬ
+10551|Gentle|Мягко
+10552|Moderate|Умеренно
+10553|Dense|Плотно
+10554|LIMITS AND INJURIES|ОГРАНИЧЕНИЯ И ТРАВМЫ
+10555|the plan rejects exercises for these areas|упражнения на эти зоны план отбрасывает
+10556|Anything else to take into account|Другое, что нужно учесть
+10557|Briefly, in your own words|Коротко, своими словами
+10558|Mark only what applies. For the male sex we do not ask about pregnancy and breastfeeding. A diagnosis, medication and an injury mean no automatic deficit and no assigned workouts. Movement in these cases is only what your doctor has already allowed.|Отметь только то, что есть. Для мужского пола о беременности и грудном вскармливании не спрашиваем. Диагноз, лекарства и травма — без автоматического дефицита и без назначенных тренировок. Движение в этих случаях только то, которое уже разрешил врач.
+10559|Mark only what applies. Pregnancy, breastfeeding and a history of an eating disorder mean no personal calorie number. A diagnosis, medication and an injury mean no automatic deficit and no assigned workouts. Movement in these cases is only what your doctor has already allowed.|Отметь только то, что есть. Беременность, грудное вскармливание и опыт расстройства пищевого поведения — без персональной цифры калорий. Диагноз, лекарства и травма — без автоматического дефицита и без назначенных тренировок. Движение в этих случаях только то, которое уже разрешил врач.
+10560|The health questions are skipped. The plan does not take them into account.|Вопросы о здоровье пропущены. План их не учитывает.
+10561|Bring the questions back|Вернуть вопросы
+10562|Private: do not show these answers on the home screen or in plan descriptions|Приватно: не показывать эти ответы на главной и в описаниях плана
+10563|Skip these questions|Пропустить эти вопросы
+10564|Health|Здоровье
+10565|a minimum of questions, private|минимум вопросов, приватно
+10566|The answers stay on the device. This is not a diagnosis or a medical prescription.|Ответы остаются на устройстве. Это не диагностика и не медицинское назначение.
+10567|set|указал
+10568|set|указала
+10569|What movement suits you?|Какое движение тебе подходит?
+10570|Everyday movement you have already|Повседневное движение ты уже
+10571|. Here are workouts: they are added to their own day, not spread over the week.|. Здесь — тренировки: они добавляются в свой день, а не размазываются по неделе.
+10572|DO I WANT TO TRAIN?|ХОЧУ ТРЕНИРОВАТЬСЯ?
+10573|Yes|Да
+10574|Only light movement|Только лёгкое движение
+10575|No|Нет
+10576|Next: how I live and eat ↗|Дальше: как живу и ем ↗
+10577|Next: what movement ↗|Дальше: какое движение ↗
+10578|Show my plan ↗|Показать мой план ↗
+10579|Start my plan ↗|Начать мой план ↗
+10580|Continue later — the answers are saved|Продолжить позже — ответы сохранены
+10581|The answers are saved. You can continue from the home screen.|Ответы сохранены. Продолжить можно с главной.
+10582|new start|новый старт
+10583|The plan is saved: about|План сохранён: около
+10584|kcal a day and a week of dishes.|ккал в день и неделя блюд.
+10585|The plan is saved. The menu shows portions without a set amount.|План сохранён. Меню показывает порции без нормы.
+10586|Choose female or male to go on.|Выбери женский или мужской пол, чтобы идти дальше.
+10587|The goal date must be in the future.|Дата цели должна быть впереди.
+10588|The rule is relaxed. The plan is rebuilt.|Условие ослаблено. План собран заново.
+10589|Hi.|Привет.
+10590|Regular meals with no automatic deficit. It is better to agree the calorie guide with a specialist.|Регулярные приёмы пищи без автоматического дефицита. Ориентир калорий лучше согласовать со специалистом.
+10591|No personal calorie number for now. The menu shows portions, not a set amount.|Пока без персональной калорийности. Меню показывает порции, а не норму.
+10592|Protein and vegetables in every meal, a familiar side dish. Sweets are fine, just not instead of lunch.|В каждом приёме белок и овощи, гарнир знакомый. Сладкое можно, просто не вместо обеда.
+10593|Do not skip protein. If by the evening the calories are below the guide, add a snack.|Не пропускай белок. Если к вечеру калорий меньше ориентира, добавь перекус.
+10594|Usual meals around the guide. Nothing is forbidden, we look at the day as a whole.|Привычные приёмы пищи вокруг ориентира. Ничего не запрещено, смотрим на день целиком.
+10595|Protein about|Белка около
+10596|g (|г (
+10597|g/kg). That makes about|г/кг). На приём выходит около
+10598|We do not assign workouts automatically. Movement is only what you are already allowed.|Тренировки автоматически не назначаем. Движение — только то, которое тебе уже разрешено.
+10599|We do not set separate workouts. Steps can be added whenever it suits you.|Отдельные тренировки не ставим. Шаги можно добавлять, когда удобно.
+10600|per week:|в неделю:
+10601|and others|и другие
+10602|Steps per day about|Шагов в день около
+10603|The app does not calculate a weight pace.|Темп веса приложение не считает.
+10604|Planned pace about|Плановый темп около
+10605|kg per week|кг в неделю
+10606|. At this pace it would take about|. При таком темпе вышло бы около
+10607|weeks — this is not a promise of a weight by a date|нед. — это не обещание веса к дате
+10608|A small plus to maintenance|Небольшой плюс к поддержанию
+10609|· about|· около
+10610|We do not chase the weight. The guide holds an ordinary day.|Вес не гоним. Ориентир держит обычный день.
+10611|Add|Добавь
+10612|— and a daily number will appear.|— и появится цифра на день.
+10613|There is no personal number:|Персональной цифры нет:
+10614|. You can keep the diary as it is.|. Дневник можно вести как есть.
+10615|Without age, height, weight and sex the formula cannot count metabolism. Workouts and the diary already work.|Без возраста, роста, веса и пола формула не считает обмен. Тренировки и дневник уже работают.
+10616|A workout is added only on its own day: ≈|Тренировка добавляется только в свой день: ≈
+10617|kcal per session.|ккал за занятие.
+10618|Maintenance ≈|Поддержание ≈
+10619|· minus|· минус
+10620|· plus|· плюс
+10621|This is maintenance, calories are not changed|Это поддержание, без изменения калорий
+10622|· the number is set by hand|· цифра задана вручную
+10623|high confidence|уверенность высокая
+10624|medium confidence|уверенность средняя
+10625|low confidence|уверенность низкая
+10626|GUIDE FOR THE DAY|ОРИЕНТИР НА ДЕНЬ
+10627|· range|· коридор
+10628|The guide is not calculated:|Ориентир не посчитан:
+10629|The guide is not calculated|Ориентир не посчитан
+10630|Pace|Темп
+10631|Where does the number come from? ↗|Откуда цифра? ↗
+10632|male formula, +5|мужская формула, +5
+10633|female formula, −161|женская формула, −161
+10634|kcal. Everyday movement ×|ккал. Повседневное движение ×
+10635|→ maintenance|→ поддержание
+10636|loss|снижение
+10637|gain|набор
+10638|we do not go below.|не опускаем.
+10639|P =|Б =
+10640|g/kg, F =|г/кг, Ж =
+10641|g/kg, C is the rest. This is an example split, not a prescription.|г/кг, У — остальное. Это пример распределения, не предписание.
+10642|Assumptions:|Допущения:
+10643|Note:|Внимание:
+10644|Guide|Ориентир
+10645|first calculation|первый расчёт
+10646|recalculation|пересчёт
+10647|The watch is already included in an ordinary day|Часы уже учтены в обычном дне
+10648|Active kcal from the watch are above an ordinary day|Активные ккал с часов выше обычного дня
+10649|of activity|активности
+10650|From the workout in the diary (|По тренировке в дневнике (
+10651|). An estimate by type and time, not a watch reading|). Оценка по типу и времени, не измерение часов
+10652|More steps than planned. We add carefully — this is not a watch|Шагов больше, чем в плане. Добавляем осторожно — это не часы
+10653|The plan has a workout on this day (|На этот день в плане есть тренировка (
+10654|). The food already accounts for it|). Еда уже её учитывает
+10655|Every|Раз в
+10656|days Daymark will remind you to weigh in. A new weight updates the same guide.|дн. Daymark напомнит взвеситься. Новый вес обновляет тот же ориентир.
+10657|The weigh-in reminder is off. You can weigh in any time — the guide will update from the new number.|Напоминание о весе выключено. Взвеситься можно в любой момент — ориентир обновится от новой цифры.
+10658|Last weigh-in|Последнее взвешивание
+10659|kg.|кг.
+10660|Next in|Следующее через
+10661|days|дн.
+10662|You can weigh in again.|Можно взвеситься снова.
+10663|MY PROGRESS / WEIGHT|МОЙ ПРОГРЕСС / ВЕС
+10664|Weight this week|Вес на этой неделе
+10665|Weigh in in the morning, in similar conditions. After that the plan and the menu are recalculated.|Взвешивайся утром, в похожих условиях. После этого план и меню пересчитаются.
+10666|Save weight|Сохранить вес
+10667|Weight|Вес
+10668|kg is recorded.|кг записан.
+10669|No change since last time.|С прошлого раза без изменений.
+10670|Since last time|С прошлого раза
+10671|To the desired weight|До желаемого веса
+10672|new weight|новый вес
+10673|The guide is now|Ориентир теперь
+10674|The guide stays|Ориентир остаётся
+10675|You set this number yourself. The rest of the plan stayed fitted to the goal.|Эту цифру ты {задала сама|задал сам}. Остальной план остался под цель.
+10676|FOR YOUR DAY|ПОД ТВОЙ ДЕНЬ
+10677|kcal · about|ккал · около
+10678|per meal|на приём
+10679|Ideas without a fixed number|Идеи без жёсткой цифры
+10680|· plan|· план
+10681|FOOD OF THIS DAY|ЕДА ЭТОГО ДНЯ
+10682|Not calculated|Не посчитано
+10683|My plan ↗|Мой план ↗
+10684|ONCE A WEEK|РАЗ В НЕДЕЛЮ
+10685|Time to weigh in|Пора взвеситься
+10686|Weigh in in the morning. The plan and the menu will be recalculated.|Взвесься утром. План и меню пересчитаются.
+10687|Enter weight|Внести вес
+10688|Plates for the goal|Тарелки под цель
+10689|For your rhythm|Под твой ритм
+10690|Ideas for|Идеи под
+10691|Ideas for your goal|Идеи под твою цель
+10692|fits your meal|под твой приём
+10693|lighter than a meal|легче приёма
+10694|heavier than a meal|плотнее приёма
+10695|portions ·|порц. ·
+10696|Enter a weight from 35 to 250 kg.|Укажи вес от 35 до 250 кг.
+10699|About me|Обо мне
+10700|Deadline|Срок
+10701|Everyday movement|Повседневное движение
+10702|Meals|Приёмы пищи
+10703|Mode|Режим
+10704|Time for cooking|Время на готовку
+10705|Budget|Бюджет
+10706|What not to suggest|Чего не предлагать
+10707|Allergies|Аллергии
+10708|What I like|Что люблю
+10709|Do I want to train?|Хочу тренироваться?
+10710|Duration|Длительность
+10711|Equipment|Оборудование
+10712|Formats|Форматы
+10713|Convenient days|Удобные дни
+10714|Intensity|Интенсивность
+10715|Limits|Ограничения
+10716|Recipe ↗|Рецепт ↗
+10717|Swap ↻|Заменить ↻
+10718|✓ In the diary|✓ В дневнике
+10719|Log in the diary +|Записать в дневник +
+10720|portions · protein|порц. · белки
+10721|g · fat|г · жиры
+10722|g · carbs|г · углеводы
+10723|in the gym|в зале
+10724|Collapse|Свернуть
+10725|Bring back what the plan suggested|Вернуть то, что предлагал план
+10726|What to put on|Что поставить на
+10727|Sunday|воскресенье
+10728|Wednesday|среду
+10729|Friday|пятницу
+10730|Saturday|субботу
+10731|? Only what fits your place, equipment and limits is shown here.|? Здесь только то, что подходит под твоё место, инвентарь и ограничения.
+10732|There are no other programmes for these conditions.|Других программ под эти условия нет.
+10733|The session is swapped.|Занятие заменено.
+10734|The session from the plan is back.|Возвращено занятие из плана.
+10735|: only|: только
+10736|dish|блюдо
+10737|dishes|блюда
+10738|for your conditions.|под твои условия.
+10739|What to relax:|Что ослабить:
+10740|There are no soft rules to relax — the plan is shorter.|Мягких условий для ослабления нет — план короче.
+10741|No programme fits the equipment and formats.|Ни одна программа не подошла под оборудование и форматы.
+10742|. Change one condition below.|. Измени одно условие ниже.
+10743|Too few recipes|Рецептов мало
+10744|Hard rules (allergies, “never”, equipment) are not relaxed. Below are only the soft ones.|Жёсткие условия (аллергии, «никогда», оборудование) не ослабляем. Ниже — только мягкие.
+10745|PLAN FOR THE WEEK ·|ПЛАН НА НЕДЕЛЮ ·
+10746|, your plan is ready.|, твой план готов.
+10747|Your plan is ready.|Твой план готов.
+10748|See if everything suits you. Any dish or workout can be swapped.|Посмотри, всё ли подходит. Любое блюдо или тренировку можно заменить.
+10749|Other|Другое
+10750|Shopping list ·|Список покупок ·
+10751|From the plan’s ingredients. What is already eaten in the diary does not change this list.|Из ингредиентов плана. Уже съеденное в дневнике этот список не меняет.
+10752|Settings|Настройки
+10753|· from|· от
+10754|to|до
+10755|How it is calculated|Как это посчитано
+10756|Total|Всего
+10757|kcal · P|ккал · Б
+10758|· F|· Ж
+10759|· C|· У
+10760|A workout day, so|День с тренировкой, поэтому на
+10761|kcal more.|ккал больше.
+10762|Food today|Еда сегодня
+10763|Movement today|Движение сегодня
+10764|No workout today.|Сегодня без тренировки.
+10765|Next:|Следующая:
+10766|Take a walk if you feel like it: the guide is|Пройдись, если есть настроение: ориентир
+10767|steps.|шагов.
+10768|Only what you enter after eating or training goes into the diary.|В дневник попадает только то, что ты вносишь после еды или тренировки.
+10769|The menu for this week is not built.|Меню на эту неделю не собрано.
+10770|· today|· сегодня
+10771|A dot under a day means a workout.|Точка под днём означает тренировку.
+10772|Dishes repeated during the week:|Блюд, которые повторяются за неделю:
+10773|Rest:|Отдых:
+10774|Daily guide|Ежедневный ориентир
+10775|There are no workouts in the plan.|Тренировок в плане нет.
+10776|Guide for the day:|Ориентир на день:
+10777|Why the plan is like this|Почему план именно такой
+10778|If something hurts, you feel dizzy or suddenly unwell, stop. You can always replace a workout with a walk.|Если болит, кружится голова или резко стало плохо, остановись. Заменить тренировку прогулкой можно всегда.
+10779|Go through the questions again|Пройти анкету заново
+10780|Taken into account from health:|Учтено по здоровью:
+10781|The health answers are taken into account. We do not show them here, as you asked.|Ответы о здоровье учтены. Здесь их не показываем, как ты и {просила|просил}.
+10782|The menu is built by “My plan” from your answers.|Меню собрано «Моим планом» из твоих ответов.
+10783|Week from|Неделя от
+10784|· swapped:|· заменено:
+10785|plan update|обновление плана
+10786|Plan started on|План начат
+10787|There is no plan yet.|Плана ещё нет.
+10788|A few questions and you will have a calorie guide, a menu for the week and workouts for your conditions.|Несколько вопросов, и у тебя будет ориентир калорий, меню на неделю и тренировки под твои условия.
+10789|Continue the questions ↗|Продолжить анкету ↗
+10790|Make my plan ↗|Составить мой план ↗
+10791|This week is over.|Эта неделя закончилась.
+10792|Build the menu and workouts for the next one? The old week stays in the history.|Собрать меню и тренировки на следующую? Старая неделя останется в истории.
+10793|Build the next week ↗|Собрать следующую неделю ↗
+10794|, and the menu is built for|, а меню собрано под
+10795|. You can leave it as it is or recalculate the portions.|. Можно оставить как есть или пересчитать порции.
+10796|Recalculate the menu ↗|Пересчитать меню ↗
+10797|no goal|без цели
+10798|no deadline|без срока
+10799|meal|приём
+10800|meals|приёма
+10801|and snacks|и перекусы
+10802|thrifty|экономно
+10803|medium|средне
+10804|no limit|не ограничиваю
+10805|product|продукт
+10806|products|продукта
+10807|products|продуктов
+10808|nothing|ничего
+10809|not sure|не {уверена|уверен}
+10810|none|нет
+10811|yes|да
+10812|only light movement|только лёгкое движение
+10813|no|нет
+10814|any|любые
+10815|gentle|мягко
+10816|moderate|умеренно
+10817|dense|плотно
+10818|Choose what to change. First we show how the plan will change, and only then ask whether to save.|Выбери, что изменить. Сначала покажем, как изменится план, и только потом спросим, сохранять ли.
+10819|Weight now, kg|Вес сейчас, кг
+10820|Desired weight, kg (empty means no weight goal)|Желаемый вес, кг (пусто — без цели по весу)
+10821|Date (only checks that it is realistic)|Дата (только проверяет реалистичность)
+10822|LIKE|НРАВИТСЯ
+10823|DO NOT WANT|НЕ ХОЧУ
+10824|Show what will change|Показать, что изменится
+10825|Cancel|Отмена
+10826|Guide:|Ориентир:
+10827|The guide does not change:|Ориентир не меняется:
+10828|no number|без цифры
+10829|Dishes that will change:|Блюд изменится:
+10830|· days in the plan:|· дней в плане:
+10831|Movement stays the same.|Движение остаётся тем же.
+10832|no workouts|без тренировок
+10833|Note: with the new conditions there are too few recipes for|Внимание: под новые условия рецептов мало для
+10834|What will change|Что изменится
+10835|Update the plan and the week|Обновить план и неделю
+10836|Only the guide, keep the week|Только ориентир, неделю оставить
+10837|The current week will go to the history — it can be brought back.|Текущая неделя уйдёт в историю — её можно вернуть.
+10838|Few food entries:|Записей еды мало:
+10839|days.|дней.
+10840|days with at least one diary entry|дни хотя бы с одной записью в дневнике
+10841|A missing entry does not mean you did not eat. We do not touch the guide or the menu. If it suits you, log at least one meal a day.|Отсутствие записи не значит, что ты не {ела|ел}. Ориентир и меню не трогаем. Если удобно — записывай хотя бы один приём в день.
+10842|OK|Хорошо
+10843|of the planned sessions are in the diary:|запланированных занятий в дневнике есть
+10844|workouts in the diary on plan days|тренировки в дневнике в дни плана
+10845|Reduce to|Уменьшить до
+10846|The plan must be doable, not perfect. Fewer sessions that happen are better than more on paper. You can bring them back any time.|План должен быть выполнимым, а не идеальным. Меньше занятий, которые происходят, лучше, чем больше на бумаге. Вернуть можно в любой момент.
+10847|Leave as it is|Оставить как есть
+10848|On days with full entries it came to ≈|В дни с полными записями выходило ≈
+10849|kcal with a guide of|ккал при ориентире
+10850|days with full entries in|дн. с полной записью за
+10851|We cut nothing after overeating. It is worth checking whether there is enough protein and whether daytime portions are too small — the evening often makes up for the day.|После переедания ничего не урезаем. Стоит проверить, хватает ли белка и не малы ли порции днём — часто вечер добирает за день.
+10852|Got it|Понятно
+10853|kcal — noticeably below the guide|ккал — заметно меньше ориентира
+10854|days with full entries|дн. с полной записью
+10855|We do not go lower. If you feel hungry or tired, add a snack from the list; if all is well, just check that everything is logged.|Ниже не опускаем. Если чувствуешь голод или усталость, добавь перекус из списка; если всё хорошо — просто проверь, всё ли записано.
+10856|In|За
+10857|days the weight has not gone down (|дней вес не уменьшился (
+10858|kg) with full entries.|кг) при полных записях.
+10859|weigh-ins and|взвешивания и
+10860|full days|полных дней
+10861|Minus 100 kcal from the guide|Минус 100 ккал к ориентиру
+10862|A small step, not a cut: −100 kcal, not below|Маленький шаг, не урезание: −100 ккал, не ниже
+10863|. If nothing changes in two weeks, we go back to a conversation, not to numbers.|. Если через две недели без изменений — вернёмся к разговору, а не к цифрам.
+10864|Keep the guide|Оставить ориентир
+10865|days the weight has not gone up (|дней вес не вырос (
+10866|kg).|кг).
+10867|Plus 100 kcal to the guide|Плюс 100 ккал к ориентиру
+10868|A small plus to the guide — and we check again in two weeks.|Небольшой плюс к ориентиру — и проверим через две недели.
+10869|The week went evenly:|Неделя прошла ровно:
+10870|days with entries|дн. с записями
+10871|, sessions|, занятий
+10872|diary and plan for|дневник и план за
+10873|We suggest no changes. If you want, change one condition above.|Ничего менять не предлагаем. Если хочешь — измени одно условие выше.
+10874|Good|Хорошо
+10875|Weekly look|Недельный взгляд
+10876|What we noticed:|Что заметили:
+10877|Based on:|На каких данных:
+10878|The rule is simple and is written to the history together with the decision. Changes only with your consent; undo is in the history.|Правило простое и записано в историю вместе с решением. Изменения только с согласия; откат — в истории.
+10879|weekly look: fewer sessions|недельный взгляд: меньше занятий
+10880|Weekly look: sessions|Недельный взгляд: занятий
+10881|weekly look|недельный взгляд
+10882|Weekly look:|Недельный взгляд:
+10883|Weekly look: no changes (|Недельный взгляд: без изменений (
+10884|Applied. You can undo it in the history.|Применено. Вернуть можно в истории.
+10885|We leave it as it is.|Оставляем как есть.
+10886|Weigh in now ↗|Взвеситься сейчас ↗
+10887|WEIGH-IN REMINDER|НАПОМИНАТЬ О ВЗВЕШИВАНИИ
+10888|No need|Не нужно
+10889|Once a week|Раз в неделю
+10890|Once every two weeks|Раз в две недели
+10891|At what time|Во сколько
+10892|no weigh-ins yet|ещё не взвешивались
+10893|Change history|История изменений
+10894|Bring back|Вернуть
+10895|restored from the history|возврат из истории
+10896|Brought back the week from|Возвращена неделя от
+10897|restore|возврат
+10898|The guide is brought back.|Ориентир возвращён.
+10899|There are no other dishes for this meal under your conditions. Relax one soft rule.|Под твои условия других блюд для этого приёма нет. Ослабь одно мягкое условие.
+10900|The dish is swapped. The shopping list will update.|Блюдо заменено. Список покупок обновится.
+10901|THE QUESTIONS ARE NOT FINISHED|АНКЕТА НЕ ЗАВЕРШЕНА
+10902|The answers are saved — the plan is waiting.|Ответы сохранены — план ждёт.
+10903|Continue ↗|Продолжить ↗
+10904|IN THE PLAN TODAY|СЕГОДНЯ В ПЛАНЕ
+10905|IN THE PLAN FOR|В ПЛАНЕ НА
+10906|No workout — a rest day|Без тренировки — день отдыха
+10907|changed:|изменено:
+10908|The guide is updated, the week stays.|Ориентир обновлён, неделя осталась.
+10909|The plan is updated. The previous week is in the history.|План обновлён. Предыдущая неделя — в истории.
+10910|new week|новая неделя
+10911|new guide number|новая цифра ориентира
+10912|A new week is built. The previous one is in the history.|Новая неделя собрана. Предыдущая — в истории.
+10913|relaxed:|ослаблено:
+10914|The rule is relaxed. The menu is rebuilt.|Условие ослаблено. Меню собрано заново.
+10915|Already from your plan|Уже из твоего плана
+10916|Energy guide|Ориентир энергии
+10917|Why so|Почему так
+10918|Movement for the week|Движение на неделю
+10919|Change one condition|Изменить одно условие
+10920|History|История
+10921|rest from workouts|отдых от тренировок
+10922|Off|Выключено
+10923|Every 7 days|Раз в 7 дней
+10924|Every 14 days|Раз в 14 дней
+11204|To a comfortable weight at my own pace|К комфортному весу в своём темпе
+11205|Strength, muscle and recovery|Сила, мышцы и восстановление
+11206|Regularly and without hurry|Регулярно и без спешки
+11207|Rhythm, energy and well-being|Ритм, энергия и самочувствие
+11208|Hi. I am Daymark.|Привет. Я Daymark.
+11209|I will help you move towards your goal in small steps: no strict diets, no rush and no reproach.|Помогу двигаться к твоей цели маленькими шагами: без жёстких диет, без спешки и без упрёков.
+11210|A minute to get acquainted|Минута на знакомство
+11211|A few simple questions, one per screen.|Несколько простых вопросов, по одному на экран.
+11212|Your data stays on the phone|Данные остаются на телефоне
+11213|No email and no password. The profile is kept in the app on this device.|Без почты и пароля. Профиль хранится в приложении на этом устройстве.
+11214|Everything can be changed later|Всё можно изменить потом
+11215|No answer is final.|Ни один ответ не окончательный.
+11216|Your name or what your friends call you. Only you see it.|Имя или как тебя называют друзья. Его видишь только ты.
+11217|, how|, как
+11218|How|Как
+11219|should I address you?|мне к тебе обращаться?
+11220|So that the tips sound natural.|Чтобы подсказки звучали естественно.
+11221|As a woman|В женском роде
+11222|“Well done, you made it” (feminine form)|«Ты молодец, ты справилась»
+11223|As a man|В мужском роде
+11224|“Well done, you made it” (masculine form)|«Ты молодец, ты справился»
+11225|Why else is this needed?|Зачем это ещё нужно?
+11226|The formula Daymark uses to count energy at rest differs a little for a female and a male body, by about 166 kcal a day. Without it your personal calorie number would be inaccurate. The answer stays on the phone.|Формула, по которой Daymark считает энергию в покое, немного отличается для женского и мужского тела, примерно на 166 ккал в день. Без этого персональная цифра калорий была бы неточной. Ответ остаётся на телефоне.
+11227|What do you want most right now?|Чего тебе сейчас хочется больше всего?
+11228|Choose one. You can change the goal any time.|Выбери одно. Цель можно изменить в любой момент.
+11229|Another goal|Другая цель
+11230|Or in my own words|Или своими словами
+11231|A few numbers for the guide|Немного цифр для ориентира
+11232|With them the plan will calculate your daily guide. If you do not feel like it now, skip: Daymark works without them too.|С ними план посчитает твою норму. Если сейчас не хочется, пропусти: Daymark будет работать и без них.
+11233|🔒 Only you see the numbers. They are kept on this phone.|🔒 Цифры видишь только ты. Они хранятся на этом телефоне.
+11234|Your guide to start with: about|Твой ориентир на старте: около
+11235|a day and a week of dishes to match it.|в день и неделя блюд под него.
+11236|We will start with a diary and no calorie number. Add your age, height and weight in “My plan”, and the number will appear.|Начнём с дневника без нормы калорий. Добавишь возраст, рост и вес в «Моём плане», и цифра появится.
+11237|Nice to meet you,|Рады знакомству,
+11238|Nice to meet you!|Рады знакомству!
+11239|You will tell about food and movement later|О еде и движении расскажешь потом
+11240|There will be a card on the home screen. When you have a minute, the plan will become more precise.|На главной будет карточка. Когда найдётся минутка, план станет точнее.
+11241|Everything is saved on the phone|Всё сохранено на телефоне
+11242|The profile and the diary live in the app. You can make a copy in “My space”.|Профиль и дневник живут в приложении. Копию можно сделать в «Моём пространстве».
+11243|Let’s start|Начнём
+11244|Next|Дальше
+11245|Next without a name|Дальше без имени
+11246|I am ready|Я готова
+11247|I am ready|Я готов
+11248|Skip for now|Пока пропустить
+11249|GETTING ACQUAINTED|ЗНАКОМСТВО
+11250|Choose how to address you.|Выбери, как к тебе обращаться.
+11251|Done,|Готово,
+11252|. Let’s start with today.|. Начнём с сегодня.
+11253|Done. Let’s start with today.|Готово. Начнём с сегодня.
+11254|All right, I will remind you in a few days.|Хорошо, напомню через несколько дней.
+11255|One food entry|Одна запись еды
+11256|Look at your plan first. You can fill in the data later.|Сначала посмотри свой план. Параметры можно дописать позже.
+11257|The previous copy of the data could not be read. It is kept separately — you can download it as a file in “My space”.|Предыдущую копию данных не удалось прочитать. Она сохранена отдельно — в «Моём пространстве» её можно скачать файлом.
+11258|The main data file was damaged. The last intact copy is restored.|Основной файл данных был повреждён. Восстановлена последняя целая копия.
+11474|My account|Мой аккаунт
+11475|The diary is kept on this phone. Daymark does not take a copy for itself. Sign-in with Apple and Google does not work in this version yet.|Дневник хранится на этом телефоне. Daymark не забирает копию себе. Вход через Apple и Google в этой версии ещё не работает.
+11476|Sign in with Google|Войти через Google
+11477|Sign out|Выйти
+11478|Entries are saved on the phone right away. A copy can be downloaded as a file and restored from it.|Записи сохраняются на телефоне сразу. Копию можно скачать файлом и восстановить из него.
+11479|Sign-in works in the app on iPhone.|Вход работает в приложении на iPhone.
+11480|Could not reach the account.|Не удалось связаться с аккаунтом.
+11481|Signed in with Apple. The copy is in your iCloud if it is turned on.|Вход через Apple выполнен. Копия — в твоём iCloud, если он включён.
+11482|Signed in with Google. The copy is on your Drive.|Вход через Google выполнен. Копия — на твоём Диске.
+11483|Sign-in with Google does not work in this version yet. Entries stay on the phone.|Вход через Google в этой версии ещё не работает. Записи остаются на телефоне.
+11484|Sign-in cancelled. The data on the phone is still there.|Вход отменён. Данные на телефоне остались.
+11485|Could not sign in. The entries on the phone are in place.|Не удалось войти. Записи на телефоне на месте.
+11486|Account:|Аккаунт:
+11487|. The data stays yours.|. Данные остаются твоими.
+11488|Signed out. The diary on the phone is not erased.|Выход из аккаунта выполнен. Дневник на телефоне не стёрт.
+11489|You are signed in as|Ты в аккаунте
+11490|. The cloud copy belongs to you, not to Daymark.|. Облачная копия принадлежит тебе, не Daymark.
+12263|Hiking|Поход
+12264|Swimming|Плавание
+12265|Strength training|Силовая тренировка
+12266|Interval training|Интервальная тренировка
+12267|Yoga|Йога
+12268|Pilates|Пилатес
+12269|Elliptical|Эллипсоид
+12270|Rowing|Гребля
+12271|Stairs|Лестница
+12272|Core training|Тренировка корпуса
+12273|Stretching|Растяжка
+12274|From Apple Health|Из Apple Health
+12275|active calories|активные калории
+12276|sleep|сон
+12277|Updated from Apple Health:|Из Apple Health обновлено:
+12278|No new data in Apple Health.|Новых данных в Apple Health нет.
+12279|Could not read Apple Health. Try again.|Не удалось прочитать Apple Health. Попробуй ещё раз.
+12280|Works in the app on iPhone|Работает в приложении на iPhone
+12281|Not connected|Не подключено
+12282|Connected · updated|Подключено · обновлено
+12283|Connected|Подключено
+12284|Checking whether Apple Health is available…|Проверяем, доступен ли Apple Health…
+12285|Apple Health works in the Daymark app on iPhone. In the browser you can enter weight, steps and workouts by hand.|Apple Health работает в приложении Daymark на iPhone. В браузере вес, шаги и тренировки можно внести вручную.
+12286|Enter steps and active calories by hand|Внести шаги и активные калории вручную
+12287|Daymark will take weight, steps, active calories, workouts and sleep from Apple Health so you do not enter them twice. Everything stays on this iPhone.|Daymark будет брать из Apple Health вес, шаги, активные калории, тренировки и сон, чтобы не вносить их дважды. Всё остаётся на этом iPhone.
+12288|Connect Apple Health|Подключить Apple Health
+12289|iPhone will show a list of data. You can allow only a part.|iPhone покажет список данных. Можно разрешить только часть.
+12290|Connected.|Подключено.
+12291|Last update:|Последнее обновление:
+12292|The data updates by itself when you open the app.|Данные обновляются сами, когда открываешь приложение.
+12293|Update now|Обновить сейчас
+12294|Turn off|Выключить
+12295|Apple Health does not overwrite what you entered by hand. To change which data Daymark sees: iPhone Settings → Health → Data Access & Devices → Daymark.|Внесённое вручную Apple Health не перезаписывает. Чтобы изменить, какие данные видит Daymark: Настройки iPhone → Здоровье → Доступ к данным и устройства → Daymark.
+12296|DEVICES / APPLE HEALTH|УСТРОЙСТВА / APPLE HEALTH
+12297|Access to Apple Health was not granted.|Доступ к Apple Health не предоставлен.
+12298|Could not open Apple Health.|Не удалось открыть Apple Health.
+12299|Apple Health is turned off. Entries already saved stay.|Apple Health выключен. Уже сохранённые записи остались.
+12300|LET’S MAKE THE PLAN MORE PRECISE|СДЕЛАЕМ ПЛАН ТОЧНЕЕ
+12301|Tell how you eat and move|Расскажи, как ты ешь и двигаешься
+12302|Two or three minutes: favourite dishes, allergies, time for workouts.|Две-три минуты: любимые блюда, аллергии, время на тренировки.
+12303|Tell ↗|Рассказать ↗
+12304|Later|Позже

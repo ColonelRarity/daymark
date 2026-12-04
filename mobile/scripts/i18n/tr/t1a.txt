@@ -1,0 +1,553 @@
+612|Walking and hiking|Ходьба и походы
+613|Running|Бег
+614|Home and gym|Дом и зал
+615|Yoga and mobility|Йога и мобильность
+616|Cycling|Велосипед
+617|Dancing|Танцы
+618|Games and sport|Игры и спорт
+619|Everyday movement|Бытовое движение
+620|Winter activities|Зимние активности
+621|Slow walk, up to 3.2 km/h|Медленная прогулка, до 3,2 км/ч
+622|Moderate walking, 4.5–5.5 km/h|Ходьба умеренная, 4,5–5,5 км/ч
+623|Brisk walking, 5.6–6.3 km/h|Быстрая ходьба, 5,6–6,3 км/ч
+624|Very brisk walking, 6.4–7.1 km/h|Очень быстрая ходьба, 6,4–7,1 км/ч
+625|Walking the dog|Прогулка с собакой
+626|Walking with a pram, 4–5 km/h|Прогулка с коляской, 4–5 км/ч
+627|Climbing stairs, usual pace|Подъём по лестнице, обычный темп
+628|Hiking without a backpack, usual pace|Поход без рюкзака, обычный темп
+629|Hiking with a backpack|Поход с рюкзаком
+630|Running with walking, short runs|Бег с ходьбой, короткие отрезки бега
+631|Easy running at my own pace|Лёгкий бег в своём темпе
+632|Running in place|Бег на месте
+633|Running, 6.4–6.8 km/h|Бег, 6,4–6,8 км/ч
+634|Running, 8–8.4 km/h|Бег, 8–8,4 км/ч
+635|Running, 9.7–10.1 km/h|Бег, 9,7–10,1 км/ч
+636|Running, 11.3 km/h|Бег, 11,3 км/ч
+637|Cross-country running|Бег по пересечённой местности
+638|Home workout, regular|Домашняя тренировка, обычная
+639|Video workout, light|Видеотренировка, лёгкая
+640|Video workout, moderate|Видеотренировка, умеренная
+641|Video workout, intense|Видеотренировка, интенсивная
+642|Abs and plank, light effort|Пресс и планка, лёгкое усилие
+643|Bodyweight exercises, moderate effort|Упражнения с весом тела, умеренное усилие
+644|Bodyweight exercises, intense|Упражнения с весом тела, интенсивные
+645|Strength, a few exercises of 8–15 reps|Силовая, несколько упражнений по 8–15 повторов
+646|Intense strength, free weights / machines|Силовая интенсивная, свободные веса / тренажёры
+647|Squats and deadlifts with weight|Приседания и становая тяга с весом
+648|Circuit training, moderate|Круговая тренировка, умеренная
+649|Kettlebell circuit, intense|Круговая с гирями, интенсивная
+650|Interval training, moderate|Интервальная тренировка, умеренная
+651|Tabata / interval, intense|Табата / интервальная, интенсивная
+652|Elliptical trainer, moderate|Эллиптический тренажёр, умеренно
+653|Stair climber|Лестничный тренажёр
+654|Rowing machine, up to 100 W|Гребной тренажёр, до 100 Вт
+655|Jump rope, regular workout|Скакалка, обычная тренировка
+656|Gentle stretching|Мягкая растяжка
+657|Mat Pilates, classic|Пилатес на коврике, классический
+658|Pilates, general|Пилатес, общий
+659|Hatha yoga|Хатха-йога
+660|Power yoga|Силовая йога
+661|Vinyasa yoga|Виньяса-йога
+662|Exercise ball, regular exercises|Фитбол, обычные упражнения
+663|Arm ergometer, 45 W|Ручной велотренажёр, 45 Вт
+664|Cycling, leisurely, up to 16 km/h|Велосипед, неторопливо, до 16 км/ч
+665|Cycling, 19–22 km/h|Велосипед, 19–22 км/ч
+666|Cycling, 22.5–25.5 km/h|Велосипед, 22,5–25,5 км/ч
+667|Mountain biking|Горный велосипед
+668|E-bike, high assistance|Электровелосипед, высокая помощь
+669|Exercise bike, 50 W|Велотренажёр, 50 Вт
+670|Exercise bike, 90–100 W|Велотренажёр, 90–100 Вт
+671|Exercise bike, 126–150 W|Велотренажёр, 126–150 Вт
+672|Indoor cycling, group class|Сайклинг, групповое занятие
+673|Freestyle swimming, slow|Плавание вольным стилем, медленно
+674|Freestyle swimming, intense|Плавание вольным стилем, интенсивно
+675|Breaststroke, leisurely|Брасс, неторопливое плавание
+676|Backstroke, leisurely|Плавание на спине, неторопливо
+677|Aqua aerobics|Аквааэробика
+678|Kayaking, moderate effort|Каяк, умеренное усилие
+679|Paddleboarding, regular|Сапборд, обычное катание
+680|Modern dance|Современные танцы
+681|Salsa with a partner|Сальса с партнёром
+682|Ballet / modern / jazz, class|Балет / модерн / джаз, занятие
+683|Ballroom dancing, slow|Бальные танцы, медленные
+684|Club dancing, regular|Танцы в клубе, обычные
+685|Zumba, group class|Зумба, групповое занятие
+686|Zumba at home by video|Зумба дома по видео
+687|Badminton, recreational|Бадминтон, любительский
+688|Basketball, game|Баскетбол, игра
+689|Boxing, bag work|Бокс, работа с грушей
+690|Martial arts, beginner level|Боевые искусства, начальный уровень
+691|Kickboxing|Кикбоксинг
+692|Football, recreational|Футбол, любительский
+693|Tennis, moderate effort|Теннис, умеренное усилие
+694|Table tennis|Настольный теннис
+695|Volleyball, recreational|Волейбол, любительский
+696|Rock climbing, easy routes|Скалолазание, несложные маршруты
+697|Bouldering|Боулдеринг
+698|Horse riding|Верховая езда
+699|Squash, regular game|Сквош, обычная игра
+700|House cleaning, moderate|Уборка дома, умеренная
+701|Vacuuming|Уборка пылесосом
+702|Mopping floors, moderate|Мытьё пола, умеренное
+703|Cooking, light work|Приготовление еды, лёгкая работа
+704|Grocery shopping|Поход за продуктами
+705|Active play with children, moderate|Активные игры с детьми, умеренно
+706|Carrying furniture and boxes|Перенос мебели и коробок
+707|Ice skating, regular|Коньки, обычное катание
+708|Cross-country skiing, slow|Беговые лыжи, медленно
+709|Downhill skiing, moderate, moving time only|Горные лыжи, умеренно, только время движения
+710|Snowboarding, moderate|Сноуборд, умеренное катание
+711|Snowshoeing, moderate effort|Снегоступы, умеренное усилие
+712|Not chosen yet|Пока не выбрано
+713|I sit most of the day, no workouts|Сижу большую часть дня, без тренировок
+714|I sit, but walk often|Сижу, но часто гуляю
+715|Light movement or 1 workout a week|Лёгкое движение или 1 тренировка в неделю
+716|Mostly sitting, I train 2 times|В основном сижу, тренируюсь 2 раза
+717|Mostly sitting, I train 3 times|В основном сижу, тренируюсь 3 раза
+718|I walk a lot or work standing|Много хожу или работаю стоя
+719|I move a lot and train 4–5 times|Много двигаюсь и тренируюсь 4–5 раз
+720|Physical work / very active days|Физическая работа / очень подвижные дни
+721|Fitness illustration: an adult woman in sportswear|Фитнес-иллюстрация: взрослая женщина в спортивной одежде
+722|YOUR DECISIONS. YOUR RHYTHM.|ТВОИ РЕШЕНИЯ. ТВОЙ РИТМ.
+723|Stay on course.|Держи курс.
+724|Step by step.|Шаг за шагом.
+725|Goals, movement and habits —|Цели, движение и привычки —
+726|in one place.|в одном месте.
+727|My movement|Моё движение
+728|Strength|Сила
+729|small actions|малых действий
+730|MY MOVEMENT|МОЁ ДВИЖЕНИЕ
+731|min in your history|мин в твоей истории
+732|A workout, home or a walk|Тренировка, дом или прогулка
+733|steps ·|шагов ·
+734|burn not entered yet|расход ещё не внесён
+735|active kcal|активных ккал
+736|MOVEMENT /|ДВИЖЕНИЕ /
+737|OPTIONS|ВАРИАНТОВ
+738|How did your day|Как двигался
+739|move?|твой день?
+740|The gym is only one of the options. Choose the activity and pace closest to yours.|Зал — только один из вариантов. Выбери активность и темп, самые близкие к твоим.
+741|Walking, strength, Pilates, cleaning…|Ходьба, силовая, пилатес, уборка…
+742|Find an activity|Найти активность
+743|All|Всё
+744|＋ My own activity|＋ Своя активность
+752|Found:|Найдено:
+753|Try another name or add your own activity.|Попробуй другое название или добавь свою активность.
+754|MY MOVEMENT /|МОЁ ДВИЖЕНИЕ /
+755|EDITING|РЕДАКТИРОВАНИЕ
+756|NEW ACTIVITY|НОВАЯ АКТИВНОСТЬ
+757|Your own movement.|Своё движение.
+758|Activity name|Название активности
+759|What did you do?|Что ты {делала|делал}?
+760|Duration, min|Длительность, мин
+761|Start · optional|Начало · по желанию
+762|How to count the burn?|Как учесть расход?
+763|Estimate by activity and weight|Оценить по активности и весу
+764|Enter active kcal from the watch|Внести активные ккал с часов
+765|Log only the movement, no calories|Записать только движение, без калорий
+766|Weight during the activity, kg|Вес во время активности, кг
+767|For a rough estimate|Для приблизительной оценки
+768|You do not have to save the weight in the profile.|Не обязательно сохранять вес в профиле.
+769|Active kcal of this very session|Активные ккал именно этой сессии
+770|From the workout screen|С экрана тренировки
+771|Enter active, not total calories. Enter the daily burn separately.|Введи активные, а не общие калории. Дневной расход вноси отдельно.
+772|Distance, km · optional|Дистанция, км · необязательно
+773|Note|Заметка
+774|Feeling, sets, weight…|Ощущения, подходы, вес…
+775|Count this session’s burn in the total|Учесть расход этой сессии в итоге
+776|If this is part of a session already entered, turn off counting the burn. Steps by themselves do not add calories.|Если это часть уже внесённой сессии, выключи учёт расхода. Шаги сами по себе не добавляют калорий.
+777|Save changes|Сохранить изменения
+778|Add to my movement|Добавить к моему движению
+779|Your device’s data|Данные твоего устройства
+780|Entered by hand. Auto-sync is not connected; the watch also estimates the burn.|Внесение вручную. Автосинхронизация не подключена; часы тоже оценивают расход.
+781|Movement counts without a number too.|Движение считается и без цифры.
+782|We will save the activity and the duration.|Сохраним активность и длительность.
+783|active kcal above rest|активных ккал сверх покоя
+784|In total for this time ≈|Всего за это время ≈
+785|kcal, including rest. This is an average estimate for the chosen pace, not a measurement.|ккал, включая покой. Это средняя оценка для выбранного темпа, а не измерение.
+786|Where does the number come from?|Откуда цифра?
+787|kg ·|кг ·
+788|min. Active kcal = (MET − 1) × 3.5 × kg ÷ 200 × min.|мин. Активные ккал = (MET − 1) × 3,5 × кг ÷ 200 × мин.
+789|No calorie estimate for now|Пока без оценки калорий
+790|There is no MET chosen for your own activity. You can enter active kcal from the watch or save only the time.|Для своей активности нет выбранного MET. Можно внести активные ккал с часов или сохранить только время.
+791|This reference is designed for ages 19–59. We will save the movement without an estimate, or enter the device data.|Этот справочник рассчитан на возраст 19–59 лет. Сохраним движение без оценки или внеси данные устройства.
+792|Add a weight of 30–400 kg for the calculation or leave the entry without calories.|Добавь вес 30–400 кг для расчёта или оставь запись без калорий.
+793|This day already has 100 activities|В этом дне уже 100 активностей
+794|The time overlaps with another activity. If it is the same movement, go back and turn off counting the burn. Save a separate entry?|Время пересекается с другой активностью. Если это то же движение, вернись и выключи учёт расхода. Сохранить отдельную запись?
+795|Enter active kcal from the device, from 0 to 50,000.|Укажи активные ккал с устройства, от 0 до 50 000.
+796|Your movement is saved. The day’s total is updated.|Твоё движение сохранено. Итог дня обновлён.
+797|min|мин
+798|km|км
+799|MET estimate|оценка по MET
+800|from the watch, by hand|с часов вручную
+801|entered by hand|внесено вручную
+802|· excluded|· исключено
+803|no estimate|без оценки
+804|Delete|Удалить
+805|No entries for this day yet.|Записей за этот день ещё нет.
+806|Home, a walk, dancing — everything has a place.|Дом, прогулка, танцы — всему есть место.
+807|Minutes of logged sessions over 7 days. An empty date does not mean no movement.|Минуты внесённых сессий за 7 дней. Пустая дата не означает отсутствия движения.
+808|SPORT /|СПОРТ /
+809|MOVEMENT AT YOUR PACE|ДВИЖЕНИЕ В ТВОЁМ ТЕМПЕ
+810|Sessions logged today:|Записанных сессий сегодня:
+811|＋ Add activity|＋ Добавить активность
+812|Steps for the day|Шаги за день
+813|Enter / change ↗|Внести / изменить ↗
+814|Activity for the whole day|Активность за весь день
+815|Burn of logged sessions|Расход внесённых сессий
+816|· from the watch, by hand|· с часов вручную
+817|· by available estimates|· по имеющимся оценкам
+818|No burn estimate:|Без оценки расхода:
+819|sessions. The total may be incomplete.|сессий. Итог может быть неполным.
+820|Based on the daily active kcal from|За основу взяты дневные активные ккал с
+821|. Session burn is shown separately and not added a second time.|. Расход сессий показываем отдельно и не добавляем второй раз.
+822|↗ Walking|↗ Ходьба
+823|Strength|Силовая
+824|⌂ At home|⌂ Дома
+825|My activities|Мои активности
+826|All|Все
+827|Rhythm of the week|Ритм за неделю
+828|minutes|минуты
+829|My usual day|Мой обычный день
+830|· body data and guides|· параметры и ориентиры
+831|📊 Movement + sleep + food|📊 Движение + сон + питание
+832|What did my assistant notice? ↗|Что заметил мой помощник? ↗
+833|My devices|Мои устройства
+834|Apple Health and watch|Apple Health и часы
+835|⌚ Enter the watch’s daily data|⌚ Внести дневные данные часов
+836|We do not convert steps to calories or add them on top of workouts. Movement burn does not automatically raise the food guide.|Шаги не переводим в калории и не добавляем поверх тренировок. Расход движения не увеличивает автоматически ориентир еды.
+837|DEVICES / DAILY TOTAL BY HAND|УСТРОЙСТВА / ДНЕВНОЙ ИТОГ ВРУЧНУЮ
+838|Data from the watch|Данные с часов
+839|Copy the numbers for|Перенеси показатели за
+840|. The Move number from Apple Watch replaces the estimate of workouts and steps for this day, it is not added on top.|. Цифра Move с Apple Watch заменяет оценку тренировок и шагов за этот день, а не добавляется сверху.
+841|Where is the data from?|Откуда данные?
+842|Another device|Другое устройство
+843|Active kcal for the whole chosen day|Активные ккал за весь выбранный день
+844|Leave empty to remove|Оставь пустым, чтобы убрать
+845|Active / Move, without resting calories. This already includes the day’s workouts.|Активные / Move, без калорий покоя. Это уже включает тренировки за день.
+846|Steps for the whole day|Шаги за весь день
+847|The daily number will replace the total of session burn, not be added to it. Saving again updates the same day.|Дневной показатель заменит итог расхода сессий, а не добавится к нему. Повторное сохранение обновляет тот же день.
+848|Save the daily numbers|Сохранить дневные показатели
+849|MY CONTEXT / OPTIONAL|МОЙ КОНТЕКСТ / ПО ЖЕЛАНИЮ
+850|The assistant knows|Помощник знает
+851|your rhythm.|твой ритм.
+852|Choose your usual activity and your own guides. Your own guides can be entered here; for the starting calculation there is a separate button in the assistant.|Выбери обычную активность и свои ориентиры. Свои ориентиры можно внести здесь; для стартового расчёта есть отдельная кнопка в помощнике.
+853|What is your usual day like?|Какой твой обычный день?
+854|Age|Возраст
+855|Height, cm|Рост, см
+856|Weight, kg|Вес, кг
+857|My macro guides|Мои ориентиры БЖУ
+858|Optional values of your own, for example agreed with a specialist. The assistant compares entries with them and does not judge whether food is “right”.|Необязательные свои значения, например согласованные со специалистом. Помощник сравнивает записи с ними и не оценивает «правильность» еды.
+859|Protein|Белки
+860|Fat|Жиры
+861|Carbs|Углеводы
+862|, g|, г
+863|No guide|Без ориентира
+864|My sleep, hours|Мой сон, часов
+865|Optional|Необязательно
+866|My movement, min / week|Моё движение, мин / неделя
+867|Tips in the app|Подсказки в приложении
+868|Turn on the assistant|Включить помощника
+869|Food and guides|Питание и ориентиры
+870|Sleep and recovery|Сон и восстановление
+871|Movement and habits|Движение и привычки
+872|Tips appear in the app when you enter data. Background push notifications are not connected.|Подсказки появляются в приложении, когда ты вносишь данные. Push-уведомления в фоне не подключены.
+873|Save my context|Сохранить мой контекст
+874|Today lean more on recovery|Сегодня больше опоры на восстановление
+875|The entry has|В записи
+876|and a feeling of tiredness.|и ощущение усталости.
+877|Lack of sleep can make hunger stronger, but it does not decide how your day goes. Plan convenient food and choose movement by how you feel.|Недосып может усиливать голод, но не определяет, как пройдёт твой день. Запланируй удобную еду и выбери движение по самочувствию.
+878|My sleep|Мой сон
+879|Sleep is missing for a fuller picture|Для более полной картины не хватает сна
+880|Add the time and how you feel after the night — the assistant will use them in the review.|Добавь время и своё ощущение после ночи — помощник учтёт их в разборе.
+881|Add sleep|Добавить сон
+882|Let’s start with one entry|Начнём с одной записи
+883|There are no food entries for this day yet. No entry does not mean you did not eat.|Записей еды за этот день ещё нет. Отсутствие записи не значит, что ты не {ела|ел}.
+884|Open the diary|Открыть дневник
+885|The food total is incomplete|Итог питания неполный
+886|Not all entries have calories or macros. We show what is entered; where macros are unknown, we draw no conclusion about a lack or excess.|Не все записи содержат калории или БЖУ. Показываем внесённые данные; там, где БЖУ неизвестны, не делаем вывода о нехватке или избытке.
+887|Check the entries|Уточнить записи
+888|protein|белков
+889|fat|жиров
+890|carbs|углеводов
+891|More logged|Внесено больше
+892|than your guide|твоего ориентира
+893|In the diary|В дневнике
+894|g, your guide is|г, твой ориентир —
+895|g. This is a comparison with the chosen number, not a health assessment or a hunger forecast. No need to make up for it by skipping food.|г. Это сравнение с выбранной цифрой, а не оценка здоровья или прогноз голода. Не нужно компенсировать это пропуском еды.
+896|View the entries|Посмотреть записи
+897|The total of|Итог
+898|is below your guide|ниже твоего ориентира
+899|It is marked that the day’s food is fully logged:|Отмечено, что еда за день внесена полностью:
+900|of|из
+901|g. One day does not show a nutrient deficit and does not predict overeating. If you like, look at the ingredients of your usual dishes.|г. По одному дню не определяем дефицит питательных веществ и не предсказываем переедание. При желании посмотри состав привычных блюд.
+902|Ideas for dishes with protein|Идеи блюд с белком
+903|Ideas for the next dishes|Идеи следующих блюд
+904|The assistant adapts to you|Помощник подстраивается под тебя
+905|Add your own macro guides if you use them. Without them we will not call an amount “too much” or “too little”.|Добавь свои ориентиры БЖУ, если пользуешься ими. Без них не будем называть количество «слишком большим» или «слишком малым».
+906|My guides|Мои ориентиры
+907|Your hunger deserves attention|Твой голод заслуживает внимания
+908|You marked strong hunger. You can pause for a regular meal or a snack and check how you feel. This is not a judgement of your discipline.|Ты {отметила|отметил} сильный голод. Можно сделать паузу на обычный приём пищи или перекус и проверить самочувствие. Это не оценка твоей дисциплины.
+909|Choose food|Выбрать еду
+910|Your movement is already in the history|Твоё движение уже в истории
+911|Movement:|Движение:
+912|min. Sessions:|мин. Сессий:
+913|You marked tiredness after sleep — the next activity can be a lighter one.|Ты {отметила|отметил} усталость после сна — следующую активность можно выбрать полегче.
+914|Choose the next step by how you feel; recovery is part of the rhythm too.|Выбирай следующий шаг по собственному самочувствию; восстановление — тоже часть ритма.
+915|A little movement between tasks|Небольшое движение между делами
+916|Your usual day is mostly sitting. If it is convenient now and you feel up to it, you can stand up, change position or walk a little.|Твой обычный день в основном сидячий. Если сейчас удобно и самочувствие позволяет, можно встать, сменить позу или немного пройтись.
+917|Log movement|Записать движение
+918|DAY ASSISTANT ·|ПОМОЩНИК ДНЯ ·
+919|AUTO-UPDATE|АВТООБНОВЛЕНИЕ
+920|TIPS ARE OFF|ПОДСКАЗКИ ВЫКЛЮЧЕНЫ
+921|Your day as a whole picture|Твой день в целостной картине
+922|Sleep, food, movement and your progress|Сон, питание, движение и твой прогресс
+923|📐 Calculate / update the starting plan|📐 Рассчитать / обновить стартовый план
+924|My macros|Мои БЖУ
+925|Guides ↗|Ориентиры ↗
+926|· incomplete data|· неполные данные
+927|Above my own guide by|Выше своего ориентира на
+928|To my own guide|До своего ориентира
+929|No guide set|Без заданного ориентира
+930|The food for this day is fully logged|Еда за этот день внесена полностью
+931|This is about how complete the entries are. You can change it any time.|Это о полноте записей. Можно изменить в любой момент.
+932|7 DAYS UP TO|7 ДНЕЙ ДО
+933|The week in numbers|Неделя в цифрах
+934|days marked|дней отмечено
+935|in the active goal|в активной цели
+936|days with logged|дней с внесёнными
+937|activities|активностями
+938|minutes of movement|минут движения
+939|your guide|твой ориентир
+940|in logged sessions|в записанных сессиях
+941|hours of sleep on average|часов сна в среднем
+942|over|за
+943|entries|записями
+944|What we see in the entries|Что видим по записям
+945|Food is logged on|Еда внесена в
+946|of 7 days; completeness is marked on|из 7 дней; полнота отмечена в
+947|There are too few sleep entries so far for conclusions about the week.|Записей сна пока мало для выводов о неделе.
+948|The average counts only logged nights. This describes the entries, it is not a health assessment.|Среднее учитывает только внесённые ночи. Это описание записей, а не оценка здоровья.
+949|Logged|Внесено
+950|of your own|из своих
+951|min over this stretch. This is a rolling 7-day window, not a calendar week.|мин за этот промежуток. Это скользящее окно 7 дней, не календарная неделя.
+952|Add my movement guide ↗|Добавить свой ориентир движения ↗
+953|YOUR CALENDAR STAYS WITH YOU|ТВОЙ КАЛЕНДАРЬ ОСТАЁТСЯ С ТОБОЙ
+954|See the small wins ↗|Увидеть маленькие победы ↗
+955|The assistant of your rhythm.|Помощник твоего ритма.
+956|SLEEP + FOOD + MOVEMENT|СОН + ЕДА + ДВИЖЕНИЕ
+957|Day|День
+958|Assistant settings|Настройки помощника
+959|7 days|7 дней
+960|Your data → a clear next step|Твои данные → понятный следующий шаг
+961|Auto-review by transparent rules. A live AI chat is not connected yet. Tips update after you enter data.|Автоанализ по прозрачным правилам. Живой AI-чат ещё не подключён. Подсказки обновляются после внесения записей.
+962|The assistant is paused now.|Помощник сейчас на паузе.
+963|All your entries and the calendar are available.|Все твои записи и календарь доступны.
+964|Set up the tips ↗|Настроить подсказки ↗
+965|How are you now?|Как ты сейчас?
+966|Change|Изменить
+967|Mark|Отметить
+968|Hunger:|Голод:
+969|slight|небольшой
+970|moderate|умеренный
+971|strong|сильный
+972|not set|не указано
+973|. Energy:|. Энергия:
+974|low|низкая
+975|normal|обычная
+976|high|высокая
+977|Hunger and energy can be marked for yourself. The tips will take it into account.|Голод и силы можно отметить для себя. Подсказки это учтут.
+978|What are the tips based on?|На чём основаны подсказки?
+979|We compare only the entered values with your guides. Unknown calories and macros are not treated as zero. We do not predict overeating, hormonal changes or a weight-loss result.|Сравниваем только внесённые значения с твоими ориентирами. Неизвестные калории и БЖУ не приравниваем к нулю. Не предсказываем переедание, гормональные изменения или результат похудения.
+980|Short sleep: under 7 hours or your feeling of tiredness.|Короткий сон: меньше 7 часов или твоё ощущение усталости.
+981|NIDDK: sleep can affect appetite ↗|NIDDK: сон может влиять на аппетит ↗
+982|. We count the logged time between falling asleep and waking, without night awakenings.|. Учитываем записанное время между засыпанием и пробуждением, без ночных пробуждений.
+983|Movement estimates:|Оценки движения:
+984|Compendium 2024, ages 19–59 ↗|Compendium 2024, возраст 19–59 ↗
+985|. Average METs do not measure your personal metabolism. When age is not set, we use the adult 19–59 model; outside this age we suggest an entry without MET.|. Средние MET не измеряют твой личный метаболизм. Когда возраст не указан, используем взрослую модель 19–59; вне этого возраста предлагаем запись без MET.
+986|This is an organiser and an assistant for self-observation. It does not diagnose or prescribe food or workouts.|Это органайзер и помощник для самонаблюдения. Он не ставит диагнозов и не назначает питание или тренировки.
+987|MY STATE / NO JUDGEMENT|МОЁ СОСТОЯНИЕ / БЕЗ ОЦЕНОК
+988|My hunger|Мой голод
+989|Slight|Небольшой
+990|Moderate|Умеренный
+991|Strong|Сильный
+992|My energy|Моя энергия
+993|Low|Низкая
+994|Normal|Обычная
+995|High|Высокая
+996|We keep the last mark for the chosen day. It is your feeling, not a diagnosis.|Сохраняем последнюю отметку за выбранный день. Это твоё ощущение, а не диагноз.
+997|Mark my state|Отметить состояние
+998|Day assistant, tips:|Помощник дня, подсказок:
+999|Chair squat|Приседания до стула
+1000|Legs · glutes|Ноги · ягодицы
+1001|Feet hip-width apart. Push the hips back towards the chair, then stand up.|Стопы на ширине таза. Отведи таз назад к стулу, затем встань.
+1002|The knees move in the direction of the feet; do not let them cave in.|Колени движутся в направлении стоп; не заваливай их внутрь.
+1003|Sit-to-stand|Вставание со стула
+1004|Sit closer to the edge, put the feet under the knees and stand up without a jerk.|Сядь ближе к краю, поставь стопы под коленями и встань без рывка.
+1005|Choose a steady chair; help yourself with your hands if needed.|Выбери устойчивый стул; при необходимости помоги себе руками.
+1006|Glute bridge|Ягодичный мост
+1007|Glutes · core|Ягодицы · корпус
+1008|Lie on your back, bend the knees and lift the hips, squeezing the glutes.|Ляг на спину, согни колени и подними таз, сжимая ягодицы.
+1009|Do not arch the lower back at the top.|Не прогибай поясницу в верхней точке.
+1010|Wall push-up|Отжимания от стены
+1011|Chest · arms|Грудь · руки
+1012|Palms on the wall at chest height. Bend the elbows, come closer and push away.|Ладони на стене на уровне груди. Согни локти, приблизься и оттолкнись.
+1013|Keep the body in one line; do not tilt the head back.|Тело держи одной линией; не запрокидывай голову.
+1014|Incline push-up|Отжимания от опоры
+1015|Hands on a steady high support. Lower the chest with control and push away.|Руки на устойчивой высокой опоре. Подконтрольно опусти грудь и оттолкнись.
+1016|The support does not slide, the abs are tight.|Опора не скользит, живот напряжён.
+1017|Band row to the body|Тяга эспандера к корпусу
+1018|Back · arms|Спина · руки
+1019|Fix the band securely. Pull the elbows back and release slowly.|Закрепи ленту надёжно. Потяни локти назад и медленно отпусти.
+1020|Do not pull with the neck; check the anchor before every set.|Не тяни шеей; проверяй крепление перед каждым подходом.
+1021|Band pull-apart|Разведение эспандера
+1022|Upper back|Верх спины
+1023|Hold the band in front of the chest, pull the arms apart without a jerk.|Держи ленту перед грудью, разведи руки без рывка.
+1024|Shoulders down; the resistance allows full control.|Плечи опущены; сопротивление позволяет полный контроль.
+1025|Dead bug|Дед-баг
+1026|Core|Корпус
+1027|Lie on your back. Take the opposite arm and leg away in turn.|Ляг на спину. По очереди отводи противоположные руку и ногу.
+1028|The lower back stays comfortably stable.|Поясница остаётся комфортно стабильной.
+1029|Bird dog|Птица-собака
+1030|Back · core|Спина · корпус
+1031|From all fours stretch out the opposite arm and leg.|Из положения на четвереньках вытяни противоположные руку и ногу.
+1032|Do not turn the hips and do not hurry.|Не разворачивай таз и не торопись.
+1033|Step-ups on a low platform|Шаги на невысокую платформу
+1034|Legs · heart rate|Ноги · пульс
+1035|Step up on a steady low step and come down slowly.|Поднимись на устойчивую низкую ступеньку и медленно спустись.
+1036|The platform does not slide; start with a small height.|Платформа не скользит; начни с небольшой высоты.
+1037|Dumbbell hip hinge|Наклон с гантелями
+1038|Back of the legs|Задняя поверхность ног
+1039|Bend the knees slightly and push the hips back, keeping the dumbbells close to the legs.|Слегка согни колени и отведи таз назад, ведя гантели близко к ногам.
+1040|The back is neutral; the movement comes from the hips, not the lower back.|Спина нейтральная; движение от тазобедренных суставов, не от поясницы.
+1041|Goblet squat|Приседания с гантелью
+1042|Legs · core|Ноги · корпус
+1043|Hold the dumbbell at the chest. Squat in a comfortable range and stand up.|Держи гантель у груди. Присядь в комфортной амплитуде и встань.
+1044|Do not hold your breath; the knees follow the feet.|Не задерживай дыхание; колени следуют за стопами.
+1045|Bent-over dumbbell row|Тяга гантели в наклоне
+1046|Lean the free hand on a steady support. Pull the dumbbell with the elbow towards the hip.|Обопрись свободной рукой на устойчивую опору. Тяни гантель локтем к бедру.
+1047|Do not twist the torso or lift the shoulder to the ear.|Не крути корпусом и не поднимай плечо к уху.
+1048|Seated dumbbell press|Жим гантелей сидя
+1049|Shoulders · arms|Плечи · руки
+1050|Sit steadily. Lift the dumbbells up without a jerk and lower slowly.|Сядь устойчиво. Подними гантели вверх без рывка и медленно опусти.
+1051|Do not arch the lower back; choose a weight you can control.|Не прогибай поясницу; выбери вес под контроль.
+1052|Dumbbell curl|Сгибание рук с гантелями
+1053|Biceps|Бицепс
+1054|Elbows by the body. Lift the dumbbells and lower with control.|Локти у туловища. Подними гантели и подконтрольно опусти.
+1055|Do not swing the body.|Не раскачивай корпус.
+1056|Supported reverse lunge|Выпад назад с опорой
+1057|Legs · balance|Ноги · баланс
+1058|Step back holding a steady support and return.|Сделай шаг назад, держась за устойчивую опору, и вернись.
+1059|Shorten the range if you lose balance.|Сократи амплитуду, если теряешь равновесие.
+1060|Leg press machine|Жим ногами в тренажёре
+1061|Adjust the seat. Push the platform away without locking the knees.|Отрегулируй сиденье. Вытолкни платформу без блокировки коленей.
+1062|Do not lift the hips off the pad; do not lower the platform too far.|Не отрывай таз от спинки; не опускай платформу слишком низко.
+1063|Lat pulldown|Тяга верхнего блока
+1064|Back|Спина
+1065|Fix the thighs. Pull the handle to the upper chest.|Зафиксируй бёдра. Тяни рукоять к верхней части груди.
+1066|Do not pull behind the head or throw the torso back.|Не тяни за голову и не отклоняй корпус рывком.
+1067|Chest press machine|Жим от груди в тренажёре
+1068|Set the seat so that the handles are roughly at chest level.|Настрой сиденье так, чтобы рукояти были примерно на уровне груди.
+1069|Shoulder blades stable; do not snap the elbows straight.|Лопатки стабильны; не выпрямляй локти резко.
+1070|Seated cable row|Горизонтальная тяга блока
+1071|Sit steadily. Pull the handle to the body, take the elbows back.|Сядь устойчиво. Потяни рукоять к туловищу, отведи локти назад.
+1072|Do not round the back or use momentum.|Не округляй спину и не используй инерцию.
+1073|Leg curl machine|Сгибание ног в тренажёре
+1074|Adjust the pad to your height; bend the legs without a jerk.|Отрегулируй валик по росту; согни ноги без рывка.
+1075|The hips stay on the seat or bench.|Таз остаётся на сиденье или скамье.
+1076|Treadmill walking|Ходьба на дорожке
+1077|Cardio · endurance|Кардио · выносливость
+1078|Start with a comfortable speed and a flat belt. Add pace gradually.|Начни с комфортной скорости и ровной дорожки. Постепенно добавляй темп.
+1079|You can talk but not sing — a moderate pace. Do not hold the rails for “more incline”.|Можешь говорить, но не петь — умеренный темп. Не держись за поручни ради «большего наклона».
+1080|Brisk walk|Быстрая прогулка
+1081|5 min easy, then a livelier comfortable pace, 5 min calm at the end.|5 мин легко, затем более живой комфортный темп, в конце 5 мин спокойно.
+1082|A moderate pace: you can talk but not sing.|Умеренный темп: можешь говорить, но не петь.
+1083|Alternate walking and easy running|Чередуй ходьбу и лёгкий бег
+1084|After 5 min of walking alternate 1 min of easy running and 2 min of walking.|После 5 мин ходьбы чередуй 1 мин лёгкого бега и 2 мин ходьбы.
+1085|If the breathing does not recover in 2 min, go back to walking.|Если дыхание не восстанавливается за 2 мин, вернись к ходьбе.
+1086|Back and shoulder mobility|Мобилизация спины и плеч
+1087|Mobility|Подвижность
+1088|Gently move the shoulders and upper back in a pain-free range.|Мягко двигай плечами и грудным отделом в безболезненной амплитуде.
+1089|This is not a flexibility contest: do not force the movement.|Это не соревнование на гибкость: не форсируй движение.
+1090|Start at home|Начать дома
+1091|No equipment|Без инвентаря
+1092|2 × 6–8 / side|2 × 6–8 / сторона
+1093|Whole body without equipment|Всё тело без оборудования
+1094|Whole body|Всё тело
+1095|Legs and glutes|Ноги и ягодицы
+1096|Legs|Ноги
+1097|2 × 6–10 / leg|2 × 6–10 / нога
+1098|2 × 8 / leg|2 × 8 / нога
+1099|Back, arms and core|Спина, руки и корпус
+1100|Band / expander|Лента / эспандер
+1101|2 × 8 / side|2 × 8 / сторона
+1102|Strength with dumbbells|Сила с гантелями
+1103|A pair of dumbbells|Пара гантелей
+1104|2–3 × 8–12 / arm|2–3 × 8–12 / рука
+1105|Band workout|Тренировка с резинкой
+1106|Light / medium band|Лёгкая / средняя резинка
+1107|First day in the gym|Первый день в зале
+1108|Machines|Тренажёры
+1109|Gym · whole body|Зал · всё тело
+1110|Gym · leg day|Зал · день ног
+1111|Legs and glutes|Ноги и ягодицы
+1112|Gym · back and arms|Зал · спина и руки
+1113|Back and arms|Спина и руки
+1114|A walk to start with|Прогулка для старта
+1115|No “all-out” pace|Без темпа «на максимум»
+1116|15–20 min|15–20 мин
+1117|First running intervals|Первые интервалы бега
+1118|Running + walking|Бег + ходьба
+1119|6 cycles: 1 min running + 2 min walking|6 циклов: 1 мин бега + 2 мин ходьбы
+1120|Treadmill without the race|Дорожка без гонки
+1121|Speed by feel|Скорость по ощущениям
+1122|5 min easy + 20 min moderate + 5 min easy|5 мин легко + 20 мин умеренно + 5 мин легко
+1123|Gentle movement for today|Мягкое движение на сегодня
+1124|When energy is low|Когда мало сил
+1125|5 min|5 мин
+1126|5–10 min|5–10 мин
+1127|Everywhere|Везде
+1128|At home|Дома
+1129|In the gym|В зале
+1130|Walk / run|Прогулка / бег
+1131|Any goal|Любая цель
+1132|Start|Начать
+1133|Strength and shape|Сила и форма
+1134|Gain muscle|Набрать мышцы
+1135|Endurance|Выносливость
+1136|Any|Любое
+1137|No equipment|Без оборудования
+1138|Band|Резинка
+1139|Dumbbells|Гантели
+1140|Schematic 2D illustration of two phases of the movement|Схематичная 2D-иллюстрация двух фаз движения
+1141|START|СТАРТ
+1142|MOVE|ДВИЖЕНИЕ
+1143|DAYMARK TRAINING / LIBRARY|DAYMARK TRAINING / БИБЛИОТЕКА
+1144|Workouts|Тренировки
+1145|for your day.|под твой день.
+1146|Home, gym or treadmill. Choose the goal and equipment — you will see a clear plan, technique and your entries.|Дом, зал или дорожка. Выбери цель и оборудование — увидишь понятный план, технику и свои записи.
+1147|YOUR|ПО-
+1148|WAY 🏋️|СВОЕМУ 🏋️
+1149|WHERE DO YOU TRAIN?|ГДЕ ТРЕНИРУЕШЬСЯ?
+1150|WHAT DO YOU WANT?|ЧЕГО ХОЧЕШЬ?
+1151|WHAT IS AT HAND?|ЧТО ЕСТЬ ПОД РУКОЙ?
+1152|programmes|программ
+1153|15–45 min · change the filters to suit you|15–45 мин · измени фильтры под себя
+1154|exercises|упражнения
+1155|Open ↗|Открыть ↗
+1156|There is no programme for this combination yet. Change the place or the equipment.|Для такой комбинации ещё нет программы. Измени место или оборудование.
+1157|Show all programmes ↗|Показать все программы ↗
+1158|Not “burn more”. Move smart.|Не «сожги больше». А двигайся разумно.
+1159|For strength — start with controlled reps and a weight you can manage. For walking and running — increase the volume gradually. A weight-loss goal by itself does not mean four sets in every exercise.|Для силовых — начни с подконтрольных повторов и посильного веса. Для ходьбы и бега — увеличивай объём постепенно. Цель похудения сама по себе не означает четыре подхода в каждом упражнении.
+1160|How are the programmes built and when to stop?|Как составлены программы и когда остановиться?
+1161|These are starting examples for adults, not a personal trainer and not a medical prescription. 5 min of easy warm-up before the strength block and a few minutes of calm finish. Rest about 60–120 s between sets, longer if needed. Choose a load at which the technique holds; sharp pain, dizziness or unusual symptoms are a reason to stop the exercise. If there is an illness, pregnancy, injury or recovery after surgery, agree the load with a specialist.|Это стартовые примеры для взрослых, не персональный тренер и не медицинское назначение. 5 мин лёгкой разминки перед силовым блоком и несколько минут спокойного завершения. Отдыхай примерно 60–120 с между подходами, дольше при необходимости. Выбирай нагрузку, при которой техника сохраняется; острая боль, головокружение или необычные симптомы — причина прекратить упражнение. Если есть болезнь, беременность, травма или восстановление после операции, согласуй нагрузку со специалистом.
+1162|General guidelines:|Общие ориентиры:
+1163|CDC: 150 min of movement and strength 2 days/week ↗|CDC: 150 мин движения и силовые 2 дня/неделю ↗
+1164|ACSM: regularity, individuality and progress ↗|ACSM: регулярность, индивидуальность и прогресс ↗
+1165|ACE: technique library ↗|ACE: библиотека техники ↗
+1166|exercises · 5 min warm-up · a calm finish. Rest between sets by how you feel.|упражнения · разминка 5 мин · спокойное завершение. Отдыхай между подходами по самочувствию.
+1167|You have already logged this programme|Ты уже {вносила|вносил} эту программу
+1168|times. You do not have to add weight every time: try better control of the movement or|раз. Не обязательно каждый раз добавлять вес: попробуй лучший контроль движения или
+1169|another programme ↗|другую программу ↗
+1170|an extra recovery day|дополнительный день восстановления
+1171|Tap an exercise to see the tips. Each exercise has its own movement animation. If you are not sure of the technique, check it with a trainer.|Коснись упражнения, чтобы увидеть подсказки. У каждого упражнения своя анимация движения. Если не {уверена|уверен} в технике, проверь её с тренером.

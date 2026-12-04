@@ -1,0 +1,524 @@
+1172|Start this programme ↗|Начать эту программу ↗
+1173|Reps and sets are a starting guide. Reduce the volume if needed. Pain is not a sign of effectiveness.|Повторы и подходы — стартовый ориентир. Уменьшай объём, если нужно. Боль — не показатель эффективности.
+1174|TECHNIQUE /|ТЕХНИКА /
+1175|01 / HOW TO MOVE|01 / КАК ДВИГАТЬСЯ
+1176|02 / WHAT TO WATCH|02 / НА ЧТО ОБРАТИТЬ ВНИМАНИЕ
+1177|↗ An easier or different option:|↗ Вариант полегче или другой:
+1178|The animation shows the direction and range of the movement. For complex technique ask a trainer to show the exercise.|Анимация показывает направление и амплитуду движения. Для сложной техники попроси тренера показать упражнение.
+1179|To the workout|К тренировке
+1180|To the programme|К программе
+1181|WORKOUT /|ТРЕНИРОВКА /
+1182|YOU ARE IN PROGRESS 🏃|ТЫ В ПРОЦЕССЕ 🏃
+1183|5 min of easy warm-up → exercises → a calm finish. Pause when you need to.|5 мин лёгкой разминки → упражнения → спокойное завершение. Сделай паузу, когда нужно.
+1184|marked|отмечено
+1185|Technique:|Техника:
+1186|Actual time, min|Фактическое время, мин
+1187|Finish and log the movement|Завершить и записать движение
+1188|We will log the time and the programme without invented calories. Later you can set the burn in the diary.|Запишем время и программу без выдуманных калорий. Позже можешь уточнить расход в дневнике.
+1189|First mark a completed exercise|Сначала отметь выполненное упражнение
+1190|exercises marked|упражнений отмечено
+1191|The workout is in your diary. A great step!|Тренировка в твоём дневнике. Отличный шаг!
+1192|Movement section|Раздел движения
+1193|🏋️ Workouts|🏋️ Тренировки
+1194|↗ My movement|↗ Моё движение
+1195|Choose movement for yourself.|Выбери движение для себя.
+1196|DAYMARK TRAINING · 14 PROGRAMMES|DAYMARK TRAINING · 14 ПРОГРАММ
+1197|Workouts for your day|Тренировки под твой день
+1198|Home, gym, walking and running · choose yours|Дом, зал, ходьба и бег · выбери своё
+8400|Side steps|Боковые шаги
+8401|Cardio · coordination|Кардио · координация
+8402|Step to the side and come back, without hurry.|Шагай в сторону и возвращайся, не торопясь.
+8403|Keep a comfortable pace and breathe freely.|Держи комфортный темп и свободно дыши.
+8404|Calf raises|Подъёмы на носки
+8405|Calves · balance|Икры · баланс
+8406|Hold a support, rise onto your toes and lower slowly.|Держись за опору, поднимайся на носки и медленно опускайся.
+8407|No bouncing; the support must be steady.|Без пружинящих рывков; опора должна быть устойчивой.
+8408|Clamshell|Раскрытие коленей лёжа
+8409|Glutes · stability|Ягодицы · стабилизация
+8410|Lie on your side with bent knees. Lift the top knee without turning the hips.|Ляг на бок с согнутыми коленями. Подними верхнее колено, не разворачивая таз.
+8411|The movement is small and controlled.|Движение небольшое и подконтрольное.
+8412|Side steps with a mini band|Боковые шаги с мини-лентой
+8413|Glutes · legs|Ягодицы · ноги
+8414|Put a mini band above the knees. Bend the legs slightly and take a few steps sideways.|Надень мини-ленту выше коленей. Слегка согни ноги и сделай несколько шагов в сторону.
+8415|Do not let the knees cave in; choose a resistance you can manage.|Колени не своди внутрь; выбери посильное сопротивление.
+8416|Band chest press|Жим эспандера от груди
+8417|Fix the band securely behind you, push the arms forward and return slowly.|Закрепи ленту сзади надёжно, вытолкни руки вперёд и медленно верни.
+8418|Check the anchor, do not arch the lower back.|Проверь крепление, не прогибай поясницу.
+8419|Dumbbell floor press|Жим гантелей лёжа на полу
+8420|Lie on the floor, bend the knees. Smoothly lift the dumbbells above the chest.|Ляг на пол, согни колени. Плавно подними гантели над грудью.
+8421|Lower the elbows with control, without hitting the floor.|Локти опускай подконтрольно, без удара о пол.
+8422|Bent-over dumbbell fly|Разведение гантелей в наклоне
+8423|Upper back · shoulders|Верх спины · плечи
+8424|With light dumbbells take the arms out to the sides without lifting the shoulders.|С лёгкими гантелями отведи руки в стороны, не поднимая плечи.
+8425|Do not swing the torso; start with a small weight.|Не раскачивай туловище; начни с небольшого веса.
+8426|Face pull|Тяга каната к лицу
+8427|Set the pulley roughly at face level. Pull the rope towards you with the elbows out.|Установи блок примерно на уровне лица. Потяни канат к себе локтями в стороны.
+8428|Do not lean back or pull with momentum.|Не отклоняйся назад и не тяни инерцией.
+8429|Chest-supported row machine|Тяга в тренажёре с опорой
+8430|Set the seat and the pad. Pull the handles with the elbows back.|Настрой сиденье и опору. Тяни рукояти локтями назад.
+8431|Do not lift the chest off the pad.|Не отрывай грудную клетку от опоры.
+8432|Leg extension machine|Разгибание ног в тренажёре
+8433|Front of the thigh|Передняя поверхность бедра
+8434|Set the pad and the seat. Smoothly straighten the legs and lower.|Настрой валик и сиденье. Плавно выпрями ноги и опусти.
+8435|Do not snap the knees straight; choose a light resistance.|Не разгибай колени резко; выбери лёгкое сопротивление.
+8436|Exercise bike at a comfortable pace|Велотренажёр в комфортном темпе
+8437|Set the seat height. Start easy, then keep a pace at which you can talk.|Настрой высоту сиденья. Начни легко, затем держи темп, в котором можешь говорить.
+8438|Do not chase the resistance number; stop if you feel dizzy.|Не гонись за цифрой сопротивления; прекрати при головокружении.
+8439|Calm breathing and finish|Спокойное дыхание и завершение
+8440|Slow the movement, even out the breathing, let the heart rate settle gradually.|Замедли движение, выровняй дыхание, дай пульсу постепенно успокоиться.
+8441|Do not hold your breath or force deep breaths.|Не задерживай дыхание и не форсируй глубину вдоха.
+8442|Thoracic opener|Раскрытие грудного отдела
+8443|Mobility · posture|Подвижность · осанка
+8444|Sitting or standing, gently turn the chest to the side and come back.|Сидя или стоя, мягко поверни грудную клетку в сторону и вернись.
+8445|Do not twist through back pain.|Не скручивайся через боль в спине.
+8446|Farmer’s walk with dumbbells|Ходьба с гантелями
+8447|Core · grip|Корпус · хват
+8448|Take dumbbells you can manage and walk slowly, keeping an even posture.|Возьми посильные гантели и пройдись медленно, сохраняя ровную осанку.
+8449|Do not lean sideways; clear the way of obstacles.|Не наклоняйся вбок; освободи путь от препятствий.
+8450|Quiet workout without jumps|Тихая тренировка без прыжков
+8451|For a flat|Для квартиры
+8452|2 × 10 / side|2 × 10 / сторона
+8453|2 × 6 / side|2 × 6 / сторона
+8454|Light strength after a break|Лёгкая силовая после паузы
+8455|Back to movement|Возвращение к движению
+8456|Stable core|Стабильный корпус
+8457|No crunches|Без скручиваний
+8458|2–3 × 8 / side|2–3 × 8 / сторона
+8459|Legs with a mini band|Ноги с мини-лентой
+8460|Mini band|Мини-лента
+8461|2 × 10 steps / side|2 × 10 шагов / сторона
+8462|Upper body with a band|Верх тела с лентой
+8463|Long band|Длинная лента
+8464|Dumbbells · leg day|Гантели · день ног
+8465|2 × 30–45 s|2 × 30–45 с
+8466|Dumbbells · upper body|Гантели · верх тела
+8467|Back, chest, shoulders|Спина, грудь, плечи
+8468|3 × 8–12 / arm|3 × 8–12 / рука
+8469|Gym · chest and shoulders|Зал · грудь и плечи
+8470|Upper body|Верх тела
+8471|Gym · back and rows|Зал · спина и тяги
+8472|Gym · legs without hurry|Зал · ноги без спешки
+8473|Exercise bike · steady pace|Велотренажёр · ровный темп
+8474|Gentle cardio|Мягкое кардио
+8475|5 min easy|5 мин легко
+8476|15 min moderate|15 мин умеренно
+8477|30 min of brisk walking|30 мин быстрой ходьбы
+8478|Walk|Прогулка
+8479|20 min brisk|20 мин бодро
+8480|A longer walk|Прогулка подольше
+8481|35 min comfortable|35 мин комфортно
+8482|Walking with short pick-ups|Ходьба с короткими ускорениями
+8483|Change of pace|Смена темпа
+8484|6 × 1 min brisk + 2 min calm|6 × 1 мин бодро + 2 мин спокойно
+8485|Recovery and mobility|Восстановление и подвижность
+8486|A day without strength load|День без силовой нагрузки
+8487|3 min|3 мин
+8488|matches your goal|соответствует твоей цели
+8489|a comfortable start|комфортный старт
+8490|good for a start|подходит для начала
+8491|fits into|укладывается в
+8492|this programme was done recently|эту программу уже делали недавно
+8493|after a recent strength session it is worth judging recovery|после недавней силовой стоит оценить восстановление
+8494|today you want lighter movement|сегодня хочется движения полегче
+8495|you marked tiredness after sleep|ты {отметила|отметил} усталость после сна
+8496|🏋️ SMART PICK · NO AI CHAT|🏋️ УМНЫЙ ПОДБОР · БЕЗ AI-ЧАТА
+8497|What suits you today?|Что подойдёт тебе сегодня?
+8498|Tell about your day. We will match the goal, equipment, time and earlier entries — and show the logic of the choice.|Расскажи о своём дне. Мы сопоставим цель, инвентарь, время и прошлые записи — и покажем логику выбора.
+8499|Be in shape / lose weight|Быть в форме / похудеть
+8500|Get stronger|Стать сильнее
+8501|Build endurance|Развить выносливость
+8502|Get back to movement|Вернуться к движению
+8503|Where I am now|Где я сейчас
+8504|Outdoors|На улице
+8505|Does not matter|Неважно
+8506|My equipment|Мой инвентарь
+8507|Band / expander|Резинка / эспандер
+8508|Any|Любой
+8509|Experience|Опыт
+8510|Starting / coming back|Начинаю / возвращаюсь
+8511|I train regularly|Тренируюсь регулярно
+8512|Time I have|Есть времени
+8513|15 min|15 мин
+8514|20 min|20 мин
+8515|30 min|30 мин
+8516|45 min|45 мин
+8517|60 min|60 мин
+8518|Energy today|Силы сегодня
+8519|An ordinary day|Обычный день
+8520|I want it lighter|Хочу полегче
+8521|PICKED FOR YOU ↗|ПОДОБРАНО ДЛЯ ТЕБЯ ↗
+8522|min ·|мин ·
+8523|You can change the choice below|Можешь изменить выбор ниже
+8524|You trained recently or marked tiredness. Judge how you feel and choose a lighter day if needed.|Ты недавно {тренировалась или отметила|тренировался или отметил} усталость. Оцени самочувствие и при необходимости выбери день полегче.
+8525|Open the plan|Открыть план
+8526|There is no plan for this combination yet|Под такую комбинацию пока нет плана
+8527|Change the place or the equipment. No random assignments.|Измени место или инвентарь. Никаких случайных назначений.
+8528|▶ Continue the unfinished workout|▶ Продолжить незавершённую тренировку
+8529|Cancel the unfinished workout|Отменить незавершённую тренировку
+8530|This is a pick by clear rules, not a diagnosis and not a personal prescription. With an injury, pregnancy or medical limits agree the plan with a specialist.|Это подбор по понятным правилам, не диагностика и не персональное назначение. При травме, беременности или медицинских ограничениях согласуй план со специалистом.
+8531|15–48 min|15–48 мин
+8532|PROGRAMMES|ПРОГРАММ
+8533|Smart pick · home, gym, walking and running|Умный подбор · дом, зал, ходьба и бег
+8534|The unfinished workout will be replaced with a new one. Start another programme?|Незавершённая тренировка будет заменена новой. Начать другую программу?
+8535|00 / PREPARATION|00 / ПОДГОТОВКА
+8536|Start with a warm-up.|Начни с разминки.
+8537|5 minutes of easy movement at a comfortable pace: walk around, move the shoulders and joints. No need to hurry.|5 минут лёгкого движения в комфортном темпе: пройдись, подвигай плечами и суставами. Не нужно торопиться.
+8538|I have warmed up →|Я {размялась|размялся} →
+8539|Your segment:|Твой отрезок:
+8540|. If it is uncomfortable, slow down.|. Если некомфортно — замедлись.
+8541|EXERCISE|УПРАЖНЕНИЕ
+8542|· SET|· ПОДХОД
+8543|SEGMENT DURATION|ДЛИТЕЛЬНОСТЬ ОТРЕЗКА
+8544|The timer gives a guide; confirm completion yourself.|Таймер подсказывает ориентир; подтверди выполнение {сама|сам}.
+8545|DO NOW|СДЕЛАЙ СЕЙЧАС
+8546|TECHNIQUE|ТЕХНИКА
+8547|Segment done|Отрезок выполнен
+8548|Set done|Подход выполнен
+8549|Skip the exercise|Пропустить упражнение
+8550|PAUSE / RECOVERY|ПАУЗА / ВОССТАНОВЛЕНИЕ
+8551|Rest|Отдых
+8552|The next set opens after the countdown. You can move on earlier or save the workout on pause if you need a longer rest.|Следующий подход откроется после отсчёта. Можешь перейти раньше или сохранить тренировку на паузе, если нужен отдых подольше.
+8553|I am ready to go on →|Я {готова|готов} дальше →
+8554|FINAL STEP|ФИНАЛЬНЫЙ ШАГ
+8555|Cool-down|Заминка
+8556|A few minutes of easy walking or calm movement. Recover your breathing. Today’s workout is already done — you do not have to “earn” it with extra load.|Несколько минут лёгкой ходьбы или спокойного движения. Восстанови дыхание. Сегодняшняя тренировка уже сделана — её не нужно «заслуживать» дополнительной нагрузкой.
+8557|Finish the workout ✓|Завершить тренировку ✓
+8558|DAYMARK / WORKOUT IN THE HISTORY|DAYMARK / ТРЕНИРОВКА В ИСТОРИИ
+8559|Workout finished|Тренировка завершена
+8560|The workout is logged in “My movement”, and today’s calendar has a workout mark.|Тренировка записана в «Моё движение», а сегодня в календаре появилась отметка тренировки.
+8561|sets|подходов
+8562|See the calendar ↗|Увидеть календарь ↗
+8563|My movement and entry|Моё движение и запись
+8564|A workout mark does not automatically cross off the whole daily goal.|Отметка тренировки не зачёркивает автоматически всю дневную цель.
+8565|FINISHED|ЗАВЕРШЕНО
+8566|WARM-UP|РАЗМИНКА
+8567|FINISH|ЗАВЕРШЕНИЕ
+8568|PAUSE|ПАУЗА
+8569|MOVEMENT IN PROGRESS|ДВИЖЕНИЕ В ПРОЦЕССЕ
+8570|Ⅱ Save and pause|Ⅱ Сохранить и поставить на паузу
+8571|No exercises done — no calendar entry added.|Упражнения не выполнены — запись в календарь не добавлена.
+8572|This day already has 100 activities. Delete an extra entry in the diary.|В этом дне уже 100 активностей. Удали лишнюю запись в дневнике.
+8573|sets ·|подходов ·
+8574|skipped|пропущено
+8575|Cancel the unfinished workout? No diary entry will be added.|Отменить незавершённую тренировку? Запись в дневник не добавится.
+8576|The workout is paused — come back when it suits you.|Тренировка на паузе — вернись, когда удобно.
+8577|The workout is saved on pause.|Тренировка сохранена на паузе.
+8578|Band curl|Сгибание рук с лентой
+8579|Arms|Руки
+8580|Press the elbows to the body and slowly bend the arms.|Прижми локти к туловищу и медленно согни руки.
+8581|Do not swing the body; choose a resistance you can manage.|Не раскачивай корпус; выбери посильное сопротивление.
+8582|Band hip hinge|Наклон с лентой
+8583|Band under the feet, push the hips back and return to standing.|Лента под стопами, отведи таз назад и вернись в стойку.
+8584|Keep the back neutral; do not pull through pain.|Держи нейтральное положение спины; не тяни через боль.
+8585|Band overhead press|Жим ленты над головой
+8586|Shoulders|Плечи
+8587|Smoothly straighten the arms overhead and lower.|Плавно выпрями руки над головой и опусти.
+8588|Do not arch the lower back; with shoulder discomfort choose another exercise.|Не прогибай поясницу; при дискомфорте в плече выбери другое упражнение.
+8589|Lift the dumbbells slowly without moving the torso.|Медленно поднимай гантели без движения туловища.
+8590|Elbows by the body, no jerking.|Локти у корпуса, без рывка.
+8591|Dumbbell lateral raise|Подъём гантелей в стороны
+8592|Lift light dumbbells to the sides to a comfortable height.|Подними лёгкие гантели в стороны до комфортной высоты.
+8593|Do not lift the shoulders to the ears or force the range.|Не поднимай плечи к ушам и не форсируй амплитуду.
+8594|Dumbbell triceps kickback|Разгибание руки с гантелью
+8595|With the other hand supported, smoothly straighten the elbow back.|С опорой на другую руку плавно выпрями локоть назад.
+8596|Do not swing or snap the elbow locked.|Не раскачивайся и не замыкай локоть резко.
+8597|Step-up on a low platform|Шаг на невысокую платформу
+8598|Put the foot on a steady low platform and step up.|Поставь стопу на устойчивую невысокую платформу и поднимись.
+8599|Make sure the platform does not slide; hold a support if needed.|Убедись, что платформа не скользит; при необходимости держись за опору.
+8600|Supported step back|Шаг назад с опорой
+8601|Take a small step back and return, holding a support.|Сделай небольшой шаг назад и вернись, держась за опору.
+8602|Keep your balance, reduce the range if needed.|Держи равновесие, уменьши амплитуду при необходимости.
+8603|Side plank from the knees|Боковая планка с коленей
+8604|Lean on the forearm and knees, lift the hips to a comfortable height.|Обопрись на предплечье и колени, подними таз на комфортную высоту.
+8605|Shoulder above the elbow; stop if it hurts.|Плечо над локтем; прекрати при боли.
+8606|Standing leg kickback|Отведение ноги стоя
+8607|Glutes · balance|Ягодицы · баланс
+8608|Hold a support and smoothly take the leg back.|Держись за опору и плавно отведи ногу назад.
+8609|Do not arch the lower back, the movement is small.|Не прогибай поясницу, движение небольшое.
+8610|Shoulder press machine|Жим плечами в тренажёре
+8611|Set the seat, take the handles and smoothly push up.|Настрой сиденье, возьми рукояти и плавно вытолкни вверх.
+8612|Do not snap the elbows locked; choose a weight you can manage.|Не замыкай локти резко; выбери посильный вес.
+8613|Shoulder press — adjusting the seat and handles. Ask a trainer to check the settings.|Жим плечами — регулировка сиденья и рукоятей. Попроси тренера проверить настройки.
+8614|Pec deck fly|Сведение рук в тренажёре
+8615|Chest|Грудь
+8616|Set the seat. Bring the handles together in front of the chest without a jerk.|Настрой сиденье. Сведи рукояти перед грудью без рывка.
+8617|Do not take the shoulders far back; choose a comfortable range.|Не заводи плечи далеко назад; выбери комфортный диапазон.
+8618|Pec deck — a machine for the chest muscles. The seat height sets the position of the handles.|Пек-дек — тренажёр для грудных мышц. Высота сиденья определяет положение рукоятей.
+8619|Hip abduction machine|Разведение ног в тренажёре
+8620|Glutes|Ягодицы
+8621|Set the seat and smoothly open the knees.|Настрой сиденье и плавно разведи колени.
+8622|Do not throw the torso back or add weight at the cost of technique.|Не откидывай корпус и не увеличивай вес ценой техники.
+8623|A hip abduction machine. Set the seat, pads and weight before you start.|Тренажёр для разведения бёдер. Настрой сиденье, упоры и вес перед стартом.
+8624|Hip adduction machine|Сведение ног в тренажёре
+8625|Inner thigh|Внутренняя поверхность бедра
+8626|Sit straight and smoothly bring the knees together.|Сядь ровно и плавно сведи колени.
+8627|Do not force the stretch; move comfortably.|Не форсируй растяжение; двигайся комфортно.
+8628|A hip adduction machine. Start with a light resistance.|Тренажёр для сведения бёдер. Начинай с лёгкого сопротивления.
+8629|Cable triceps pushdown|Разгибание рук на блоке
+8630|Press the elbows to the sides and smoothly lower the handle.|Прижми локти к бокам и плавно опусти рукоять.
+8631|Do not swing; check the cable attachment.|Не раскачивайся; проверь крепление троса.
+8632|A high pulley with a triceps handle. Check the carabiner and the height.|Верхний блок с рукоятью для трицепса. Проверь карабин и высоту.
+8633|Low cable curl|Сгибание рук на нижнем блоке
+8634|Standing steadily, smoothly bend the arms.|Стоя устойчиво, плавно согни руки.
+8635|Do not lean the torso back or pull with momentum.|Не отклоняй корпус назад и не тяни инерцией.
+8636|Low pulley — choose a handle and a light weight.|Нижний блок — выбери рукоять и лёгкий вес.
+8637|Supported squat in the Smith machine|Приседания с опорой в Смите
+8638|Before the exercise set the stoppers and ask to be shown the locking mechanism.|Перед упражнением настрой ограничители и попроси показать механизм фиксации.
+8639|No first try alone: the mechanisms differ between gyms.|Без первой попытки в одиночку: механизмы в разных залах отличаются.
+8640|Smith machine — a guided barbell. The first time ask a trainer to show the locking and the stoppers.|Машина Смита — штанга на направляющих. В первый раз попроси тренера показать фиксацию и упоры.
+8641|Back extension on the bench|Разгибание спины на скамье
+8642|Back · hips|Спина · таз
+8643|Set the pad to your height and rise only to a straight line of the torso.|Настрой опору по росту и поднимайся только до ровной линии туловища.
+8644|Do not overextend the back or work through pain.|Не переразгибай спину и не работай через боль.
+8645|Hyperextension — a bench with an adjustable pad for the thighs.|Гиперэкстензия — скамья с регулируемой опорой для бёдер.
+8646|Elliptical trainer|Эллиптический тренажёр
+8647|Cardio|Кардио
+8648|Start with a low resistance and keep a comfortable pace.|Начни с малого сопротивления и держи комфортный темп.
+8649|Hold the handles; stop if you feel dizzy.|Держись за рукояти; остановись при головокружении.
+8650|Elliptical — a smooth step on pedals with handles. Set the resistance and find the stop button.|Эллипс — плавный шаг на педалях с рукоятями. Настрой сопротивление и найди кнопку остановки.
+8651|Rowing machine|Гребной тренажёр
+8652|Start with a light resistance and a slow rhythm.|Начни с лёгкого сопротивления и медленного ритма.
+8653|Ask a trainer to show the order of leg and arm movement; do not pull with the back.|Попроси тренера показать последовательность движения ног и рук; не тяни спиной.
+8654|Rowing machine — the seat moves along a rail. The first session with an explanation of the technique.|Гребной тренажёр — сиденье движется по рельсу. Первый сеанс с объяснением техники.
+8655|Hold the rail and start at a slow pace.|Держись за поручень и начни с медленного темпа.
+8656|Do not put your feet on the edge of the step; watch how you feel.|Не ставь ноги на край ступеньки; следи за самочувствием.
+8657|Stepper / stairs — first find the start and stop buttons and the rails.|Степпер / лестница — сначала найди кнопки старта, остановки и поручни.
+8658|Easy bike ride|Спокойная езда на велосипеде
+8659|Start easy and choose a route without hurry.|Начни легко и выбери маршрут без спешки.
+8660|A helmet and the traffic rules; stop if you feel dizzy.|Шлем и правила дорожного движения; остановись при головокружении.
+8661|Dance movement|Танцевальное движение
+8662|Move to the music at your own pace.|Двигайся под музыку в своём темпе.
+8663|Clear the floor of obstacles and do not work through pain.|Убери препятствия с пола и не работай через боль.
+8664|Gentle ankle mobility|Мягкая подвижность голени
+8665|By a wall smoothly shift the weight forward and come back.|У стены плавно перенеси вес вперёд и вернись.
+8666|Do not bounce or pull through pain.|Не пружинь и не тяни через боль.
+8667|Whole body in 20 min|Всё тело за 20 мин
+8668|A short day|Короткий день
+8669|Whole body · extended version|Всё тело · расширенная версия
+8670|More time|Больше времени
+8671|Balance and gentle strength|Баланс и мягкая сила
+8672|Calm pace|Спокойный темп
+8673|Back and posture|Спина и осанка
+8674|3 × 8 / side|3 × 8 / сторона
+8675|Glutes without jumps|Ягодицы без прыжков
+8676|2 × 12 / side|2 × 12 / сторона
+8677|Arms and core without equipment|Руки и корпус без инвентаря
+8678|2 × 20 s / side|2 × 20 с / сторона
+8679|Cardio at home without jumps|Кардио дома без прыжков
+8680|No noise|Без шума
+8681|10 min comfortable|10 мин комфортно
+8682|5 min optional|5 мин по желанию
+8683|Dancing at your own pace|Танцы в своём темпе
+8684|To music|Под музыку
+8685|20 min comfortable|20 мин комфортно
+8686|Whole body with a band|Всё тело с лентой
+8687|Arms with a band|Руки с лентой
+8688|Mini band · a calm day|Мини-лента · спокойный день
+8689|Light resistance|Лёгкое сопротивление
+8690|2 × 8 steps / side|2 × 8 шагов / сторона
+8691|Dumbbells · whole body|Гантели · всё тело
+8692|Full programme|Полная программа
+8693|3 × 10 / arm|3 × 10 / рука
+8694|2 × 40 s|2 × 40 с
+8695|Dumbbells · 25 min|Гантели · 25 мин
+8696|A quick block|Быстрый блок
+8697|2 × 8 / arm|2 × 8 / рука
+8698|2 × 30 s|2 × 30 с
+8699|Dumbbells · arms and shoulders|Гантели · руки и плечи
+8700|Dumbbells · a long leg day|Гантели · длинный день ног
+8701|3 × 8 / leg|3 × 8 / нога
+8702|First 25 min in the gym|Первые 25 мин в зале
+8703|Getting to know the machines|Знакомство с тренажёрами
+8704|Gym · whole body for a start|Зал · всё тело для начала
+8705|With machines|С тренажёрами
+8706|Gym · whole body 60 min|Зал · всё тело 60 мин
+8707|Gym · lower body A|Зал · нижняя часть A
+8708|Gym · lower body B|Зал · нижняя часть B
+8709|Gym · upper body A|Зал · верхняя часть A
+8710|Chest and back|Грудь и спина
+8711|Gym · upper body B|Зал · верхняя часть B
+8712|Gym · machine circuit|Зал · круг тренажёров
+8713|Elliptical · 20 min|Эллипс · 20 мин
+8714|Cardio zone|Кардиозона
+8715|4 min easy|4 мин легко
+8716|12 min moderate|12 мин умеренно
+8717|Elliptical · 40 min|Эллипс · 40 мин
+8718|30 min comfortable|30 мин комфортно
+8719|Treadmill · 40 min walk|Дорожка · ходьба 40 мин
+8720|30 min brisk|30 мин бодро
+8721|Treadmill · 20 min|Дорожка · 20 мин
+8722|12 min comfortable|12 мин комфортно
+8723|Stair climber · start|Лестничный тренажёр · старт
+8724|Rowing machine · introduction|Гребной тренажёр · знакомство
+8725|Exercise bike · 40 min|Велотренажёр · 40 мин
+8726|30 min moderate|30 мин умеренно
+8727|Walk · 20 min|Прогулка · 20 мин
+8728|Start small|Начни с малого
+8729|Walk · an hour|Прогулка · час
+8730|A longer route|Маршрут подлиннее
+8731|50 min comfortable|50 мин комфортно
+8732|Run and walk · 20 min|Бег и ходьба · 20 мин
+8733|Gradually|Постепенно
+8734|4 × 1 min easy jog + 2 min walk|4 × 1 мин лёгкой пробежки + 2 мин ходьбы
+8735|Bike · 30 min|Велосипед · 30 мин
+8736|6 × 1 min easy jog + 2 min walk|6 × 1 мин лёгкой пробежки + 2 мин ходьбы
+8737|20 min moderate|20 мин умеренно
+8738|Treadmill · 15 min|Дорожка · 15 мин
+8739|A short visit|Короткий визит
+8740|3 min easy|3 мин легко
+8741|9 min comfortable|9 мин комфортно
+8742|Walk · 15 min|Прогулка · 15 мин
+8743|A short route|Короткий маршрут
+8744|Movement at home · 15 min|Домашнее движение · 15 мин
+8745|Mix different things|Сочетать разное
+8746|Only walking / light movement|Только ходьба / лёгкое движение
+8747|Strength|Силовые
+8748|Band / loops|Лента / резинки
+8749|movement for your goal without chasing “burned” calories|движение для твоей цели без погони за «сожжёнными» калориями
+8750|to support strength and endurance|для поддержания силы и выносливости
+8751|matches the chosen goal|соответствует выбранной цели
+8752|What do you want from movement?|Чего ты хочешь от движения?
+8753|The goal and what you really like. We do not make you run if you only want to walk.|Цель и то, что тебе действительно нравится. Не заставляем бегать, если хочется только ходить.
+8754|What I like|Что я люблю
+8755|Where and how much is convenient?|Где и сколько удобно?
+8756|Gym, home or walks. The time and number of days can be changed at any moment.|Зал, дом или прогулки. Время и количество дней можно изменить в любой момент.
+8757|Where to train|Где тренироваться
+8758|Equipment|Инвентарь
+8759|My experience|Мой опыт
+8760|Time per session|Время на сессию
+8761|Days per week|Дней в неделю
+8762|2 days|2 дня
+8763|3 days|3 дня
+8764|4 days|4 дня
+8765|5 days|5 дней
+8766|What to consider for safety?|Что учесть для безопасности?
+8767|No need to describe a diagnosis. If there are limits, the app will not “assign” a load automatically.|Не нужно описывать диагноз. Если есть ограничения, приложение не будет «назначать» нагрузку автоматически.
+8768|Well-being / limits|Самочувствие / ограничения
+8769|No known limits|Известных ограничений нет
+8770|Not sure, or coming back after a break|Не {уверена|уверен} или возвращаюсь после паузы
+8771|An injury, pregnancy, illness or another medical limit|Травма, беременность, заболевание или другое медицинское ограничение
+8772|This is not a medical questionnaire. With unusual symptoms stop the exercise. With medical limits agree the plan with a doctor or physiotherapist.|Это не медицинский опросник. При необычных симптомах прекрати упражнение. При медицинских ограничениях согласуй план с врачом или физическим терапевтом.
+8773|DAYMARK TRAINING / SETTINGS|DAYMARK TRAINING / НАСТРОЙКИ
+8774|🏋️ YOUR PLAN|🏋️ ТВОЙ ПЛАН
+8775|← Back|← Назад
+8776|Save my plan ✓|Сохранить мой план ✓
+8777|Next →|Дальше →
+8778|Your preferences are saved. The week’s plan is updated.|Твои предпочтения сохранены. План недели обновлён.
+8779|YOUR MOVEMENT / NEXT 7 DAYS|ТВОЁ ДВИЖЕНИЕ / СЛЕДУЮЩИЕ 7 ДНЕЙ
+8780|A plan that adapts.|План, который подстраивается.
+8781|Let’s start with you.|Начнём с тебя.
+8782|days/week|дня/неделю
+8783|Answer a few questions — we will build a week of workouts you really want to do.|Ответь на несколько вопросов — соберём неделю из тренировок, которые реально хочется делать.
+8784|Change the goal and preferences ↗|Изменить цель и предпочтения ↗
+8785|Set up my movement →|Настроить моё движение →
+8786|No plan is assigned automatically.|План не назначен автоматически.
+8787|You marked medical limits. Agree the allowed load with a specialist. After that you can choose a familiar exercise by hand; the app does not know your contraindications.|Ты {отметила|отметил} медицинские ограничения. Согласуй допустимую нагрузку со специалистом. После этого можно выбрать знакомое упражнение вручную; приложение не знает твоих противопоказаний.
+8788|✓ Logged in the diary|✓ Записано в дневник
+8789|Between sessions — recovery or comfortable movement. The plan does not change mid-week; the next one will take the entries into account. This is an example, not a medical prescription.|Между сессиями — восстановление или комфортное движение. План не меняется посреди недели; следующий учтёт записи. Это пример, не медицинское назначение.
+8790|There is no ready combination for these settings yet. Change the place or the equipment.|Под эти параметры пока нет готовой комбинации. Измени место или инвентарь.
+8791|01 / FOOD|01 / ПИТАНИЕ
+8792|My calorie and macro guide|Мой ориентир калорий и БЖУ
+8793|kcal for this day, movement included|ккал на этот день, вместе с движением
+8794|One plan for the whole app|Один план для всего приложения
+8795|02 / FOOD IDEAS|02 / ИДЕИ ЕДЫ
+8796|What to cook this week?|Что приготовить на этой неделе?
+8797|Dishes for the same number as the day.|Блюда под ту же цифру, что и день.
+8798|LIBRARY /|БИБЛИОТЕКА /
+8799|PROGRAMMES|ПРОГРАММЫ
+8800|Strength at home and in the gym, a cardio zone and outdoor routes. Filter and open the full sequence.|Силовые дома и в зале, кардиозона и маршруты на улице. Фильтруй и открывай полную последовательность.
+8801|15–60 min|15–60 мин
+8802|Your movement plan for the week|Твой план движения на неделю
+8803|Wishes, workouts and an interactive player|Пожелания, тренировки и интерактивный плеер
+8804|Leg press — set the seat, platform and locks. Ask the gym staff to show the mechanism before the first try.|Жим ногами — настрой сиденье, платформу и фиксаторы. Попроси сотрудника зала показать механизм перед первой попыткой.
+8805|Lat pulldown — set the seat height and the leg pad; choose a light weight to get acquainted.|Верхний блок — настрой высоту сиденья и валик для ног; выбери лёгкий вес для знакомства.
+8806|Chest press — handles roughly at mid-chest level. Set the seat and the weight.|Жим от груди — рукояти примерно на уровне середины груди. Настрой сиденье и вес.
+8807|Leg curl — adjust the seat and the pad, do not work through knee discomfort.|Сгибание ног — отрегулируй сиденье и валик, не работай через дискомфорт в колене.
+8808|Treadmill — first find the stop button and the safety key. Start with slow walking; an incline is optional.|Дорожка — сначала найди кнопку остановки и аварийный ключ. Начни с медленной ходьбы; наклон необязателен.
+8809|Exercise bike — set the seat so the pedals turn comfortably; start with a light resistance.|Велотренажёр — настрой сиденье, чтобы педали вращались комфортно; начни с лёгкого сопротивления.
+8810|An animated 3D-style diagram of the movement; not an exact 3D demonstration of technique|Анимированная объёмная схема движения; не является точной 3D-демонстрацией техники
+8811|● MOVEMENT CONTROL|● КОНТРОЛЬ ДВИЖЕНИЯ
+8812|↗ CALM PACE|↗ СПОКОЙНЫЙ ТЕМП
+8813|An animated diagram · a guide for direction, not a replacement for a trainer|Объёмная анимированная схема · ориентир направления, не замена тренера
+8814|The player will have an animated diagram and short tips. It shows the direction of the movement but does not check your technique.|В плеере будет анимированная объёмная схема и короткие подсказки. Она показывает направление движения, но не проверяет твою технику.
+8815|exercises · 5 min warm-up|упражнения · разминка 5 мин
+8816|stages ·|этапы ·
+8817|an easy start in the programme|лёгкий старт в программе
+8818|5 min warm-up|разминка 5 мин
+8819|The animated diagram illustrates the direction. It does not check joint positions; for complex technique ask a trainer to show the exercise.|Анимированная объёмная схема иллюстрирует направление. Она не проверяет положение суставов; для сложной техники попроси тренера показать упражнение.
+8820|PREPARATION / 5 MIN|ПОДГОТОВКА / 5 МИН
+8821|Warm-up|Разминка
+8822|easy walking + gentle movements of the shoulders and joints|лёгкая ходьба + мягкие движения плечами и суставами
+8823|Continue to exercise 01|Продолжить к упражнению 01
+8824|You can move on earlier or take more time. The timer is a guide, not a demand.|Можешь перейти раньше или взять больше времени. Таймер — ориентир, не принуждение.
+8825|CALM FINISH|СПОКОЙНОЕ ЗАВЕРШЕНИЕ
+8826|MAIN SEGMENT|ОСНОВНОЙ ОТРЕЗОК
+8827|SEGMENT TIME|ВРЕМЯ ОТРЕЗКА
+8828|SET|ПОДХОД
+8829|TASK|ЗАДАНИЕ
+8830|REPS / TIME|ПОВТОРОВ / ВРЕМЯ
+8831|◈ How to set up the machine?|◈ Как настроить тренажёр?
+8832|WHAT TO DO|ЧТО ДЕЛАТЬ
+8833|Keep this segment at a comfortable pace.|Держи этот отрезок в комфортном темпе.
+8834|Pain is a signal to stop. Skip the exercise or pause. The diagram does not check technique.|Боль — сигнал остановиться. Пропусти упражнение или поставь на паузу. Схема не проверяет технику.
+8835|I do not have this ·|Нет этого ·
+8836|until the next set|до следующего подхода
+8837|You can move on earlier. If you need longer, pause the workout.|Можешь перейти раньше. Если нужно дольше — поставь тренировку на паузу.
+8838|I am ready to go on|Я {готова|готов} дальше
+8839|FINAL STAGE / 2 MIN|ФИНАЛЬНЫЙ ЭТАП / 2 МИН
+8840|CALM MOVEMENT|СПОКОЙНОЕ ДВИЖЕНИЕ
+8841|easy walking or movement at a comfortable pace|лёгкая ходьба или движение в комфортном темпе
+8842|Finish the workout|Завершить тренировку
+8843|The entry in “My movement” is saved. Today’s calendar has your workout mark.|Запись в «Моё движение» сохранена. Сегодня в календаре — твоя отметка тренировки.
+8844|We do not cross off the daily goal automatically: that is your decision.|Дневную цель не зачёркиваем автоматически: это твоё решение.
+8845|DONE|ГОТОВО
+8846|REST|ОТДЫХ
+8847|WORKOUT|ТРЕНИРОВКА
+8848|The plan does not assign workouts. Start only if it is already agreed with your doctor.|План не назначает тренировки. Начинай только если это уже согласовано с врачом.
+8849|▶ Continue|▶ Продолжить
+8850|Ⅱ Pause · save progress|Ⅱ Пауза · сохранить прогресс
+9177|A gentle start at home|Мягкий старт дома
+9178|Legs without equipment|Ноги без инвентаря
+9179|Lower body|Нижняя часть
+9180|Core and balance|Корпус и равновесие
+9181|Movement control|Контроль движения
+9182|Legs with a band|Ноги с резинкой
+9183|Back and arms with a band|Спина и руки с резинкой
+9184|Dumbbells · legs and glutes|Гантели · ноги и ягодицы
+9185|First circuit in the gym|Первый круг в зале
+9186|Getting to know the gym|Знакомство с залом
+9187|Gym · back and arms|Зал · спина и руки
+9188|Gym · legs and glutes|Зал · ноги и ягодицы
+9189|Gym · chest and shoulders|Зал · грудь и плечи
+9190|Exercise bike · 25 min|Велотренажёр · 25 мин
+9191|Comfortable cardio|Комфортное кардио
+9192|15 min comfortable|15 мин комфортно
+9193|Walk · 30 min|Прогулка · 30 мин
+9194|My own pace|Свой темп
+9195|Walk · 40 min|Прогулка · 40 мин
+9196|A flat route|Ровный маршрут
+9197|Walk · 45 min|Прогулка · 45 мин
+9198|Run + walk · 30 min|Бег + ходьба · 30 мин
+9199|No hurry|Без спешки
+9200|5 × 2 min easy jog + 2 min walk|5 × 2 мин лёгкой пробежки + 2 мин ходьбы
+9547|Ⅱ Pause the music|Ⅱ Пауза музыки
+9548|▶ Turn on the music|▶ Включить музыку
+9549|◉ Voice is on|◉ Голос включён
+9550|◉ Voice tips|◉ Голосовые подсказки
+9551|♫ playing|♫ играет
+9552|♫ off|♫ выключено
+9553|voice is on|голос включён
+9554|voice is off|голос выключен
+9555|Warm-up. Start with easy walking and gentle shoulder movements. Move at a comfortable pace.|Разминка. Начни с лёгкой ходьбы и мягких движений плечами. Двигайся в комфортном темпе.
+9556|. Set|. Подход
+9557|Time to rest. Recover your breathing. Tap next when you are ready.|Время передохнуть. Восстанови дыхание. Нажми дальше, когда будешь {готова|готов}.
+9558|The final stage. Gradually slow down and recover your breathing.|Финальный этап. Постепенно замедли движение и восстанови дыхание.
+9559|Workout sound|Звук тренировки
+9560|Rhythm|Ритм
+9561|Calm|Спокойный
+9562|Energetic|Энергичный
+9563|Volume|Громкость
+9564|Music volume|Громкость музыки
+9565|The music is created in DAYMARK without third-party tracks. The voice reads the tips of this exercise; the quality of the voice depends on the device.|Музыка создаётся в DAYMARK без сторонних треков. Голос читает подсказки этого упражнения; качество голоса зависит от устройства.
+9566|This browser does not support music in a workout.|Этот браузер не поддерживает музыку в тренировке.
+9567|Could not turn on the sound on this device.|Не удалось включить звук на этом устройстве.
+9568|Voice tips are not available in this browser.|Голосовые подсказки недоступны в этом браузере.

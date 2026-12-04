@@ -1,0 +1,426 @@
+10415|): the menu is built for a calm ≈ 1,800 kcal as an example of portions, not as a requirement.|): меню собрано на спокойные ≈ 1 800 ккал как пример порций, не как норма.
+10416|Without age, height, weight and sex there is no number: the menu shows portions, not a set amount.|Без возраста, роста, веса и пола цифры нет: меню показывает порции, а не норму.
+10417|lunch|обед
+10418|dinner|ужин
+10419|snack|перекус
+10420|for|на
+10421|instead of the usual dish there is “|вместо привычного блюда стоит «
+10422|no usual dish was found|привычного блюда не нашлось
+10423|Allergies and bans removed the usual dishes from the shelf.|Аллергии и запреты убрали привычные блюда с полки.
+10424|. This is a dish from another shelf, not a sex mistake. The portion is already fitted to the daily number.|. Это блюдо с другой полки, не ошибка пола. Порция уже подогнана под дневную цифру.
+10425|There are few recipes in the database for these conditions — the plan is for|Для этих условий в базе мало рецептов — план на
+10426|days. Below is what can be relaxed.|дня. Ниже — что можно ослабить.
+11057|Daymark recipe|рецепт Daymark
+11058|venue|заведение
+11059|raw|в сыром виде
+11060|cooked|в готовом виде
+11061|dry|в сухом виде
+11062|↺ Repeat yesterday’s|↺ Повторить вчерашний
+11063|Still empty|Пока пусто
+11064|Add to:|Добавить в:
+11065|Eaten|Съедено
+11066|Left|Осталось
+11067|Above the guide|Сверх ориентира
+11068|Calculate ↗|Посчитать ↗
+11069|for movement|за движение
+11070|. The total is incomplete.|. Итог неполный.
+11071|glasses|стакана
+11072|glasses|стаканов
+11073|l · one mark is 250 ml|л · одна отметка 250 мл
+11074|Tap ＋ next to a meal. The search opens right away, and each added product is saved by itself.|Нажми ＋ возле приёма. Поиск откроется сразу, каждый добавленный продукт сохраняется сам.
+11075|🍳 Ideas for what to cook ↗|🍳 Идеи, что приготовить ↗
+11076|📷 Photo of the plate ↗|📷 Фото тарелки ↗
+11077|▥ Scan a barcode ↗|▥ Сканировать штрихкод ↗
+11078|▤ From the label ↗|▤ По этикетке ↗
+11079|The guide is not a limit. Movement is not added to food automatically; the single number of the day already includes it where there is a reason.|Ориентир — не лимит. Движение не добавляется к еде автоматически; одна цифра дня уже учитывает его там, где есть основание.
+11080|In this meal ·|В этом приёме ·
+11081|· P|· Б
+11082|=|=
+11083|=|=
+11084|fruit|фрукты
+11085|Build a drink from its ingredients|Собрать напиток по составу
+11086|coffee with milk, tea, wine — by ml|кофе с молоком, чай, вино — по мл
+11087|Recent|Недавнее
+11088|Favourites|Любимое
+11089|My own product|Свой продукт
+11090|from a label or a menu, per 100 g or ml|по этикетке или меню, на 100 г или мл
+11091|Recent and favourite items will appear after the first entries.|Недавнее и любимое появятся после первых записей.
+11092|Nothing found for “|Ничего не нашли для «
+11093|Try a shorter word or another spelling: “boiled chicken”, “tomato”, “cottage cheese 5%”.|Попробуй слово покороче или другое написание: «курица варёная», «помидор», «творог 5%».
+11094|＋ Create my own product “|＋ Создать свой продукт «
+11095|Similar by the word “|Похоже по слову «
+11096|Similar to what you are looking for. Check the name.|Похоже на то, что ты ищешь. Проверь название.
+11097|Shown:|Показано
+11098|. Refine the query.|. Уточни запрос.
+11099|Still searching packaged products…|Ищу ещё в фасованных продуктах…
+11100|The packaged database cannot be opened right now. The common products above are available.|Фасованную базу сейчас не открыть. Обычные продукты выше доступны.
+11101|From packs · Open Food Facts|Из упаковок · Open Food Facts
+11102|There is nothing like this among common products. Packaged goods are below.|Среди обычных продуктов такого нет. Ниже есть товары из упаковок.
+11103|½ portion|½ порции
+11104|1 portion|1 порция
+11105|2 portions|2 порции
+11106|← Back to search|← Назад к поиску
+11107|entry in the meal|запись в приёме
+11108|millilitres|миллилитры
+11109|portions|порции
+11110|grams|граммы
+11111|barcode|штрихкод
+11112|. Range:|. Диапазон:
+11113|kcal per 100|ккал на 100
+11114|Per 100|На 100
+11115|/ portion|/ порцию
+11116|Your portion|Твоя порция
+11117|Oil or butter on top ·|Масло сверху ·
+11118|＋ Oil or butter on top|＋ Масло сверху
+11119|Only what is not counted in the product. In fried food with the word “fried” the oil is already inside.|Только то, что не учтено в продукте. В жареном со словом «жареное» масло уже внутри.
+11120|Grams of oil|Граммов масла
+11121|a thin layer|тонкий слой
+11122|Remove from the meal|Удалить из приёма
+11123|＋ Add to:|＋ Добавить в:
+11124|Source ↗|Источник ↗
+11125|pcs|шт
+11126|tablespoons|столовые ложки
+11127|teaspoons|чайные ложки
+11128|pieces|кусочки
+11129|scoops|скупы
+11130|shots|шоты
+11131|bagels|бублики
+11132|gingerbreads|пряники
+11133|curd bars|сырки
+11134|chebureks|чебуреки
+11135|potato pancakes|драники
+11136|crêpes|блины
+11137|=|=
+11138|=|=
+11139|=|=
+11140|· oil|· масло
+11141|Done|Готово
+11142|A product, a dish or a drink…|Продукт, блюдо или напиток…
+11143|Clear|Очистить
+11144|Scan a barcode|Сканировать штрихкод
+11145|DIARY /|ДНЕВНИК /
+11146|Barcode|Штрихкод
+11147|will be saved with the product: next time the scanner will find it by itself.|сохранится с продуктом: в следующий раз сканер найдёт его сам.
+11148|Numbers from the label or the menu, per 100 g or 100 ml. Leave the unknown empty — we will not put in a zero.|Цифры с этикетки или из меню, на 100 г или 100 мл. Неизвестное оставь пустым — мы не подставим ноль.
+11149|from the label|с этикетки
+11150|Brand or venue|Бренд или заведение
+11151|Unit|Единица
+11152|Kcal per 100|Ккал на 100
+11153|Save and set the portion|Сохранить и указать порцию
+11154|Check the name, calories and portion.|Проверь название, калории и порцию.
+11155|Protein, fat and carbs together cannot exceed 100 g.|Белки, жиры и углеводы вместе не могут превышать 100 г.
+11156|Saved. The kcal do not match the macros — check the label.|Сохранено. Ккал не сходятся с БЖУ — сверь этикетку.
+11157|The product is in your database. Set the portion.|Продукт в твоей базе. Укажи порцию.
+11158|This day already has 300 entries|В этом дне уже 300 записей
+11159|Enter the amount.|Укажи количество.
+11160|in the meal “|в приёме «
+11161|This day already has too many entries|В этом дне уже слишком много записей
+11162|↺ Yesterday’s|↺ Вчерашний
+11163|repeated ·|повторено ·
+11164|The entry is updated|Запись обновлена
+11165|Delete “|Удалить «
+11166|” from the meal?|» из приёма?
+11167|Deleted|Удалено
+11168|FOOD / TODAY|ПИТАНИЕ / СЕГОДНЯ
+11169|DRINKS|НАПИТКИ
+11170|The total is incomplete.|Итог неполный.
+11171|Repeat yesterday’s breakfast|Повторить вчерашний завтрак
+11172|Repeat yesterday’s lunch|Повторить вчерашний обед
+11173|Repeat yesterday’s dinner|Повторить вчерашний ужин
+11174|Repeat yesterday’s snack|Повторить вчерашний перекус
+11175|Repeat yesterday’s drinks|Повторить вчерашние напитки
+11176|Yesterday’s|Вчерашний
+11177|repeated|повторено
+11178|one mark is 250 ml|одна отметка 250 мл
+11179|Ideas for what to cook ↗|Идеи, что приготовить ↗
+11180|Photo of the plate ↗|Фото тарелки ↗
+11181|From the label ↗|По этикетке ↗
+11182|Nothing found for|Ничего не нашли для
+11183|Create my own product|Создать свой продукт
+11184|Similar by the word|Похоже по слову
+11185|Refine the query.|Уточни запрос.
+11186|Back to search|Назад к поиску
+11187|Range:|Диапазон:
+11188|per 100 g|на 100 г
+11189|per 100 ml|на 100 мл
+11190|How much, ml|Сколько, мл
+11191|How much, g|Сколько, г
+11192|How much, portions|Сколько, порц.
+11193|Per 100 g|На 100 г
+11194|Per 100 ml|На 100 мл
+11195|Oil or butter on top|Масло сверху
+11196|Add to: breakfast|Добавить в: завтрак
+11197|Add to: lunch|Добавить в: обед
+11198|Add to: dinner|Добавить в: ужин
+11199|Add to: snack|Добавить в: перекус
+11200|Add to: drinks|Добавить в: напитки
+11201|in the meal|в приёме
+11202|This is already in the meal “|Это уже есть в приёме «
+11203|Logged in “|Записано в «
+11436|Label data from the Open Food Facts community. Check your pack: ingredients and recipe may change.|Данные этикетки от сообщества Open Food Facts. Сверь свою упаковку: состав и рецептура могут измениться.
+11437|Open Food Facts has no calories for this product, so they are calculated from protein, fat and carbs. Check against the pack.|В Open Food Facts для этого товара нет калорий, поэтому они посчитаны из белков, жиров и углеводов. Сверь с пачкой.
+11438|The live camera cannot be opened here. Take a photo of the code or type the digits.|Живую камеру здесь не открыть. Сфотографируй код или введи цифры.
+11439|Point the frame at a barcode or QR. I will find it myself.|Наведи рамку на штрихкод или QR. Найду сам.
+11440|The camera is not allowed. Take a photo of the code with the button below or type the digits.|Камера не разрешена. Сфотографируй код кнопкой ниже или введи цифры.
+11441|The live camera cannot be opened right now. Take a photo of the code or type the digits.|Живую камеру сейчас не открыть. Сфотографируй код или введи цифры.
+11442|A photo of the barcode is needed.|Нужно фото штрихкода.
+11443|Reading the code from the photo…|Читаю код с фото…
+11444|I cannot see a code in the photo. Shoot closer, straight and without glare, or type the digits under the bars.|Не вижу кода на фото. Сними ближе, ровно и без бликов или введи цифры под полосками.
+11445|Could not open the photo. Try again.|Не удалось открыть фото. Попробуй ещё раз.
+11446|This is a QR with a link, it has no product code. Point at the barcode with bars.|Это QR со ссылкой, в нём нет кода товара. Наведи на штрихкод с полосками.
+11447|The code was read with an error. Hold steadier or type the digits.|Код прочитался с ошибкой. Держи ровнее или введи цифры.
+11448|This code has no product number. Point at the barcode with bars.|В этом коде нет номера товара. Наведи на штрихкод с полосками.
+11449|Code|Код
+11450|. Looking for the product…|. Ищу продукт…
+11451|Found:|Нашёл:
+11452|. The numbers in the database are doubtful, check against the pack.|. Цифры в базе сомнительные, сверь с пачкой.
+11453|No network|Нет сети
+11454|The product is found, but without calories|Товар нашёлся, но без калорий
+11455|This product is not in the database yet|Этого товара ещё нет в базе
+11456|It is not in the phone’s database, and without the internet the wider database cannot be asked.|В базе в телефоне его нет, а без интернета более широкую базу не спросить.
+11457|In Open Food Facts this is “|В Open Food Facts это «
+11458|”, but nobody has entered the calories there yet.|», но калории туда ещё никто не внёс.
+11459|It is neither in the phone’s database nor in Open Food Facts.|Его нет ни в базе телефона, ни в Open Food Facts.
+11460|You can enter the numbers from the label once, and the product will stay among yours.|Можно внести цифры с этикетки один раз, и продукт останется в твоих.
+11461|Enter from the label|Внести с этикетки
+11462|Scan another code|Сканировать другой код
+11463|BARCODE / QR|ШТРИХКОД / QR
+11464|Point at the code|Наведи на код
+11465|A barcode on the pack or a QR with a product code. I will find the product and fill in the calories per 100 g.|Штрихкод на упаковке или QR с кодом товара. Найду продукт и подставлю калории на 100 г.
+11466|Opening the camera…|Открываю камеру…
+11467|Take a photo of the code|Сфотографировать код
+11468|Or the digits under the bars|Или цифры под полосками
+11469|Find|Найти
+11470|Database on the phone:|База в телефоне:
+11471|products, works offline. If a product is not there, I ask Open Food Facts by the code number only.|товаров, работает без сети. Если товара там нет, спрашиваю Open Food Facts только по номеру кода.
+11472|The code must have 8, 12, 13 or 14 digits.|В коде должно быть 8, 12, 13 или 14 цифр.
+11473|The last digit does not match. Check the digits under the bars.|Последняя цифра не сходится. Проверь цифры под полосками.
+11491|DAYMARK ASSISTANT|ПОМОЩНИК DAYMARK
+11492|Open the calendar|Открыть календарь
+11493|Calendar ↓|Календарь ↓
+11494|view and add food|посмотреть и добавить еду
+11495|add food|добавить еду
+11496|Add food ↗|Добавить еду ↗
+11497|Goal calendar|Календарь цели
+11498|The whole path|Весь путь
+11499|crossed off out of|зачёркнуто из
+11500|days until your date|дней до твоей даты
+11501|Tap a date to cross it off|Коснись даты, чтобы её зачеркнуть
+11502|Change the mark|Изменить отметку
+11503|DAYMARK / YOUR GOAL|DAYMARK / ТВОЯ ЦЕЛЬ
+11504|See the progress|Увидеть прогресс
+11505|CHOSEN DAY|ВЫБРАННЫЙ ДЕНЬ
+11506|What is already eaten?|Что уже съедено?
+11507|guide for the day|ориентир на день
+11508|The guide is not set yet|Ориентир ещё не задан
+11509|Take a photo of food|Сфотографировать еду
+11510|WORKOUT / FOR TODAY|ТРЕНИРОВКА / НА СЕГОДНЯ
+11511|Choose a workout|Выбрать тренировку
+11512|Home, gym or a walk · exercises and player|Дом, зал или прогулка · упражнения и плеер
+11513|MOVEMENT + RECOVERY /|ДВИЖЕНИЕ + ВОССТАНОВЛЕНИЕ /
+11514|Steps, workouts, sleep|Шаги, тренировки, сон
+11515|Movement details|Детали движения
+11516|entered for the day|внесено за день
+11517|Add steps|Добавить шаги
+11518|Active kcal|Активные ккал
+11519|No estimate yet|Оценки ещё нет
+11520|from the watch, by hand|с часов, вручную
+11521|from logged movement|по записанному движению
+11522|activity|активность
+11523|activities|активностей
+11524|Add activity|Добавить активность
+11525|this night’s entry|запись этой ночи
+11526|We show only entered data. Steps are not turned into calories, and workout burn is not added on top of the watch’s daily number.|Показываем только внесённые данные. Шаги не превращаем в калории и не добавляем расход тренировок поверх дневного показателя часов.
+11527|MARK / ASSISTANT|МАРК / ПОМОЩНИК
+11528|Ask about your day|Спроси о своём дне
+11529|Food, plan or workouts — say it or type it|Еда, план или тренировки — скажи или напиши
+11530|PERSONAL PLAN / 7 DAYS|ПЕРСОНАЛЬНЫЙ ПЛАН / 7 ДНЕЙ
+11531|My programme|Моя программа
+11532|Shall we start?|Начнём?
+11533|Programme|Программа
+11534|Your menu and workout schedule for the week.|Твоё меню и расписание тренировок на неделю.
+11535|Make a food and workout programme for your goal.|Составь программу питания и тренировок под свою цель.
+11536|01 / FOOD|01 / ЕДА
+11537|Menu, portions and recipes|Меню, порции и рецепты
+11538|02 / MOVEMENT|02 / ДВИЖЕНИЕ
+11539|Schedule, exercises and rest|Расписание, упражнения и отдых
+11540|Open the whole programme|Открыть всю программу
+11541|Make my programme|Составить мою программу
+11542|The menu and sessions can be viewed separately.|Меню и занятия можно посмотреть отдельно.
+11543|A short set of questions → your programme for the week|Короткая анкета → твоя программа на неделю
+11544|YOUR PAGE|ТВОЯ СТРАНИЦА
+11545|QUICK JUMP|БЫСТРЫЙ ПЕРЕХОД
+11546|All sections|Все разделы
+11547|Plan for the week|План на неделю
+11548|Choose movement|Выбрать движение
+11549|Home, gym and cardio|Дом, зал и кардио
+11550|RECIPES|РЕЦЕПТЫ
+11551|Find a dish|Найти блюдо
+11552|Ideas for today|Идеи на сегодня
+11553|This is an example day. Set up your goal and get a plan.|Это пример дня. Настрой свою цель и получи план.
+11554|Start ↗|Начать ↗
+11555|DAYMARK / FOOD|DAYMARK / ПИТАНИЕ
+11556|My food|Моя еда
+11557|Add to your meal|Добавляй в свой приём пищи
+11558|Dish ideas|Идеи блюд
+11559|Mark’s tip|Совет Марка
+11560|SETTINGS|НАСТРОЙКИ
+11561|Look|Оформление
+11562|The look changes. Entries, goals and the plan stay.|Меняется вид. Записи, цели и план остаются.
+11563|Female|Женский
+11564|Male|Мужской
+11565|Gym, home, cardio or just a walk.|Зал, дом, кардио или просто прогулка.
+11566|Pick a programme|Подобрать программу
+11567|A programme for the week, a session for today and tips for every exercise.|Программа на неделю, занятие на сегодня и подсказки к каждому упражнению.
+11568|Choose a session|Выбрать занятие
+11569|WANT TO START NOW?|ХОЧЕШЬ НАЧАТЬ СЕЙЧАС?
+11570|Choose a session for today|Выбери занятие на сегодня
+11571|Look at the exercises and the time before you start. The player will lead you step by step.|Посмотри упражнения и время до старта. Плеер проведёт шаг за шагом.
+11572|Open|Открыть
+11573|SPACE / Workouts|ПРОСТРАНСТВО / Тренировки
+11574|Workouts.|Тренировки.
+11575|plans|планов
+11576|A weekly programme, exercises and a player.|Недельная программа, упражнения и плеер.
+11577|Ask Mark about your day|Спроси Марка о своём дне
+11578|The summary relies on the entries that are in the diary.|Итог опирается на записи, которые есть в дневнике.
+11579|Open Mark|Открыть Марка
+11580|Add|Добавить
+11581|Mark: tips|Марк: подсказок
+11582|Pause|Пауза
+11583|Pause and save the workout|Пауза и сохранение тренировки
+11584|NEW ENTRY|НОВАЯ ЗАПИСЬ
+11585|What to add?|Что добавить?
+11586|Mark will suggest what is in the photo|Марк предложит, что на фото
+11587|Log by voice|Записать голосом
+11588|Name the dish and the portion|Назови блюдо и порцию
+11589|Choose a meal and add items one by one|Выбери приём пищи и добавляй по очереди
+11590|Steps or a finished workout|Шаги или завершённая тренировка
+11591|DAYMARK / LOOK|DAYMARK / ВИД
+11592|MOVEMENT / NEW ENTRY|ДВИЖЕНИЕ / НОВАЯ ЗАПИСЬ
+11593|Add a workout|Добавить тренировку
+11594|Connecting a watch|Подключение часов
+11595|Tell Mark what you ate|Скажи Марку, что ты {ела|ел}
+11596|For example: “150 g of chicken for lunch”. The entry goes into the diary only after “Log”.|Например: «На обед 150 г курицы». В дневник запись попадает только после «Записать».
+11597|Change the look|Изменить оформление
+11598|Waist|Талия
+11599|Hips|Бёдра
+11600|Thigh · leg|Бедро · нога
+11601|Upper arm|Плечо · рука
+11602|Your dynamics will be here|Здесь будет твоя динамика
+11603|Add the first entry. A missed day is not a zero.|Добавь первую запись. Пропущенный день — не ноль.
+11604|DAYMARK / PROGRESS|DAYMARK / ПРОГРЕСС
+11605|Weight, measurements, food and movement for the chosen period.|Вес, замеры, еда и движение за выбранный период.
+11606|＋ Entry|＋ Запись
+11607|Review period|Период анализа
+11608|Week|Неделя
+11609|Month|Месяц
+11610|Sample data|Образец данных
+11611|Sample diary|Образец дневника
+11612|From the start of the month to the chosen date|С начала месяца до выбранной даты
+11613|The last 7 days up to the chosen date|Последние 7 дней до выбранной даты
+11614|YOUR OVERVIEW|ТВОЙ ОБЗОР
+11615|for the period|за период
+11616|Entries|Записей
+11617|none yet|пока нет
+11618|Food is logged on|Еда записана в
+11619|days. Look at the dynamics and choose the next step.|днях. Посмотри на динамику и выбери следующий шаг.
+11620|Add food, movement or measurements — a clear summary will appear here.|Добавь еду, движение или замеры — здесь появится понятный итог.
+11621|days with food entries|дней с записями еды
+11622|days with a workout|дней с тренировкой
+11623|Analytics sections|Разделы аналитики
+11624|Body|Тело
+11625|Weight and measurements|Вес и замеры
+11626|Calories and macros|Калории и БЖУ
+11627|Movement and sleep|Движение и сон
+11628|Activity and rest|Активность и отдых
+11629|01 / BODY CHANGES|01 / ИЗМЕНЕНИЯ ТЕЛА
+11630|Two measurements are needed|Нужны два замера
+11631|The line connects|Линия соединяет
+11632|entries. Look at the change over the period, not at one point.|записей. Смотри на изменения за период, а не на одну точку.
+11633|Measurements are optional. Progress is also movement, well-being and habits.|Замеры необязательны. Прогресс — это ещё и движение, самочувствие и привычки.
+11634|How to compare measurements?|Как сравнивать замеры?
+11635|Weigh in on the same scale in similar conditions, preferably in the morning. Record chest, waist and hips separately; “thigh · leg” is the girth of one leg. For repeat measurements choose the same side and point. Fewer centimetres do not always mean a better result — consider your goal.|Взвешивайся на одних и тех же весах в похожих условиях, желательно утром. Грудь, талию и бёдра записывай отдельно; «бедро · нога» — обхват одной ноги. Для повторных замеров выбирай ту же сторону и точку. Меньше сантиметров не всегда значит лучший результат — учитывай свою цель.
+11636|How to record weight · NHS ↗|Как фиксировать вес · NHS ↗
+11637|＋ Add a measurement|＋ Добавить замер
+11638|All entries ↗|Все записи ↗
+11639|02 / FOOD|02 / ПИТАНИЕ
+11640|on average|в среднем
+11641|days with entries:|дней с записями:
+11642|Full days only ✓|Только полные дни ✓
+11643|All days with entries|Все дни с записями
+11644|full out of|полных из
+11645|Calories · kcal|Калории · ккал
+11646|From 0 to|От 0 до
+11647|Calories by day|Калорийность по дням
+11648|no data in the selection|нет данных в выборке
+11649|Unlogged days are not in the average. A partial diary does not show the whole diet.|Незаписанные дни не входят в среднее. Частичный дневник не показывает весь рацион.
+11650|Calories for each day ↗|Калории за каждый день ↗
+11651|average / your daily guide|среднее / твой дневной ориентир
+11652|the daily guide is not set|дневной ориентир не задан
+11653|My macro guides ↗|Мои ориентиры БЖУ ↗
+11654|There is room for protein|Есть место для белка
+11655|First — the full picture|Сначала — полная картина
+11656|The logged food has on average|Во внесённой еде в среднем
+11657|g of protein with your guide of|г белка при твоём ориентире
+11658|g. If the whole diet is logged, you can add a protein dish.|г. Если записан весь рацион, можно добавить белковое блюдо.
+11659|Before changing the menu, check: are all the meals logged? With an incomplete diary the conclusions will be inaccurate.|Прежде чем менять меню, проверь: все ли приёмы пищи внесены? По неполному дневнику выводы будут неточными.
+11660|No need to fill in everything at once. Log the next meal — that is enough to start.|Не нужно заполнять всё сразу. Запиши ближайший приём пищи — этого достаточно для начала.
+11661|Syrnyky with berries|Сырники с ягодами
+11662|Something tasty with protein|Что-то вкусное с белком
+11663|Syrnyky, cottage cheese or another dish to your taste.|Сырники, творог или другое блюдо на твой вкус.
+11664|Pick a dish ↗|Подобрать блюдо ↗
+11665|Open the diary ↗|Открыть дневник ↗
+11666|Why this tip?|Почему эта подсказка?
+11667|We compare the average over days with entries with your guide. The tip follows a comparison rule and is not a medical conclusion. The guide does not change automatically.|Сравниваем среднее по дням с записями с твоим ориентиром. Подсказка по правилу сравнения, не медицинский вывод. Ориентир не меняется автоматически.
+11668|03 / MOVEMENT AND RECOVERY|03 / ДВИЖЕНИЕ И ВОССТАНОВЛЕНИЕ
+11669|Steps, sleep, workouts|Шаги, сон, тренировки
+11670|👟 Steps|👟 Шаги
+11671|average over logged days|среднее за записанные дни
+11672|Add ↗|Добавить ↗
+11673|🌙 Sleep|🌙 Сон
+11674|average over logged nights|среднее за записанные ночи
+11675|min of movement|мин движения
+11676|From logged workouts|По внесённым тренировкам
+11677|A total of logged workouts. Days without entries are not counted as days without movement.|Итог внесённых тренировок. Дни без записей не считаем днями без движения.
+11678|YOUR NEXT STEP|ТВОЙ СЛЕДУЮЩИЙ ШАГ
+11679|What to do next|Что сделать дальше
+11680|Complete the diary|Дополнить дневник
+11681|Food, portions and drinks|Еда, порции и напитки
+11682|Record measurements|Записать замеры
+11683|Weight and body girths|Вес и обхваты тела
+11684|Open the programme|Открыть программу
+11685|Menu and workouts for the week|Меню и тренировки на неделю
+11686|▦ History of this period|▦ История этого периода
+11687|Days with food entries:|Дней с записями еды:
+11688|— there are food entries|— есть записи еды
+11689|— no food entries|— нет записей еды
+11690|● There are food entries · An empty date means no entries, not a failed day.|● Есть записи еды · Пустая дата — нет записей, а не неудачный день.
+11691|The totals depend on how complete the entries are. This is a guide for habits, not a medical assessment.|Итоги зависят от полноты записей. Это ориентир для привычек, не медицинская оценка.
+11692|FOOD / BY DAY|ПИТАНИЕ / ПО ДНЯМ
+11693|What is behind the chart|Что стоит за графиком
+11694|Demo values|Демонстрационные значения
+11695|Logged entries, not necessarily the whole diet|Внесённые записи, не обязательно весь рацион
+11696|EXAMPLE / DAY|ПРИМЕР / ДЕНЬ
+11697|This is a demo history. Your own entries are available in “My data” mode.|Это демонстрационная история. Свои записи доступны в режиме «Мои данные».
+11698|Show my data|Показать мои данные
+11699|MY PATH / ENTRIES|МОЙ ПУТЬ / ЗАПИСИ
+11700|Demo measurements|Демонстрационные замеры
+11701|Your measurements|Твои замеры
+11702|No saved measurements yet.|Сохранённых замеров пока нет.
+11703|IDEAS / PROTEIN DISHES|ИДЕИ / БЕЛКОВЫЕ БЛЮДА
+11704|Choose what tastes good|Выбери то, что нравится
+11705|Examples. The portion and ingredients decide the macros; allergies and wishes need to be checked.|Примеры. Порция и состав определяют БЖУ; аллергии и пожелания нужно проверить.
+11706|Or cottage cheese with yogurt, an omelette or tofu with vegetables. Add a dish only if you want to eat — not for the sake of a number.|Или творог с йогуртом, омлет или тофу с овощами. Добавляй блюдо только если хочешь есть — не ради цифры.
+11707|See the recipes ↗|Посмотреть рецепты ↗
+11708|was|было
+11709|from the questionnaire|из анкеты
+11710|New measurement|Новый замер
+11711|We filled in the last known values. Change what is different today and leave the rest as it is.|Мы подставили последние известные значения. Измени то, что сегодня иначе, остальное оставь как есть.
+11712|Fill in only what you want to track.|Заполни только то, что хочешь отслеживать.
+11713|Date|Дата
+11714|MY PATH / NEW ENTRY|МОЙ ПУТЬ / НОВАЯ ЗАПИСЬ
+11715|Check the measurements: a number from 0 to 500 is needed.|Проверь замеры: нужно число от 0 до 500.
+11716|Check the weight: from 35 to 250 kg.|Проверь вес: от 35 до 250 кг.
+11717|Choose a date no later than today and add at least one measurement.|Выбери дату не позже сегодняшней и добавь хотя бы один замер.
+11718|Measurements saved.|Замеры сохранены.
+11719|Could not save. Try again.|Не удалось сохранить. Попробуй ещё раз.

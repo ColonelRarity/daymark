@@ -1,0 +1,564 @@
+445|Label model: cottage cheese 5% (121 kcal, P17 / F5 / C1.8 per 100 g). Check your own pack.|Модель этикетки: творог 5% (121 ккал, Б17 / Ж5 / У1,8 на 100 г). Уточни по своей упаковке.
+1200|McDonald’s Ukraine|McDonald’s Украина
+1201|Ukraine|Украина
+1202|venue portion|порция заведения
+1310|KFC Ukraine|KFC Украина
+1325|In the PDF the energy of a standard portion does not match the weight and the per-100 g / ml value. Here it is recalculated from the per-100 value; check with the venue.|В PDF энергия стандартной порции не согласована с весом и значением на 100 г / мл. Здесь пересчёт по значению на 100; уточни в заведении.
+1479|The macro data do not fully match the energy in the source. Check with the venue.|Данные БЖУ не полностью согласованы с энергией в источнике. Сверь с заведением.
+1625|Sushi Master · Kharkiv|Sushi Master · Харьков
+1626|Kharkiv|Харьков
+1630|croissant / portion|круассан / порция
+4987|Grains, bread and legumes|Крупы, хлеб и бобовые
+4988|Meat and eggs|Мясо и яйца
+4989|Fish and seafood|Рыба и морепродукты
+4990|Vegetables|Овощи
+4991|Fruit and berries|Фрукты и ягоды
+4992|Nuts and seeds|Орехи и семена
+4993|Dairy and cheese|Молочное и сыр
+4994|Ready meals and fast food|Готовые блюда и фастфуд
+4995|Desserts and sweets|Десерты и сладости
+4996|Snacks|Снеки
+4997|Sauces and extras|Соусы и добавки
+4998|Alcoholic drinks|Алкогольные напитки
+4999|Other products|Другие продукты
+5000|Venues of Ukraine|Заведения Украины
+5036|Green olives in brine|Оливки зелёные в рассоле
+5038|Black olives in brine|Маслины чёрные в рассоле
+5040|Black olives|Маслины чёрные
+5042|Stuffed green olives|Оливки зелёные фаршированные
+5044|Black olives in oil|Маслины чёрные в масле
+5046|Fresh ginger|Имбирь свежий
+5048|Ground ginger|Имбирь молотый
+5050|Celery stalk, raw|Сельдерей стебель, сырой
+5052|Radish, raw|Редиска, сырая
+5054|Rocket, raw|Руккола, сырая
+5056|Fresh dill|Укроп свежий
+5058|Fresh parsley|Петрушка свежая
+5060|Fresh coriander|Кинза свежая
+5064|Leek, raw|Лук-порей, сырой
+5068|Wheat flour|Мука пшеничная
+5070|Wheat bran|Отруби пшеничные
+5073|Balsamic vinegar|Уксус бальзамический
+5075|Fresh yeast|Дрожжи свежие
+5077|Dry yeast|Дрожжи сухие
+5078|Ground cinnamon|Корица молотая
+5080|Duck, raw meat|Утка, мясо сырое
+5082|Duck, roasted|Утка, запечённая
+5083|Ricotta|Рикотта
+5084|Silpo|Сильпо
+5085|Zhmenka|Жменька
+5086|Bulgur|Булгур
+5087|Bay leaf, dried|Лавровый лист, сухой
+5088|Krasnaya Tsena|Красная цена
+5089|Label data from the Open Food Facts community. Check the current pack.|Данные этикетки от сообщества Open Food Facts. Сверь актуальную упаковку.
+5091|Nestlé, Torchyn|Nestlé, Торчин
+5092|Label data added by the Open Food Facts community. Check the current pack.|Данные этикетки добавлены сообществом Open Food Facts. Сверь актуальную упаковку.
+5094|Open Food Facts · Ukraine|Open Food Facts · Украина
+5096|Super Tost|Супер Тост
+5099|Svoya Liniya|Своя линия
+5102|Korolivskyi Smak|Королівський смак
+5104|Molokiya, Ternopil Dairy|Молокія, ЧАО «Тернопольский молокозавод»
+5109|Runa|Руна
+5111|Yahotynske, Yahotyn Butter Plant|Яготинское, Яготинский маслозавод
+5114|Molokiya, Ternopil Dairy|Молокія, Тернопольский молокозавод
+5117|Olis|Олис
+5119|Halychyna|Галичина
+5127|Obolon|Оболонь
+5129|Yahotynske|Яготинское
+5131|Kvas Taras|Квас Тарас
+5133|Torchyn|Торчин
+5136|Zhyvchyk|Живчик
+5139|BKK|БКК
+5142|Svitoch, Nestlé Ukraine|Світоч, ООО «Нестле Украина»
+5145|Liniya|Линия
+5147|Yarych confectionery|Yarych, Кондитерская фабрика Ярич
+5150|Bilo|Било
+5156|Puzata Hata|Пузата Хата
+5157|Nutrition per 100 g and portion weight are from the official menu; ingredients and weight may change.|Пищевая ценность на 100 г и вес порции из официального меню; состав и вес могут измениться.
+5293|Yapiko · Kharkiv|Япико · Харьков
+5294|The venue publishes the name, ingredients and weight but not the nutrition. The calories are a rough category average; check the ingredients and edit the estimate.|Заведение публикует название, состав и вес, но не пищевую ценность. Калории — грубый средний ориентир для этой категории; проверь состав и отредактируй оценку.
+5423|A guide for a typical dish of this category in Ukraine. This is not the venue’s official menu: the weight and calories are approximate and can be changed before logging.|Ориентир типичного блюда этой категории в Украине. Это не официальное меню заведения: вес и калории приблизительны, их можно изменить перед записью.
+5424|Pepperoni pizza|Пицца пепперони
+5425|Four cheese pizza|Пицца четыре сыра
+5426|Hawaiian pizza|Пицца гавайская
+5427|BBQ chicken pizza|Пицца барбекю с курицей
+5428|Vegetarian pizza|Пицца вегетарианская
+5429|Calzone|Кальцоне
+5430|Tuna pizza|Пицца с тунцом
+5431|Philadelphia roll|Ролл Филадельфия
+5432|California roll|Ролл Калифорния
+5433|Salmon roll|Ролл с лососем
+5434|Eel roll|Ролл с угрём
+5435|Tuna roll|Ролл с тунцом
+5436|Salmon nigiri|Нигири с лососем
+5437|Baked roll|Запечённый ролл
+5438|Miso soup|Мисо суп
+5439|Classic burger|Бургер классический
+5440|Double burger|Двойной бургер
+5441|Chicken burger|Бургер с курицей
+5442|French fries|Картофель фри
+5443|Nuggets|Наггетсы
+5444|Chicken shawarma|Шаурма с курицей
+5445|Pork shawarma|Шаурма со свининой
+5446|Doner in lavash|Донер в лаваше
+5447|Doner on a plate|Донер на тарелке
+5448|Falafel in lavash|Фалафель в лаваше
+5449|Potato wedges|Картофель по-деревенски
+5450|Espresso|Эспрессо
+5451|Americano|Американо
+5452|Cappuccino|Капучино
+5453|Latte|Латте
+5454|Flat white|Флэт уайт
+5455|Raf coffee|Раф
+5456|Cheesecake|Чизкейк
+5457|Butter croissant|Круассан сливочный
+5458|Ham and cheese croissant|Круассан с ветчиной и сыром
+5459|Syrnyk|Сырник
+5460|Vatrushka|Ватрушка
+5461|Poppy seed bun|Булочка с маком
+5462|Napoleon cake|Наполеон
+5463|Honey cake|Медовик
+5464|Borscht|Борщ
+5465|Solyanka|Солянка
+5466|Varenyky with cottage cheese|Вареники с творогом
+5467|Varenyky with cherries|Вареники с вишней
+5468|Buckwheat with chicken|Гречка с курицей
+5469|Olivier salad|Салат оливье
+5470|Khinkali with meat|Хинкали с мясом
+5471|Adjarian khachapuri|Хачапури по-аджарски
+5472|Imeretian khachapuri|Хачапури по-имеретински
+5473|Pork shashlik|Шашлык из свинины
+5474|Lobio|Лобио
+5475|Pkhali|Пхали
+5476|Chakhokhbili|Чахохбили
+5477|Kharcho|Харчо
+5478|Noodles with chicken|Лапша с курицей
+5479|Noodles with vegetables|Лапша с овощами
+5480|Rice with shrimp|Рис с креветкой
+5481|Sweet and sour chicken|Курица в кисло-сладком соусе
+5482|Tom yum|Том ям
+5483|Pad thai|Пад тай
+5484|Greek salad|Греческий салат
+5485|Tuna salad|Салат с тунцом
+5486|Salmon bowl|Боул с лососем
+5487|Tofu bowl|Боул с тофу
+5488|Dodo Pizza|Додо Пицца
+5489|Domino's Pizza Ukraine|Domino's Pizza Украина
+5490|Pizza Celentano|Пицца Челентано
+5491|Mamma Mia|Мама Миа
+5492|Pizza House|Пицца Хаус
+5493|Sushiya|Сушия
+5494|Eurasia|Евразия
+5495|Murakami|Мураками
+5496|Katana|Катана
+5497|Sushi WOK|Суши WOK
+5498|Tokyo|Токио
+5499|Burger King Ukraine|Бургер Кинг Украина
+5500|Burger U|Бургер Ю
+5501|Shaurmen|Шаурмен
+5502|Doner Market|Донер Маркет
+5503|Shaverma 24|Шаверма 24
+5504|Lyuba Shaurma|Люба шаурма
+5505|Aroma Kava|Арома Кава
+5506|Svit Kavy|Світ кави
+5507|Kulynychi|Кулиничи
+5508|Frans.ua|Франс.уа
+5509|Nash Khlib|Наш хліб
+5510|Bulochka|Булочка
+5511|Khlibnyi|Хлібний
+5512|Dva Husia|Два гуся
+5513|Home cooking|Домашняя кухня
+5514|Varenychna|Вареничная
+5515|Pelmenna|Пельменная
+5516|Canteen|Столовая
+5517|Khinkalnia|Хинкальная
+5518|Mama Manana|Мама Манана
+5519|Khinkali House|Хинкали Хаус
+5520|Tbilisi|Тбилиси
+5521|Satsivi|Сациви
+5522|Beijing|Пекин
+5523|Noodle bar|Лапша бар
+5524|Chinese Courtyard|Китайский дворик
+5525|Bowl bar|Боул бар
+5527|Common product|Обычный продукт
+5528|An average guide for a common product. Brand, fat content, recipe and cooking method change the value.|Средний ориентир для обычного продукта. Бренд, жирность, рецепт и способ приготовления меняют значение.
+6256|General dish reference|Универсальный справочник блюд
+6257|A guide by a typical recipe. Sauce, oil, breading and portion size can change the result a lot.|Ориентир по типовой рецептуре. Соус, масло, панировка и размер порции могут существенно изменить результат.
+7326|My food diary|Мой дневник еды
+7327|Notice what and when I eat|Замечать, что и когда я ем
+7328|entries|записей
+7329|Choose food in advance|Заранее выбрать еду
+7330|Fewer decisions in a rush|Меньше решений в суете
+7331|time|раз
+7332|My protein guide|Мой ориентир белка
+7333|Compare full entries with my plan|Сверять полные записи со своим планом
+7334|Cook something for myself|Приготовить что-то для себя
+7335|A simple dish counts too|Простое блюдо тоже считается
+7336|Add vegetables to a meal|Добавить овощи к еде
+7337|My own mark, no judging the plate|Своя отметка, без оценок тарелки
+7338|meals|приёмов
+7339|Remember water|Помнить о воде
+7340|Handy reminders in my own rhythm|Удобные напоминания в своём ритме
+7341|Breakfast without hurry|Завтрак без спешки
+7342|Find time for a morning meal|Найти время для утреннего приёма пищи
+7343|Add fruit or berries|Добавить фрукты или ягоды
+7344|Choose what I like|Выбрать то, что нравится
+7345|portions|порций
+7346|A pause while eating|Пауза во время еды
+7347|Notice the taste and how full I am|Заметить вкус и свою сытость
+7348|Movement at my pace|Движение в моём темпе
+7349|A walk, the gym or a home workout|Прогулка, зал или домашняя тренировка
+7350|My step guide|Мой ориентир шагов
+7351|Movement between everyday things|Движение между обычными делами
+7352|steps|шагов
+7353|Time for strength|Время на силу
+7354|The gym or bodyweight exercises|Зал или упражнения с весом тела
+7355|sessions|сессий
+7356|Mobility and stretching|Подвижность и растяжка
+7357|A little room for the body|Немного пространства для тела
+7358|A break from sitting|Перерыв от сидения
+7359|Stand up, change position, walk around|Встать, сменить позу, пройтись
+7360|breaks|перерывов
+7361|Ride a bike|Покататься на велосипеде
+7362|Outdoors or on an exercise bike|На улице или на велотренажёре
+7363|Dance for fun|Танцевать для удовольствия
+7364|Movement to my own music|Движение под свою музыку
+7365|Swim|Поплавать
+7366|A comfortable pace in the water|Комфортный темп в воде
+7367|Do some stretching|Сделать растяжку
+7368|Gently go over the body|Мягко пройтись по телу
+7369|My recovery day|Мой день восстановления
+7370|Give myself a break|Дать себе передышку
+7371|Care for sleep|Забота о сне
+7372|Add an entry for the night and how I feel|Добавить запись ночи и самочувствия
+7373|entry|запись
+7374|A calm evening|Спокойный вечер
+7375|My small evening ritual|Мой маленький вечерний ритуал
+7376|Put the phone away|Отложить телефон
+7377|Bring attention back to myself|Вернуть внимание себе
+7378|Listen to how I feel|Услышать своё состояние
+7379|Note hunger and energy level|Отметить голод и уровень энергии
+7380|Meditation or affirmations|Медитация или аффирмации
+7381|Be with myself and repeat words of support|Побыть с собой и повторить слова поддержки
+7382|session|сеанс
+7383|A breathing pause|Пауза на дыхание
+7384|A few calm minutes|Несколько спокойных минут
+7385|Write down how I feel|Записать своё состояние
+7386|Thoughts, mood or what worries me|Мысли, настроение или то, что беспокоит
+7387|A step towards my goal|Шаг к моей цели
+7388|Time for something that really matters|Время на действительно важное дело
+7389|Learn little by little|Учиться понемногу
+7390|A course, a new skill or preparation|Курс, новый навык или подготовка
+7391|My foreign language|Мой иностранный язык
+7392|Learn through regular practice|Учиться через регулярную практику
+7393|Read for myself|Читать для себя
+7394|Knowledge and pleasure, page by page|Знания и удовольствие, страница за страницей
+7395|pages|страниц
+7396|One important result|Один важный результат
+7397|Finish the chosen task|Закончить выбранную задачу
+7398|tasks|задач
+7399|Create and show up|Создавать и проявляться
+7400|Video, text, creative work or my own project|Видео, текст, творчество или свой проект
+7401|Choose the main thing for the day|Выбрать главное на день
+7402|One priority action instead of chaos|Одно приоритетное действие вместо хаоса
+7403|Practise a skill|Практиковать навык
+7404|A game, drawing, an instrument or a profession|Игра, рисование, инструмент или профессия
+7405|Work without distractions|Работать без отвлечений
+7406|One short focused block|Один короткий сосредоточенный блок
+7407|See my spending|Увидеть свои расходы
+7408|Keep a money habit calmly|Спокойно вести финансовую привычку
+7409|A little order around|Немного порядка вокруг
+7410|Look after my space|Поддержать своё пространство
+7411|Time for loved ones|Время на близких
+7412|Attention, presence, conversation|Внимание, присутствие, разговор
+7413|Get some fresh air|Выйти на воздух
+7414|Change the scene and take a short walk|Сменить обстановку и немного прогуляться
+7415|Time for my hobby|Время для своего увлечения
+7416|What brings interest and joy|То, что приносит интерес и радость
+7417|Be in nature|Побыть на природе
+7418|A park, a garden or a familiar route|Парк, сад или знакомый маршрут
+7419|Write to someone close|Написать близкому человеку
+7420|A short contact without hurry|Короткий контакт без спешки
+7421|My own support|Моя собственная опора
+7422|A name and a step that matter to me|Название и шаг, которые важны для меня
+7423|Food and care|Еда и забота
+7424|Movement and strength|Движение и сила
+7425|Recovery|Восстановление
+7426|Discipline and growth|Дисциплина и развитие
+7427|My life|Моя жизнь
+7428|Lose weight|Похудеть
+7429|I want to lower my weight without exhausting bans|Хочу снизить вес без изнурительных запретов
+7430|Log one meal or take a short walk|Записать один приём пищи или немного пройтись
+7431|Gain weight|Набрать вес
+7432|I want to eat regularly and support weight gain|Хочу регулярно есть и поддержать набор веса
+7433|Plan one convenient meal|Запланировать один удобный приём пищи
+7434|Build muscle|Нарастить мышцы
+7435|I want to see progress in strength and workouts|Хочу видеть прогресс в силе и тренировках
+7436|Do the chosen small action for recovery|Сделать выбранное маленькое действие для восстановления
+7437|Stay in shape|Поддерживать форму
+7438|I already have a result and do not want to lose it|Уже есть результат, и не хочу его потерять
+7439|10 minutes of movement or a note about my day|10 минут движения или запись своего дня
+7440|Have more energy|Иметь больше энергии
+7441|I want to get less tired during the day|Хочу меньше уставать в течение дня
+7442|Notice how I feel and take a pause|Заметить своё состояние и сделать паузу
+7443|Not give up what I started|Не бросать начатое
+7444|I often start and stop — I want to keep going|Часто начинаю и останавливаюсь — хочу продолжать
+7445|5 minutes on something important|5 минут на важное дело
+7446|Train at home|Тренироваться дома
+7447|I want to train at home without complicated equipment|Хочу заниматься дома без сложного инвентаря
+7448|5 minutes of comfortable movement|5 минут удобного движения
+7449|Walk more|Больше ходить
+7450|I want to add movement between work and errands|Хочу добавить движение между работой и делами
+7451|A short walk when possible|Небольшая прогулка по возможности
+7452|Fix my sleep|Наладить сон
+7453|I want to go to bed and wake up in a more comfortable rhythm|Хочу ложиться и просыпаться в более удобном ритме
+7454|One calm evening step|Один спокойный вечерний шаг
+7455|Get ready for an event|Подготовиться к событию
+7456|A wedding, a trip or a birthday — I want to be ready in time|Свадьба, путешествие или день рождения — хочу успеть своё
+7457|One action that brings me closer to the event|Одно действие, которое приближает меня к событию
+7458|Finish a course|Закончить курс
+7459|I want to reach the end of the course, not stop halfway|Хочу дойти до конца обучения, а не остановиться посередине
+7460|10 minutes of study|10 минут учёбы
+7461|Learn a language|Выучить язык
+7462|I want to practise a new language regularly|Хочу регулярно практиковать новый язык
+7463|5 minutes of practice|5 минут практики
+7464|Finish a project|Завершить проект
+7465|I want to move from plans to a finished result|Хочу перейти от планов к готовому результату
+7466|One small finished action|Одно небольшое завершённое действие
+7467|Run a blog|Вести блог
+7468|I want to shoot and publish content regularly|Хочу регулярно снимать и публиковать контент
+7469|Write down one content idea|Записать одну идею для контента
+7470|Read regularly|Читать регулярно
+7471|I want to find time for books again|Хочу снова находить время на книги
+7472|Two pages for myself|Две страницы для себя
+7473|Keep spending under control|Контролировать расходы
+7474|I want to see where the money goes|Хочу видеть, куда уходят деньги
+7475|One note of my spending|Одна запись своих расходов
+7476|Fix my routine|Наладить режим
+7477|I want less chaos in an ordinary day|Хочу меньше хаоса в обычном дне
+7478|One familiar small action|Одно привычное маленькое действие
+7479|My own goal|Моя собственная цель
+7480|Your name, period and content|Твоё название, период и содержание
+7481|One small step of mine|Один мой маленький шаг
+7482|DAYMARK · ingredients example|DAYMARK · пример состава
+7513|The whole database|Вся база
+7514|Common products and cooking methods|Обычные продукты и приготовление
+7515|Ready dishes not tied to a venue|Готовые блюда без привязки к заведению
+7516|Menus of specific venues|Меню конкретных заведений
+7517|Products from Ukrainian labels|Товары с этикеток Украины
+7518|International reference|Международный справочник
+7519|Recipe ideas|Идеи рецептов
+7520|My products|Мои продукты
+7521|chicken|курица
+7522|vegetables|овощи
+7523|porridge|каша
+7524|salad|салат
+7525|Philadelphia|Филадельфия
+7526|soup|суп
+7527|dessert|десерт
+7528|FOOD /|ЕДА /
+7529|Find a product|Найди продукт
+7530|or a dish.|или блюдо.
+7531|From a tomato and boiled chicken to rolls, a restaurant salad or a product with a label.|От помидора и варёной курицы до роллов, ресторанного салата или продукта с этикеткой.
+7532|Boiled chicken, cheese, tomato, Philadelphia…|Курица варёная, сыр, помидор, Филадельфия…
+7533|Search for a product or a dish|Поиск продукта или блюда
+7534|☕ Set the drink’s ingredients|☕ Уточнить состав напитка
+7535|＋ Add my own product|＋ Добавить свой продукт
+7536|Category|Категория
+7537|Venue menus|Меню заведений
+7538|All drinks|Все напитки
+7539|Where to search|Где искать
+7540|One database for home and venues:|Одна база для дома и заведений:
+7541|common products with different cooking methods,|обычных продуктов с разными способами приготовления,
+7542|ready dishes,|готовых блюд,
+7543|guides from venue menus, products from labels and restaurant menus. Search in simple words. A venue guide is not the kitchen’s official number.|ориентиров из меню заведений, товары с этикеток и меню ресторанов. Ищи простыми словами. Ориентир заведения — не официальная цифра кухни.
+7544|Where do the calories come from?|Откуда берётся калорийность?
+7545|For common products and general dishes we show an average guide. Choose the cooking method, set your weight and add oil or dressing separately. For a packaged product its label is more exact, and for a restaurant item — the official menu.|Для обычных продуктов и универсальных блюд показываем средний ориентир. Выбери способ приготовления, укажи свой вес и отдельно добавь масло или заправку. Для фасованного продукта точнее его этикетка, а для ресторанной позиции — официальное меню.
+7546|We do not pass off an unknown recipe as exact: approximate, reference and official values are marked differently.|Мы не выдаём неизвестный рецепт за точный: приблизительные, справочные и официальные значения отмечены по-разному.
+7547|common product · average|обычный продукт · среднее
+7548|ready dish · range|готовое блюдо · диапазон
+7549|venue data|данные заведения
+7550|venue weight · kcal estimate|вес заведения · оценка ккал
+7551|label · community|этикетка · сообщество
+7552|my product|мой продукт
+7553|recipe idea|идея рецепта
+7554|reference|справочник
+7555|· shown|· показано
+7556|kcal ·|ккал ·
+7557|usual|привычная
+7558|typical|типовая
+7559|kcal /|ккал /
+7560|recipe portion|порция рецепта
+7561|· portion|· порция
+7562|No exact match found.|Точного совпадения не нашли.
+7563|Try the product name and the method: “boiled chicken”, “grilled vegetables”, or add a label.|Попробуй название продукта и способ: «курица варёная», «овощи гриль» или добавь этикетку.
+7564|Show 30 more ↓|Показать ещё 30 ↓
+7565|kcal per usual portion|ккал на привычную порцию
+7566|g.|г.
+7567|An average guide for this product and cooking method. For a packaged product check the label, and oil can be added separately.|Средний ориентир для этого продукта и способа приготовления. Для фасованного продукта сверь этикетку, а масло можно добавить отдельно.
+7568|This is a guide by a typical recipe, not the data of a specific restaurant. Check the weight, sauce, oil and filling.|Это ориентир по типовой рецептуре, а не данные конкретного ресторана. Уточни вес, соус, масло и начинку.
+7569|Published by the venue. Standard portion:|Опубликовано заведением. Стандартная порция:
+7570|. The actual portion may differ.|. Фактическая порция может отличаться.
+7571|The name and weight are from the venue’s menu. The calories are a rough category average: edit them if you have a label or the ingredients.|Название и вес — из меню заведения. Калорийность — грубая оценка среднего для категории: отредактируй её, если есть этикетка или состав.
+7572|Label data from the Open Food Facts community. Check the current pack: ingredients and recipe may change.|Данные этикетки от сообщества Open Food Facts. Сверь актуальную упаковку: состав и рецептура могут измениться.
+7573|Calculated from the ingredients you entered or from the calories on your label. This is a model; macros may be unknown.|Рассчитано из введённого состава или калорийности твоей этикетки. Это модель; БЖУ могут быть неизвестны.
+7574|Your own entry from a label / menu.|Твоя собственная запись по этикетке / меню.
+7575|An average reference value. Choose exactly this cooking method; for a brand check the label.|Среднее справочное значение. Выбирай именно этот способ приготовления; для бренда сверь этикетку.
+7576|Full name in the source|Полное название в источнике
+7577|Open the source ↗|Открыть источник ↗
+7578|Checked|Проверено
+7579|by you|тобой
+7580|· unknown macros are not zero.|· неизвестные БЖУ не равны нулю.
+7581|portions|порц.
+7582|MY DATABASE / LABEL OR MENU|МОЯ БАЗА / ЭТИКЕТКА ИЛИ МЕНЮ
+7583|A product, a dish or a drink|Продукт, блюдо или напиток
+7584|Your food is|Твоя еда —
+7585|in the database too.|тоже в базе.
+7586|Name|Название
+7587|Brand / venue|Бренд / заведение
+7588|Values per 100|Значения на 100
+7589|grams|граммов
+7590|millilitres|миллилитров
+7591|Usual portion|Привычная порция
+7592|Kcal|Ккал
+7593|Protein, g|Белки, г
+7594|Fat, g|Жиры, г
+7595|Carbs, g|Углеводы, г
+7596|From the label|С этикетки
+7597|May be unknown|Может быть неизвестно
+7598|Link to the menu · optional|Ссылка на меню · необязательно
+7599|Enter values per 100 g / ml. If the menu gives data only for the whole portion, use the quick entry in the diary. My products are kept only in your database.|Вноси значения на 100 г / мл. Если меню даёт данные только на всю порцию, воспользуйся быстрой записью в дневнике. Мои продукты хранятся только в твоей базе.
+7600|Save the product to my database|Сохранить продукт в мою базу
+7601|Your own database already has 500 products|В своей базе уже 500 продуктов
+7602|Calories per 100 g cannot be above 900.|Калорий на 100 г не бывает больше 900.
+7603|Check the numbers: protein, fat and carbs are from 0 to 100 g per 100 g.|Проверь цифры: белки, жиры и углеводы — от 0 до 100 г на 100 г.
+7604|The product is in your database. Choose the portion.|Продукт в твоей базе. Выбери порцию.
+7605|Iced latte|Айс латте
+7606|Raf: milk and cream|Раф: молоко и сливки
+7607|Matcha latte|Матча латте
+7608|Iced matcha latte|Айс матча латте
+7609|Wine / sparkling|Вино / игристое
+7610|Mulled wine by your own recipe|Глинтвейн по своему составу
+7611|Beer / cider|Пиво / сидр
+7612|Juice / fresh juice|Сок / фреш
+7613|Gin and tonic by ingredients|Джин-тоник по составу
+7614|Vodka with juice by ingredients|Водка с соком по составу
+7615|No milk|Без молока
+7616|Semi-skimmed milk|Молоко полуобезжиренное
+7617|Whole milk|Молоко цельное
+7618|Skimmed milk|Молоко обезжиренное
+7619|Oat drink, no sugar|Овсяный напиток без сахара
+7620|Almond drink, no sugar|Миндальный напиток без сахара
+7621|DRINKS / YOUR INGREDIENTS|НАПИТКИ / ТВОЙ СОСТАВ
+7622|Not just “coffee”.|Не просто «кофе».
+7623|Exactly yours.|Именно твой.
+7624|What are you drinking?|Что пьёшь?
+7625|Glass / portion size, ml|Размер стакана / порции, мл
+7626|Number of portions|Количество порций
+7627|Milk / plant drink|Молоко / растительный напиток
+7628|Milk itself, ml|Именно молока, мл
+7629|Cream 30%, g|Сливок 30%, г
+7630|Espresso, ml|Эспрессо, мл
+7631|Pure matcha powder, g|Порошок чистой матча, г
+7632|The powder’s energy is a guide of 237 kcal / 100 g, from the maker Ichizen. The powder’s macros are not published here and stay unknown.|Энергия порошка — ориентир 237 ккал / 100 г, по материалам производителя Ichizen. БЖУ порошка здесь не опубликованы и останутся неизвестными.
+7633|Unsweetened cocoa, g|Какао без сахара, г
+7634|Which wine?|Какое вино?
+7635|Dry white|Белое сухое
+7636|Red|Красное
+7637|Rosé|Розовое
+7638|Sweet|Сладкое
+7639|Sparkling white|Белое игристое
+7640|Champagne|Шампанское
+7641|Wine in the portion, ml|Вина в порции, мл
+7642|In mulled wine the added sugar is counted separately. Heating does not mean the alcohol is fully gone.|В глинтвейне отдельно учитываем добавленный сахар. Нагрев не означает полного исчезновения алкоголя.
+7643|Type|Тип
+7644|Beer 4–5%|Пиво 4–5%
+7645|Beer above 8%|Пиво больше 8%
+7646|Wheat beer|Пшеничное пиво
+7647|Alcohol-free, no added sugar|Безалкогольное без добавленного сахара
+7648|Dry cider|Сухой сидр
+7649|Sweet cider|Сладкий сидр
+7650|Gin|Джина
+7651|Vodka|Водки
+7652|, ml|, мл
+7653|Tonic|Тоника
+7654|Juice|Сока
+7655|Added sugar, g|Добавленный сахар, г
+7656|Replaces the ingredient model|Заменит модель состава
+7657|No sugar is 0; a teaspoon ≈ 4 g.|Без сахара — 0; чайная ложка ≈ 4 г.
+7658|Syrup, g|Сироп, г
+7659|Model: 65% sugar, check the label.|Модель: 65% сахара, уточни по этикетке.
+7660|Do you have exact data for the finished drink?|Есть точные данные готового напитка?
+7661|Kcal per 100 ml from the label|Ккал на 100 мл по этикетке
+7662|If you entered only kcal, we do not guess the macros.|Если {ввела|ввёл} только ккал, БЖУ не додумываем.
+7663|We show a model of your ingredients. For reference liquids we assume 1 ml ≈ 1 g; foam, ice and water do not replace the entered milk volume. We do not recommend or judge the drink — we only log it. Alcohol contains energy that the sum of macros does not show.|Показываем модель твоего состава. Для справочных жидкостей принимаем 1 мл ≈ 1 г; пена, лёд и вода не заменяют введённый объём молока. Напиток не советуем и не оцениваем — только записываем. Алкоголь содержит энергию, которая не отражается суммой БЖУ.
+7664|Set and add to the diary ↗|Уточнить и добавить в дневник ↗
+7665|Matcha powder: Ichizen guide|Порошок матча: ориентир Ichizen
+7666|Syrup: 65% sugar model|Сироп: модель 65% сахара
+7667|There are more liquid ingredients than the portion volume. Increase the glass or check the amounts.|Жидких ингредиентов больше объёма порции. Увеличь стакан или уточни количество.
+7668|For one entry choose no more than 10,000 ml.|Для одной записи выбери не больше 10 000 мл.
+7669|Enter the volume and the number of portions.|Укажи объём и количество порций.
+7670|Your portion ·|Твоя порция ·
+7671|kcal|ккал
+7672|P|Б
+7673|F|Ж
+7674|C|У
+7675|g / ml|г / мл
+7676|Water / ice is the rest of the volume. Changing the glass size does not by itself increase the entered milk or syrup.|Вода / лёд — остальной объём. Изменение размера стакана само по себе не увеличивает введённое молоко или сироп.
+7677|My label|Моя этикетка
+7678|Drink builder · ingredient model|Конструктор напитка · модель состава
+7679|Not planned for this day|Не запланировано на этот день
+7680|First add your personal guide|Сначала добавь свой личный ориентир
+7681|No entry yet|Записи ещё нет
+7682|· from the diary|· из дневника
+7683|· my entry|· моя запись
+7684|YOUR SET FOR YOUR GOAL|ТВОЙ НАБОР ПОД ТВОЮ ЦЕЛЬ
+7685|My supports|Мои опоры
+7686|Set up my set ↗|Настроить свой набор ↗
+7687|My minimum for a hard day|Мой минимум на трудный день
+7688|Mark a small step ↗|Отметить маленький шаг ↗
+7689|Supports that have you in them.|Опоры, в которых есть ты.
+7690|MY SET /|МОЙ НАБОР /
+7691|MY GOAL|МОЯ ЦЕЛЬ
+7692|planned supports|запланированных опор
+7693|marked today|отмечено сегодня
+7694|Change the set and small steps ↗|Изменить набор и маленькие шаги ↗
+7695|Not a universal to-do list.|Не универсальный список дел.
+7696|You choose your actions, the step size and the days. Some supports see food, sport and sleep entries automatically. For your own habits there is manual entry.|Ты выбираешь свои действия, размер шага и дни. Часть опор видит записи еды, спорта и сна автоматически. Для своих привычек есть ручная запись.
+7697|YOUR STEPS FOR TODAY ARE DONE|ТВОИ СЕГОДНЯШНИЕ ШАГИ УЖЕ ЕСТЬ
+7698|Mark the day in the calendar ↗|Отметить день в календаре ↗
+7699|Small actions over 7 days|Маленькие действия за 7 дней
+7700|By the current set and schedule. Changing supports may change this reference picture; calendar marks are kept separately.|По нынешнему набору и расписанию. Изменение опор может изменить эту справочную картину; отметки календаря хранятся отдельно.
+7701|My food plan|Мой план питания
+7702|Calculate starting calories and macros|Рассчитать стартовые калории и БЖУ
+7703|All my goals ↗|Все мои цели ↗
+7704|MY SUPPORTS / MY VERSION|МОИ ОПОРЫ / МОЯ ВЕРСИЯ
+7705|Not all supports.|Не все опоры.
+7706|Exactly yours.|Именно твои.
+7707|Goal:|Цель:
+7708|. Start with a few manageable actions; a long list is not required.|. Начни с нескольких посильных действий; большой список не обязателен.
+7709|My step and schedule|Мой шаг и расписание
+7710|Step,|Шаг,
+7711|When?|Когда?
+7712|Every day|Ежедневно
+7713|Mon–Fri|Пн–Пт
+7714|Mon, Wed, Fri|Пн, Ср, Пт
+7715|Sat–Sun|Сб–Вс
+7716|My name for it|Моё название
+7717|Take the protein guide from my personal plan|Брать ориентир белка из моего личного плана
+7718|Take completion from the matching diary|Брать выполнение из соответствующего дневника
+7719|Save my supports|Сохранить мои опоры
+7720|Bring back the set suggested for this goal|Вернуть набор, предложенный для этой цели
+7721|Choose at least one support.|Выбери хотя бы одну опору.
+7722|Your supports now fit your rhythm. The calendar is saved.|Твои опоры теперь под твой ритм. Календарь сохранён.
+7723|MY STEP /|МОЙ ШАГ /
+7724|My step:|Мой шаг:
+7725|The support is not planned for this day.|На этот день опора не запланирована.
+7726|No entry yet|Ещё без записи
+7727|This support takes data from the diary. Enter or correct it there; the automatic mark will update by itself.|Эта опора берёт данные из дневника. Внеси или уточни их там; автоматическая отметка обновится сама.
+7728|Open the matching diary ↗|Открыть соответствующий дневник ↗
+7729|Change to a manual mark|Изменить на ручную отметку
+7730|Done,|Сделано,
+7731|Entry for|Запись за
+7732|. We will replace this day’s value, not add it a second time.|. Заменим значение этого дня, а не добавим его второй раз.
+7733|Save my step|Сохранить мой шаг

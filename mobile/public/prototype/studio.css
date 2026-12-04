@@ -722,10 +722,12 @@
 @media(max-width:370px){.studio-home-v2 .studio-hero-v2{grid-template-columns:minmax(0,1fr) 85px}.studio-home-v2 .studio-hero-v2>img{width:85px;height:85px}[data-studio] .training-page .training-cover-copy{max-width:87%;padding:23px 17px}[data-studio] .training-page .training-cover h2{font-size:37px}[data-studio] .training-page .training-card{min-height:266px;padding:10px}[data-studio] .training-page .training-card>strong{font-size:16px}}
 [data-studio="ink"] #modal .training-detail-head{color:#24213a!important}
 [data-studio="ink"] #modal .training-detail-head :is(span,h2,p){color:#24213a!important}
-[data-studio="ink"] #modal .training-exercise-list>button:is(:nth-child(4n+1),:nth-child(4n+3)){color:#24213a!important}
-[data-studio="ink"] #modal .training-exercise-list>button:is(:nth-child(4n+1),:nth-child(4n+3)) :is(strong,small,b){color:#24213a!important}
+[data-studio="ink"] #modal .training-exercise-list>button:is(:nth-child(4n+1),:nth-child(4n+3)){color:#f5f7ff!important}
+[data-studio="ink"] #modal .training-exercise-list>button:is(:nth-child(4n+1),:nth-child(4n+3)) :is(strong,b){color:#f5f7ff!important}
+[data-studio="ink"] #modal .training-exercise-list>button :is(small){color:#bdc8df!important}
 [data-studio="ink"] #modal .training-exercise-list>button:is(:nth-child(4n+2),:nth-child(4n+4)){color:#f5f7ff!important}
-[data-studio="ink"] #modal .training-exercise-list>button:is(:nth-child(4n+2),:nth-child(4n+4)) :is(strong,small,b){color:#f5f7ff!important}
+[data-studio="ink"] #modal .training-exercise-list>button:is(:nth-child(4n+2),:nth-child(4n+4)) :is(strong,b){color:#f5f7ff!important}
 [data-studio] #modal.mark-chat-modal[open]{display:flex;flex-direction:column;height:100dvh;max-height:100dvh;margin:0;overflow:hidden;border-radius:0}
 [data-studio] #modal.mark-chat-modal[open] #modalBody{display:flex!important;flex:1;min-height:0;overflow:hidden!important;padding:0!important}
 [data-studio] #modal.mark-chat-modal .mark-log{flex:1;min-height:0;overflow-y:auto;-webkit-overflow-scrolling:touch;touch-action:pan-y}
+[data-studio="ink"] #modal .training-wizard-fields label{color:#bdc8df!important}

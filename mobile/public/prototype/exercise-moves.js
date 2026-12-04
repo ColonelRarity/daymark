@@ -22,6 +22,11 @@
   const post = (x, top) => ({ t: "rect", x: x, y: top, w: 6, h: G - top, back: true, soft: true });
   const seat = (x, y) => [{ t: "rect", x: x, y: y, w: 28, h: 5, back: true }, { t: "rect", x: x + 11, y: y + 5, w: 5, h: G - y - 5, back: true, soft: true }];
   const backrest = (x, y, h) => ({ t: "rect", x: x, y: y, w: 5, h: h, back: true });
+  /* A straight body: the support point (ankles, or knees when len is 30), the hips and the shoulders
+     stay on one line. deg is the angle of that line to the floor. Used wherever the technique is
+     "body in one line", so the figure cannot sag or pike. */
+  const straight = (from, deg, len) => { const a = deg * Math.PI / 180, l = len == null ? 59.95 : len; return { hip: [from[0] + Math.cos(a) * l, from[1] - Math.sin(a) * l], torso: 90 - deg, pivot: from }; };
+  const TOES = { toeN: 90, toeF: 90 };
 
   /* ---------- legs and glutes ---------- */
   def("squat", { tempo: 3.4, focus: ["legN", "legF"], props: chair(54),
@@ -29,21 +34,21 @@
   def("sit", { tempo: 3.6, focus: ["legN", "legF"], props: chair(54),
     frames: [p(S, { hip: [78, 112], torso: 4, hN: [100, 110], hF: [96, 110], fN: [104, 150], fF: [98, 150] }), p(S, { hip: [88, 104], torso: 34, hN: [118, 104], hF: [114, 104], fN: [104, 150], fF: [98, 150] }), p(S, { fN: [104, 150], fF: [98, 150] })] });
   def("goblet", { tempo: 3.4, focus: ["legN", "legF"], props: [{ t: "db", at: "hN", up: true }],
-    frames: [p(S, { hN: [110, 60], hF: [108, 62] }), p(S, { hip: [86, 116], torso: 24, hN: [112, 88], hF: [110, 90] })] });
+    frames: [p(S, { hN: [110, 60], hF: [108, 62] }), p(S, { hip: [80, 116], torso: 30, hN: [108, 88], hF: [106, 90] })] });
   def("backsquat", { tempo: 3.6, focus: ["legN", "legF"], props: [{ t: "plate", at: "neck", r: 12 }],
-    frames: [p(S, { hN: [106, 46], hF: [104, 46], en: 1, ef: 1 }), p(S, { hip: [84, 116], torso: 32, hN: [118, 78], hF: [116, 78] })] });
+    frames: [p(S, { hN: [106, 46], hF: [104, 46], en: 1, ef: 1 }), p(S, { hip: [80, 116], torso: 34, hN: [116, 80], hF: [114, 80] })] });
   def("smithsit", { tempo: 3.6, focus: ["legN", "legF"], props: [post(124, 14), { t: "plate", at: "neck", r: 10 }].concat(chair(50)),
-    frames: [p(S, { hip: [96, 90], hN: [102, 46], hF: [100, 46], fN: [108, 150], fF: [102, 150] }), p(S, { hip: [82, 112], torso: 14, hN: [98, 70], hF: [96, 70], fN: [108, 150], fF: [102, 150] })] });
-  def("wallsit", { tempo: 4, focus: ["legN", "legF"], props: wall(58), note: "Тримай позицію",
-    frames: [p(S, { hip: [72, 112], torso: 0, hN: [96, 110], hF: [92, 110], fN: [104, 150], fF: [100, 150] }), p(S, { hip: [72, 115], torso: 0, hN: [96, 113], hF: [92, 113], fN: [104, 150], fF: [100, 150] })] });
+    frames: [p(S, { hip: [99, 91], hN: [105, 47], hF: [103, 47], fN: [108, 150], fF: [102, 150] }), p(S, { hip: [82, 112], torso: 14, hN: [98, 70], hF: [96, 70], fN: [108, 150], fF: [102, 150] })] });
+  def("wallsit", { tempo: 4, focus: ["legN", "legF"], props: wall(60), note: "Тримай позицію",
+    frames: [p(S, { hip: [74, 119.5], torso: 0, hN: [88, 92], hF: [86, 94], fN: [104, 150], fF: [100, 150] }), p(S, { hip: [74, 120], torso: 0, hN: [88, 92.5], hF: [86, 94.5], fN: [104, 150], fF: [100, 150] })] });
   def("legpress", { tempo: 3.2, focus: ["legN", "legF"], props: [{ t: "line", a: [48, 96], b: [64, 134], kind: "frame", back: true }, { t: "line", a: [60, 136], b: [86, 136], kind: "frame", back: true }, { t: "line", a: [104, 122], b: [166, 78], kind: "cable", back: true }, { t: "pad", at: "feet", r: 8 }],
     frames: [p(S, Object.assign(lie([72, 128], [52, 86]), { hN: [86, 130], hF: [84, 132], fN: [116, 106], fF: [114, 110], toeN: -60, toeF: -60 })), p(S, Object.assign(lie([72, 128], [52, 86]), { hN: [86, 130], hF: [84, 132], fN: [128, 100], fF: [126, 104], toeN: -60, toeF: -60 }))] });
   def("split", { tempo: 3.4, focus: ["legN", "legF"], props: [post(126, 82)],
-    frames: [p(S, { hN: [124, 86], fN: [106, 150], fF: [98, 150] }), p(S, { hip: [92, 110], torso: 6, hN: [124, 90], fN: [108, 150], fF: [64, 148], toeF: 60 })] });
+    frames: [p(S, { hN: [124, 86], fN: [108, 150], fF: [98, 150] }), p(S, { hip: [82, 113], torso: 6, hN: [124, 88], fN: [108, 150], fF: [53, 141], toeF: 60 })] });
   def("reverse", { tempo: 3.4, focus: ["legN", "legF"], props: [post(126, 82)],
-    frames: [p(S, { hN: [124, 86], fN: [106, 150], fF: [98, 150] }), p(S, { hip: [94, 106], torso: 8, hN: [124, 88], fN: [108, 150], fF: [70, 148], toeF: 60 })] });
+    frames: [p(S, { hN: [124, 86], fN: [108, 150], fF: [98, 150] }), p(S, { hip: [90, 104], torso: 2, hN: [124, 88], fN: [108, 150], fF: [60, 141], toeF: 60 })] });
   def("lunge", { tempo: 3.4, focus: ["legN", "legF"],
-    frames: [p(S, { hN: [104, 76], hF: [98, 76] }), p(S, { hip: [104, 112], torso: 4, hN: [108, 96], hF: [100, 96], fN: [128, 150], fF: [72, 148], toeF: 60 })] });
+    frames: [p(S, { hN: [104, 76], hF: [98, 76] }), p(S, { hip: [104, 113], torso: 2, hN: [108, 98], hF: [102, 98], fN: [133, 150], fF: [75, 141], toeF: 60 })] });
   def("sidelunge", { view: "front", tempo: 3.4, focus: ["legN", "legF"],
     frames: [p(F, { hN: [108, 66], hF: [92, 66] }), p(F, { hip: [116, 108], torso: 0, hN: [118, 84], hF: [106, 84], fN: [136, 150], fF: [72, 150] })] });
   def("step", { tempo: 3, focus: ["legN", "legF"], props: box(104, 46, 16),
@@ -55,11 +60,11 @@
   def("stretchcalf", { tempo: 4, focus: ["legF"], props: wall(134),
     frames: [p(S, { hip: [94, 92], torso: 8, hN: [132, 60], hF: [132, 64], fN: [112, 150], fF: [70, 150] }), p(S, { hip: [102, 94], torso: 14, hN: [132, 62], hF: [132, 66], fN: [112, 150], fF: [70, 150] })] });
   def("hinge", { tempo: 3.6, focus: ["legN", "legF", "core"], props: [dbN, dbF],
-    frames: [p(S, { hN: [104, 91], hF: [100, 91] }), p(S, { hip: [90, 92], torso: 64, hN: [118, 128], hF: [114, 128], fN: [103, 150], fF: [97, 150] })] });
+    frames: [p(S, { hN: [104, 91], hF: [100, 91] }), p(S, { hip: [86, 94], torso: 74, hN: [113, 124], hF: [109, 124], fN: [103, 150], fF: [97, 150] })] });
   def("bandhinge", { tempo: 3.6, focus: ["legN", "legF", "core"], props: [band("feet", "hN")],
-    frames: [p(S, { hN: [104, 91], hF: [100, 91] }), p(S, { hip: [90, 92], torso: 60, hN: [116, 124], hF: [112, 124] })] });
+    frames: [p(S, { hN: [104, 91], hF: [100, 91] }), p(S, { hip: [86, 94], torso: 70, hN: [113, 120], hF: [109, 120] })] });
   def("deadlift", { tempo: 3.8, focus: ["legN", "legF", "core"], props: [{ t: "plate", at: "hN", r: 13 }],
-    frames: [p(S, { hip: [86, 108], torso: 50, hN: [112, 137], hF: [110, 137], fN: [104, 150], fF: [98, 150] }), p(S, { hN: [106, 91], hF: [104, 91], fN: [104, 150], fF: [98, 150] })] });
+    frames: [p(S, { hip: [82, 116], torso: 58, hN: [110, 136], hF: [108, 136], fN: [104, 150], fF: [98, 150] }), p(S, { hN: [106, 91], hF: [104, 91], fN: [104, 150], fF: [98, 150] })] });
   def("hamcurl", { tempo: 3, focus: ["legN", "legF"], props: bench(56, 100, 118).concat([{ t: "pad", at: "fN", r: 5 }]),
     frames: [p(S, Object.assign(lie([98, 112], [144, 112]), { head: -18, hN: [150, 126], hF: [146, 126], fN: [40, 113], fF: [40, 114], toeN: 180, toeF: 180 })), p(S, Object.assign(lie([98, 112], [144, 112]), { head: -18, hN: [150, 126], hF: [146, 126], fN: [74, 82], fF: [72, 84], toeN: -120, toeF: -120 }))] });
   def("extension", { tempo: 3, focus: ["legN", "legF"], props: seat(72, 116).concat([backrest(66, 70, 48), { t: "pad", at: "fN", r: 5 }]),
@@ -68,64 +73,65 @@
     frames: [p(F, { hip: [100, 110], hN: [114, 112], hF: [86, 112], fN: [108, 150], fF: [92, 150] }), p(F, { hip: [100, 110], hN: [114, 112], hF: [86, 112], fN: [130, 150], fF: [70, 150] })] });
   def("hipadduct", { view: "front", tempo: 3, focus: ["legN", "legF"], props: [{ t: "rect", x: 84, y: 114, w: 32, h: 6, back: true }, { t: "pad", at: "kN", r: 5 }, { t: "pad", at: "kF", r: 5 }],
     frames: [p(F, { hip: [100, 110], hN: [114, 112], hF: [86, 112], fN: [132, 150], fF: [68, 150] }), p(F, { hip: [100, 110], hN: [114, 112], hF: [86, 112], fN: [107, 150], fF: [93, 150] })] });
-  def("glute", { view: "front", tempo: 3, focus: ["legN"], props: [post(58, 78)],
-    frames: [p(F, { hF: [64, 82] }), p(F, { hip: [98, 90], hF: [64, 82], fN: [138, 134], toeN: 20 })] });
+  def("glute", { tempo: 3, focus: ["legF"], props: [post(126, 82)],
+    frames: [p(S, { arc: ["fF"], hN: [124, 86], hF: [122, 88] }), p(S, { arc: ["fF"], torso: 3, hN: [124, 86], hF: [122, 88], fF: [75, 144.5], toeF: 25 })] });
   def("kickback", { tempo: 3, focus: ["legF"], props: mat,
-    frames: [p(S, Object.assign(lie([78, 112], [124, 110]), { head: -30, hN: [122, 150], hF: [118, 150], fN: [48, 146], fF: [50, 146], toeN: 180, toeF: 180 })), p(S, Object.assign(lie([78, 112], [124, 110]), { head: -30, hN: [122, 150], hF: [118, 150], fN: [48, 146], fF: [46, 84], toeN: 180, toeF: -90 }))] });
+    frames: [p(S, Object.assign(lie([78, 116], [124, 108]), { head: -12, hN: [119, 149], hF: [116, 149], fN: [48, 146], fF: [50, 146], toeN: 180, toeF: 180 })), p(S, Object.assign(lie([78, 116], [124, 108]), { head: -12, hN: [119, 149], hF: [116, 149], fN: [48, 146], fF: [48, 87], toeN: 180, toeF: -90 }))] });
   def("lateralband", { view: "front", tempo: 2.6, focus: ["legN", "legF"], props: [band("kN", "kF")],
     frames: [p(F, { hip: [100, 100], hN: [112, 76], hF: [88, 76], fN: [112, 150], fF: [88, 150] }), p(F, { hip: [108, 100], hN: [120, 76], hF: [96, 76], fN: [132, 150], fF: [90, 150] })] });
   def("sidewalk", { view: "front", tempo: 2.2, focus: ["legN", "legF"],
     frames: [p(F, { hip: [94, 94], hN: [108, 74], hF: [80, 74], fN: [104, 150], fF: [84, 150] }), p(F, { hip: [106, 94], hN: [122, 74], hF: [92, 74], fN: [128, 150], fF: [90, 150] })] });
   def("clamshell", { tempo: 3, focus: ["legN"], props: mat,
-    frames: [p(S, Object.assign(lie([104, 136], [58, 138]), { head: 0, hN: [86, 146], hF: [34, 140], ef: -1, fN: [148, 145], fF: [146, 147] })), p(S, Object.assign(lie([104, 136], [58, 138]), { head: 0, hN: [86, 146], hF: [34, 140], ef: -1, fN: [140, 126], fF: [146, 147] }))] });
+    frames: [p(S, Object.assign(lie([104, 136], [58, 138]), { head: 0, hN: [86, 146], hF: [34, 140], en: -1, ef: -1, fN: [148, 145], fF: [146, 147] })), p(S, Object.assign(lie([104, 136], [58, 138]), { head: 0, hN: [86, 146], hF: [34, 140], en: -1, ef: -1, fN: [146, 132], fF: [146, 147] }))] });
+  /* Top of the bridge: shoulders, hips and knees on one line, shins upright. The hips never go above that line. */
   def("bridge", { tempo: 3.2, focus: ["legN", "legF", "core"], props: mat,
-    frames: [p(S, Object.assign(lie([92, 142], [46, 142]), { hN: [93, 146], hF: [91, 146], fN: [128, 150], fF: [124, 150] })), p(S, Object.assign(lie([88, 121], [46, 141]), { hN: [93, 146], hF: [91, 146], fN: [128, 150], fF: [124, 150] }))] });
+    frames: [p(S, Object.assign(lie([98, 142], [52, 142]), { hN: [98, 147], hF: [96, 147], fN: [126, 150], fF: [123, 150] })), p(S, Object.assign(lie([97, 128.2], [52, 141]), { head: 16, hN: [98, 147], hF: [96, 147], fN: [126, 150], fF: [123, 150] }))] });
   def("hipthrust", { tempo: 3.2, focus: ["legN", "legF", "core"], props: bench(22, 44, 112).concat([{ t: "plate", at: "hip", r: 10 }]),
-    frames: [p(S, Object.assign(lie([88, 138], [56, 106]), { hN: [92, 132], hF: [90, 132], fN: [124, 150], fF: [120, 150] })), p(S, Object.assign(lie([98, 112], [52, 106]), { hN: [102, 106], hF: [100, 106], fN: [124, 150], fF: [120, 150] }))] });
+    frames: [p(S, Object.assign(lie([88, 136], [56.6, 102.3]), { hN: [92, 130], hF: [90, 130], fN: [130, 150], fF: [127, 150] })), p(S, Object.assign(lie([100.2, 114], [55.1, 105]), { hN: [104, 108], hF: [102, 108], fN: [130, 150], fF: [127, 150] }))] });
 
   /* ---------- core, floor ---------- */
   def("deadbug", { tempo: 3.6, focus: ["core"], props: mat,
     frames: [p(S, Object.assign(lie([100, 142], [54, 142]), { hN: [60, 101], hF: [58, 101], fN: [130, 112], fF: [128, 112], toeN: -90, toeF: -90 })), p(S, Object.assign(lie([100, 142], [54, 142]), { hN: [60, 101], hF: [18, 136], fN: [158, 136], fF: [128, 112], toeN: -40, toeF: -90 }))] });
   def("bird", { tempo: 3.6, focus: ["core"], props: mat,
-    frames: [p(S, Object.assign(lie([78, 112], [124, 110]), { head: -30, hN: [122, 150], hF: [118, 150], fN: [48, 146], fF: [50, 146], toeN: 180, toeF: 180 })), p(S, Object.assign(lie([78, 112], [124, 110]), { head: -30, hN: [164, 102], hF: [118, 150], fN: [48, 146], fF: [20, 110], toeN: 180, toeF: 110 }))] });
+    frames: [p(S, Object.assign(lie([78, 116], [124, 108]), { head: -12, hN: [119, 149], hF: [116, 149], fN: [48, 146], fF: [50, 146], toeN: 180, toeF: 180 })), p(S, Object.assign(lie([78, 116], [124, 108]), { head: -12, hN: [160, 106], hF: [116, 149], fN: [48, 146], fF: [19, 116], toeN: 180, toeF: 110 }))] });
   def("plank", { tempo: 4, focus: ["core"], props: mat, note: "Тримай позицію",
-    frames: [p(S, Object.assign(lie([92, 122], [136, 112]), { head: -20, hN: [150, 147], hF: [146, 147], fN: [34, 147], fF: [36, 147], toeN: 90, toeF: 90 })), p(S, Object.assign(lie([92, 120], [136, 111]), { head: -20, hN: [150, 147], hF: [146, 147], fN: [34, 147], fF: [36, 147], toeN: 90, toeF: 90 }))] });
+    frames: [p(S, Object.assign(straight([36, 140], 8), TOES, { head: 6, hN: [156, 148], hF: [153, 148], fN: [36, 140], fF: [36, 140] })), p(S, Object.assign(straight([36, 140], 8.4), TOES, { head: 6, hN: [156, 148], hF: [153, 148], fN: [36, 140], fF: [36, 140] }))] });
   def("sideplank", { tempo: 3.6, focus: ["core"], props: mat,
-    frames: [p(S, Object.assign(lie([94, 138], [136, 118]), { head: 10, hN: [146, 147], hF: [100, 128], fN: [40, 146], fF: [42, 146], toeN: 180, toeF: 180 })), p(S, Object.assign(lie([96, 122], [138, 104]), { head: 10, hN: [148, 147], hF: [102, 112], fN: [40, 146], fF: [42, 146], toeN: 180, toeF: 180 }))] });
+    frames: [p(S, Object.assign(lie([99, 141.5], [138, 127]), { head: 4, hN: [158, 148], hF: [104, 134], fN: [40, 146], fF: [40, 146], toeN: 180, toeF: 180 })), p(S, Object.assign(straight([70, 146], 16.4, 30), { head: 4, hN: [158, 148], hF: [104, 128], fN: [40, 146], fF: [40, 146], toeN: 180, toeF: 180 }))] });
   def("crunch", { tempo: 2.8, focus: ["core"], props: mat,
-    frames: [p(S, Object.assign(lie([100, 142], [54, 142]), { hN: [44, 134], hF: [46, 134], en: -1, ef: -1, fN: [136, 150], fF: [132, 150] })), p(S, Object.assign(lie([100, 142], [60, 120]), { head: 20, hN: [52, 108], hF: [54, 108], en: -1, ef: -1, fN: [136, 150], fF: [132, 150] }))] });
+    frames: [p(S, Object.assign(lie([100, 142], [54, 142]), { hN: [72, 136], hF: [70, 136], en: -1, ef: -1, fN: [136, 150], fF: [132, 150] })), p(S, Object.assign(lie([100, 142], [57, 130]), { head: 14, hN: [74, 127], hF: [72, 127], en: -1, ef: -1, fN: [136, 150], fF: [132, 150] }))] });
   def("legraise", { tempo: 3.4, focus: ["core", "legN", "legF"], props: mat,
-    frames: [p(S, Object.assign(lie([96, 142], [50, 142]), { hN: [91, 146], hF: [89, 146], fN: [155, 140], fF: [154, 142], toeN: -60, toeF: -60 })), p(S, Object.assign(lie([96, 142], [50, 142]), { hN: [91, 146], hF: [89, 146], fN: [104, 83], fF: [102, 84], toeN: -160, toeF: -160 }))] });
+    frames: [p(S, Object.assign(lie([96, 142], [50, 142]), { arc: ["fN", "fF"], hN: [96, 146], hF: [94, 146], fN: [155.8, 138], fF: [155.6, 139], toeN: -60, toeF: -60 })), p(S, Object.assign(lie([96, 142], [50, 142]), { arc: ["fN", "fF"], hN: [96, 146], hF: [94, 146], fN: [99, 82.2], fF: [98, 82.4], toeN: -160, toeF: -160 }))] });
   def("superman", { tempo: 3.2, focus: ["core"], props: mat,
-    frames: [p(S, Object.assign(lie([96, 142], [142, 142]), { head: -10, hN: [182, 144], hF: [180, 144], fN: [38, 144], fF: [40, 144], toeN: 180, toeF: 180 })), p(S, Object.assign(lie([96, 142], [140, 128]), { head: -30, hN: [178, 112], hF: [176, 114], fN: [40, 128], fF: [42, 130], toeN: 180, toeF: 180 }))] });
+    frames: [p(S, Object.assign(lie([96, 143], [142, 143]), { head: 0, hN: [182, 145], hF: [180, 145], fN: [36.6, 145], fF: [37, 145], kn: 1, kf: 1, toeN: 180, toeF: 180 })), p(S, Object.assign(lie([96, 143], [141, 134]), { head: 4, hN: [180, 124], hF: [178, 126], fN: [37.4, 133], fF: [38, 135], kn: 1, kf: 1, toeN: 180, toeF: 180 }))] });
   def("mountain", { tempo: 1.2, loop: "cycle", smooth: false, focus: ["core", "legN", "legF"], props: mat,
-    frames: [p(S, Object.assign(lie([88, 112], [130, 96]), { head: -25, hN: [136, 150], hF: [132, 150], fN: [112, 146], fF: [34, 146], toeN: 90, toeF: 90 })), p(S, Object.assign(lie([88, 112], [130, 96]), { head: -25, hN: [136, 150], hF: [132, 150], fN: [34, 146], fF: [112, 146], toeN: 90, toeF: 90 }))] });
+    frames: [p(S, Object.assign(straight([26, 140], 18.5), TOES, { head: 0, hN: [122, 149], hF: [119, 149], fN: [98, 138], fF: [26, 140] })), p(S, Object.assign(straight([26, 140], 18.5), TOES, { head: 0, hN: [122, 149], hF: [119, 149], fN: [26, 140], fF: [98, 138] }))] });
   def("mobility", { tempo: 4, focus: ["core"], props: mat,
-    frames: [p(S, Object.assign(lie([78, 112], [124, 110]), { head: -30, hN: [122, 150], hF: [118, 150], fN: [48, 146], fF: [50, 146], toeN: 180, toeF: 180 })), p(S, Object.assign(lie([62, 126], [106, 132]), { head: 10, hN: [146, 148], hF: [142, 148], fN: [48, 146], fF: [50, 146], toeN: 180, toeF: 180 }))] });
+    frames: [p(S, Object.assign(lie([78, 116], [124, 108]), { head: -12, hN: [119, 149], hF: [116, 149], fN: [48, 146], fF: [50, 146], toeN: 180, toeF: 180 })), p(S, Object.assign(lie([51, 134], [96, 142]), { head: 0, hN: [134, 148], hF: [131, 148], fN: [48, 146], fF: [50, 146], toeN: 180, toeF: 180 }))] });
   def("childpose", { tempo: 5, focus: ["core"], props: mat, note: "Спокійне дихання",
-    frames: [p(S, Object.assign(lie([64, 124], [108, 132]), { head: 12, hN: [148, 148], hF: [144, 148], fN: [48, 146], fF: [50, 146], toeN: 180, toeF: 180 })), p(S, Object.assign(lie([63, 126], [107, 136]), { head: 14, hN: [150, 148], hF: [146, 148], fN: [48, 146], fF: [50, 146], toeN: 180, toeF: 180 }))] });
+    frames: [p(S, Object.assign(lie([51, 134], [96, 142]), { head: 0, hN: [134, 148], hF: [131, 148], fN: [48, 146], fF: [50, 146], toeN: 180, toeF: 180 })), p(S, Object.assign(lie([51, 133.4], [96, 141.6]), { head: 0, hN: [134, 148], hF: [131, 148], fN: [48, 146], fF: [50, 146], toeN: 180, toeF: 180 }))] });
   def("forwardfold", { tempo: 4.5, focus: ["legN", "legF"], props: mat,
     frames: [p(S, { hip: [70, 142], torso: 8, hN: [100, 126], hF: [98, 128], fN: [128, 142], fF: [126, 144], toeN: -80, toeF: -80 }), p(S, { hip: [70, 142], torso: 52, hN: [124, 130], hF: [122, 132], fN: [128, 142], fF: [126, 144], toeN: -80, toeF: -80 })] });
   def("hipflexor", { tempo: 4.5, focus: ["legF"], props: mat,
-    frames: [p(S, { hip: [92, 110], torso: 0, hN: [100, 96], hF: [96, 96], fN: [122, 150], fF: [46, 146], toeF: 180 }), p(S, { hip: [102, 116], torso: -6, hN: [110, 100], hF: [106, 100], fN: [122, 150], fF: [46, 146], toeF: 180 })] });
+    frames: [p(S, { hip: [96, 118], torso: 0, hN: [104, 100], hF: [100, 100], fN: [126, 150], fF: [58, 146], toeF: 180 }), p(S, { hip: [103, 120], torso: 0, hN: [111, 102], hF: [107, 102], fN: [126, 150], fF: [58, 146], toeF: 180 })] });
   def("posture", { view: "front", tempo: 4, focus: ["armN", "armF"],
     frames: [p(F, { hN: [106, 58], hF: [94, 58], en: 1, ef: -1 }), p(F, { hN: [146, 50], hF: [54, 50], en: 1, ef: -1 })] });
-  def("breathing", { view: "front", tempo: 5, focus: ["core"], note: "Вдих і видих",
-    frames: [p(F, {}), p(F, { hip: [100, 89], hN: [132, 66], hF: [68, 66] })] });
+  def("breathing", { tempo: 5, focus: ["core"], props: mat, note: "Вдих і видих",
+    frames: [p(S, Object.assign(lie([98, 142], [52, 142]), { head: 16, hN: [92, 137], hF: [98, 147], en: -1, fN: [126, 150], fF: [123, 150] })), p(S, Object.assign(lie([98, 142], [52, 142]), { head: 16, hN: [92, 133.5], hF: [98, 147], en: -1, fN: [126, 150], fF: [123, 150] }))] });
 
   /* ---------- push ---------- */
   def("wallpush", { tempo: 3, focus: ["armN", "armF"], props: wall(150),
-    frames: [p(S, { hip: [88, 93], torso: 12, hN: [148, 62], hF: [148, 66], fN: [76, 150], fF: [72, 150] }), p(S, { hip: [100, 96], torso: 26, hN: [148, 62], hF: [148, 66], fN: [76, 150], fF: [72, 150] })] });
+    frames: [p(S, Object.assign(straight([78, 150], 72), { hN: [148, 64], hF: [148, 67], fN: [78, 150], fF: [78, 150] })), p(S, Object.assign(straight([78, 150], 58), { hN: [148, 64], hF: [148, 67], fN: [78, 150], fF: [78, 150] }))] });
   def("inclinepush", { tempo: 3, focus: ["armN", "armF"], props: box(128, 36, 34),
-    frames: [p(S, Object.assign(lie([78, 114], [112, 82]), { head: -10, hN: [138, 116], hF: [134, 116], fN: [26, 148], fF: [28, 148], toeN: 90, toeF: 90 })), p(S, Object.assign(lie([84, 122], [120, 96]), { head: -10, hN: [138, 116], hF: [134, 116], fN: [26, 148], fF: [28, 148], toeN: 90, toeF: 90 }))] });
+    frames: [p(S, Object.assign(straight([30, 140], 35), TOES, { hN: [136, 116], hF: [133, 116], fN: [30, 140], fF: [30, 140] })), p(S, Object.assign(straight([30, 140], 22), TOES, { hN: [136, 116], hF: [133, 116], fN: [30, 140], fF: [30, 140] }))] });
   def("pushup", { tempo: 2.8, focus: ["armN", "armF"], props: mat,
-    frames: [p(S, Object.assign(lie([84, 122], [127, 107]), { head: -15, hN: [134, 149], hF: [130, 149], fN: [26, 147], fF: [28, 147], toeN: 90, toeF: 90 })), p(S, Object.assign(lie([84, 137], [129, 133]), { head: -15, hN: [134, 149], hF: [130, 149], fN: [26, 147], fF: [28, 147], toeN: 90, toeF: 90 }))] });
+    frames: [p(S, Object.assign(straight([26, 140], 18.5), TOES, { hN: [124, 149], hF: [121, 149], fN: [26, 140], fF: [26, 140] })), p(S, Object.assign(straight([26, 140], 1.7), TOES, { hN: [124, 149], hF: [121, 149], fN: [26, 140], fF: [26, 140] }))] });
   def("kneepush", { tempo: 2.8, focus: ["armN", "armF"], props: mat,
-    frames: [p(S, Object.assign(lie([86, 118], [128, 104]), { head: -15, hN: [134, 149], hF: [130, 149], fN: [38, 124], fF: [40, 126], toeN: -90, toeF: -90 })), p(S, Object.assign(lie([88, 132], [131, 130]), { head: -15, hN: [134, 149], hF: [130, 149], fN: [40, 122], fF: [42, 124], toeN: -90, toeF: -90 }))] });
+    frames: [p(S, Object.assign(straight([62, 146], 32.4, 30), { hN: [127, 149], hF: [124, 149], fN: [36, 132], fF: [38, 134], toeN: -90, toeF: -90 })), p(S, Object.assign(straight([62, 146], 6.5, 30), { hN: [127, 149], hF: [124, 149], fN: [36, 132], fF: [38, 134], toeN: -90, toeF: -90 }))] });
   def("dips", { tempo: 3, focus: ["armN", "armF"], props: chair(54),
     frames: [p(S, { hip: [96, 114], torso: -2, hN: [84, 116], hF: [86, 116], fN: [142, 150], fF: [138, 150] }), p(S, { hip: [98, 133], torso: -4, hN: [84, 116], hF: [86, 116], fN: [142, 150], fF: [138, 150] })] });
   def("bandpress", { tempo: 2.8, focus: ["armN", "armF"], props: [post(30, 40), band([34, 60], "hN")],
-    frames: [p(S, { hN: [110, 58], hF: [108, 60], fN: [112, 150], fF: [88, 150] }), p(S, { torso: 4, hN: [141, 54], hF: [139, 56], fN: [112, 150], fF: [88, 150] })] });
+    frames: [p(S, { hN: [110, 58], hF: [108, 60], fN: [112, 150], fF: [88, 150] }), p(S, { torso: 0, hN: [140, 54], hF: [138, 56], fN: [112, 150], fF: [88, 150] })] });
   def("dbfloor", { tempo: 3, focus: ["armN", "armF"], props: mat.concat([dbN]),
     frames: [p(S, Object.assign(lie([112, 142], [66, 142]), { hN: [80, 122], hF: [78, 122], fN: [148, 150], fF: [144, 150] })), p(S, Object.assign(lie([112, 142], [66, 142]), { hN: [72, 101], hF: [70, 101], fN: [148, 150], fF: [144, 150] }))] });
   def("benchpress", { tempo: 3, focus: ["armN", "armF"], props: bench(46, 84, 122).concat([{ t: "plate", at: "hN", r: 12 }]),
@@ -144,14 +150,14 @@
     frames: [p(F, { hip: [100, 110], hN: [142, 62], hF: [58, 62], en: 1, ef: -1, fN: [112, 150], fF: [88, 150] }), p(F, { hip: [100, 110], hN: [106, 66], hF: [94, 66], en: 1, ef: -1, fN: [112, 150], fF: [88, 150] })] });
   def("dblateral", { view: "front", tempo: 3, focus: ["armN", "armF"], props: [{ t: "db", at: "hN", w: 5 }, { t: "db", at: "hF", w: 5 }],
     frames: [p(F, { hN: [118, 90], hF: [82, 90] }), p(F, { hN: [152, 52], hF: [48, 52] })] });
-  def("dbtriceps", { tempo: 3, focus: ["armN"], props: [{ t: "db", at: "hN", up: true }],
-    frames: [p(S, { hN: [88, 36], hF: [106, 70] }), p(S, { hN: [100, 8], hF: [106, 70] })] });
+  def("dbtriceps", { tempo: 3, focus: ["armN"], props: chair(54).concat([{ t: "db", at: "hN", up: true }]),
+    frames: [p(S, { hip: [78, 112], torso: 2, hN: [66, 42], hF: [100, 110], en: 1, fN: [104, 150], fF: [98, 150] }), p(S, { hip: [78, 112], torso: 2, hN: [81, 29.5], hF: [100, 110], en: 1, fN: [104, 150], fF: [98, 150] })] });
   def("cabletriceps", { tempo: 2.8, focus: ["armN", "armF"], props: [post(136, 8), cable([138, 12], "hN")],
     frames: [p(S, { torso: 6, hN: [118, 62], hF: [116, 64] }), p(S, { torso: 6, hN: [112, 90], hF: [110, 92] })] });
 
   /* ---------- pull ---------- */
   def("rowband", { tempo: 2.8, focus: ["armN", "armF"], props: [post(168, 40), band([170, 66], "hN")],
-    frames: [p(S, { hN: [140, 66], hF: [138, 68], fN: [110, 150], fF: [92, 150] }), p(S, { torso: -4, hN: [102, 76], hF: [100, 78], fN: [110, 150], fF: [92, 150] })] });
+    frames: [p(S, { hN: [140, 66], hF: [138, 68], fN: [110, 150], fF: [92, 150] }), p(S, { torso: 0, hN: [102, 76], hF: [100, 78], fN: [110, 150], fF: [92, 150] })] });
   def("pullapart", { view: "front", tempo: 2.8, focus: ["armN", "armF"], props: [band("hN", "hF")],
     frames: [p(F, { hN: [110, 56], hF: [90, 56], en: 1, ef: -1 }), p(F, { hN: [148, 54], hF: [52, 54], en: 1, ef: -1 })] });
   def("dbrow", { tempo: 2.8, focus: ["armN"], props: bench(112, 56, 118).concat([dbN]),
@@ -161,6 +167,8 @@
   def("curl", { tempo: 2.8, focus: ["armN", "armF"], props: [dbN, dbF],
     frames: [p(S, { hN: [104, 91], hF: [100, 91] }), p(S, { hN: [112, 56], hF: [108, 58] })] });
   M.alias("dbcurl", "curl");
+  M.alias("airsquat", "squat");
+  M.alias("warmup", "mobility");
   def("bandcurl", { tempo: 2.8, focus: ["armN", "armF"], props: [band("feet", "hN")],
     frames: [p(S, { hN: [104, 91], hF: [100, 91] }), p(S, { hN: [112, 56], hF: [108, 58] })] });
   def("cablecurl", { tempo: 2.8, focus: ["armN", "armF"], props: [post(150, 110), cable([152, 144], "hN")],
@@ -174,9 +182,9 @@
   def("seatedrow", { tempo: 3, focus: ["armN", "armF"], props: seat(66, 116).concat([{ t: "rect", x: 96, y: 62, w: 5, h: 56, back: true }, cable([150, 76], "hN"), post(150, 60)]),
     frames: [p(S, { hip: [78, 112], torso: 6, hN: [124, 74], hF: [122, 76], fN: [112, 150], fF: [106, 150] }), p(S, { hip: [78, 112], torso: 2, hN: [100, 80], hF: [98, 82], fN: [112, 150], fF: [106, 150] })] });
   def("cableface", { tempo: 3, focus: ["armN", "armF"], props: [post(164, 20), cable([166, 38], "hN")],
-    frames: [p(S, { hN: [138, 46], hF: [136, 48], en: -1, ef: -1, fN: [110, 150], fF: [92, 150] }), p(S, { torso: -4, hN: [110, 38], hF: [108, 40], en: -1, ef: -1, fN: [110, 150], fF: [92, 150] })] });
+    frames: [p(S, { hN: [138, 46], hF: [136, 48], en: -1, ef: -1, fN: [110, 150], fF: [92, 150] }), p(S, { torso: 0, hN: [112, 38], hF: [110, 40], en: -1, ef: -1, fN: [110, 150], fF: [92, 150] })] });
   def("backext", { tempo: 3.4, focus: ["core"], props: [{ t: "rect", x: 86, y: 104, w: 26, h: 7, back: true }, { t: "line", a: [98, 111], b: [84, 150], kind: "frame", back: true }, { t: "line", a: [98, 111], b: [118, 150], kind: "frame", back: true }, { t: "pad", at: "fN", r: 4 }],
-    frames: [p(S, Object.assign(lie([100, 100], [134, 132]), { head: 0, hN: [124, 112], hF: [122, 114], fN: [58, 138], fF: [60, 140], toeN: 150, toeF: 150 })), p(S, Object.assign(lie([100, 100], [140, 78]), { head: -10, hN: [128, 98], hF: [126, 100], fN: [58, 138], fF: [60, 140], toeN: 150, toeF: 150 }))] });
+    frames: [p(S, Object.assign(straight([58, 140], 45), { torso: 122, head: 0, hN: [112, 118], hF: [110, 120], fN: [58, 140], fF: [58, 140], toeN: 150, toeF: 150 })), p(S, Object.assign(straight([58, 140], 45), { head: 0, hN: [118, 92], hF: [116, 94], fN: [58, 140], fF: [58, 140], toeN: 150, toeF: 150 }))] });
 
   /* ---------- cardio and whole body ---------- */
   const stride = (step, lift, swing) => [
@@ -238,7 +246,35 @@
   def("burpee", { tempo: 4.2, focus: ["legN", "legF", "core", "armN", "armF"], props: mat,
     frames: [
       p(S, { hN: [104, 16], hF: [100, 16], hip: [100, 84], fN: [103, 144], fF: [97, 144], toeN: 30, toeF: 30 }),
-      p(S, { hip: [84, 118], torso: 52, head: -20, hN: [126, 148], hF: [122, 148], fN: [98, 150], fF: [92, 150] }),
-      p(S, Object.assign(lie([84, 124], [127, 108]), { head: -15, hN: [134, 149], hF: [130, 149], fN: [26, 147], fF: [28, 147], toeN: 90, toeF: 90 }))
+      p(S, { hip: [84, 128], torso: 60, head: -10, hN: [124, 149], hF: [121, 149], fN: [98, 150], fF: [92, 150] }),
+      p(S, Object.assign(straight([26, 140], 18.5), TOES, { hN: [124, 149], hF: [121, 149], fN: [26, 140], fF: [26, 140] }))
     ] });
+  /* ---------- harder movements for trained people ---------- */
+  const hbar = y => [{ t: "rect", x: 60, y: y, w: 80, h: 4, back: true }, post(60, y), post(134, y)];
+  def("bulgarian", { tempo: 3.6, focus: ["legN", "legF"], props: bench(36, 44, 112),
+    frames: [p(S, { hip: [94, 93], torso: 4, hN: [100, 62], hF: [96, 64], en: -1, ef: -1, fN: [112, 150], fF: [66, 108], toeF: 120 }), p(S, { hip: [90, 115], torso: 10, hN: [106, 86], hF: [102, 88], en: -1, ef: -1, fN: [112, 150], fF: [66, 108], toeF: 120 })] });
+  def("pistol", { tempo: 4.2, focus: ["legN", "core"],
+    frames: [p(S, { arc: ["fF"], hN: [126, 60], hF: [124, 62], fF: [114, 147], toeF: -20 }), p(S, { arc: ["fF"], hip: [80, 126], torso: 32, hN: [140, 104], hF: [138, 106], fF: [139, 137], kf: 1, toeF: -70 })] });
+  def("jumpsquat", { tempo: 2.2, focus: ["legN", "legF"],
+    frames: [p(S, { hip: [80, 116], torso: 34, hN: [98, 96], hF: [96, 98], en: -1, ef: -1 }), p(S, { hip: [100, 70], hN: [96, 74], hF: [92, 74], fN: [103, 130], fF: [97, 130], toeN: 50, toeF: 50 })] });
+  def("boxjump", { tempo: 3.4, focus: ["legN", "legF"], props: box(118, 46, 22),
+    frames: [
+      p(S, { hip: [64, 114], torso: 36, hN: [52, 112], hF: [50, 114], fN: [84, 150], fF: [78, 150] }),
+      p(S, { hip: [100, 76], torso: 24, hN: [128, 58], hF: [126, 60], fN: [112, 116], fF: [106, 118], toeN: 20, toeF: 20 }),
+      p(S, { hip: [136, 68], torso: 0, hN: [138, 69], hF: [134, 69], fN: [139, 128], fF: [133, 128] })
+    ] });
+  def("frontsquat", { tempo: 3.6, focus: ["legN", "legF", "core"], props: [{ t: "plate", at: "hN", r: 12 }],
+    frames: [p(S, { hN: [107, 52], hF: [105, 52], en: -1, ef: -1 }), p(S, { hip: [80, 116], torso: 22, hN: [104, 80], hF: [102, 80], en: -1, ef: -1 })] });
+  def("barrow", { tempo: 3.2, focus: ["armN", "armF"], props: [{ t: "plate", at: "hN", r: 11 }],
+    frames: [p(S, { hip: [86, 97], torso: 62, hN: [122, 118], hF: [120, 118], fN: [104, 150], fF: [98, 150] }), p(S, { hip: [86, 97], torso: 62, hN: [106, 100], hF: [104, 100], en: -1, ef: -1, fN: [104, 150], fF: [98, 150] })] });
+  def("declinepush", { tempo: 3, focus: ["armN", "armF"], props: box(12, 30, 32),
+    frames: [p(S, Object.assign(straight([30, 110], 0), TOES, { hN: [130, 149], hF: [127, 149], fN: [30, 110], fF: [30, 110] })), p(S, Object.assign(straight([30, 110], -13), TOES, { hN: [130, 149], hF: [127, 149], fN: [30, 110], fF: [30, 110] }))] });
+  def("clappush", { tempo: 2.4, focus: ["armN", "armF"], props: mat,
+    frames: [p(S, Object.assign(straight([26, 140], 1.7), TOES, { hN: [124, 149], hF: [121, 149], fN: [26, 140], fF: [26, 140] })), p(S, Object.assign(straight([26, 140], 24), TOES, { hN: [122, 128], hF: [121, 128], fN: [26, 140], fF: [26, 140] }))] });
+  def("handstand", { tempo: 3.6, focus: ["armN", "armF", "core"], props: wall(150),
+    frames: [p(S, { hip: [132, 66], torso: 180, hN: [130, 149], hF: [127, 149], fN: [145, 8], fF: [144, 9], toeN: 180, toeF: 180 }), p(S, { hip: [132, 84], torso: 180, hN: [130, 149], hF: [127, 149], fN: [145, 26], fF: [144, 27], toeN: 180, toeF: 180 })] });
+  def("bardips", { tempo: 3.2, focus: ["armN", "armF"], props: [{ t: "rect", x: 78, y: 92, w: 44, h: 4, back: true }, post(82, 96), post(112, 96)],
+    frames: [p(S, { hip: [100, 91], torso: 0, hN: [100, 92], hF: [98, 92], fN: [82, 134], fF: [80, 132], toeN: 60, toeF: 60 }), p(S, { hip: [92, 116], torso: 16, hN: [100, 92], hF: [98, 92], en: -1, ef: -1, fN: [74, 146], fF: [72, 144], toeN: 60, toeF: 60 })] });
+  def("hangraise", { tempo: 3.6, focus: ["core", "legN", "legF"], props: hbar(4),
+    frames: [p(S, { arc: ["fN", "fF"], hip: [100, 91], hN: [102, 8], hF: [98, 8], fN: [110, 149], fF: [109, 149], toeN: 20, toeF: 20 }), p(S, { arc: ["fN", "fF"], hip: [98, 91], torso: 2, hN: [102, 8], hF: [98, 8], fN: [157, 88], fF: [156, 89], toeN: -80, toeF: -80 })] });
 })();

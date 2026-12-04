@@ -1,12 +1,13 @@
 /* Interface language and grammatical address.
-   Ukrainian stays the source. English is a phrase layer on the screens.
+   Ukrainian stays the source. English and Russian are put on the drawn screen by i18n.js.
    Sex picks one Ukrainian form instead of showing both. */
 
 const LANG_KEY = "daymark-lang";
 
 function uiLang() {
   try {
-    return localStorage.getItem(LANG_KEY) === "en" ? "en" : "uk";
+    const saved = localStorage.getItem(LANG_KEY);
+    return saved === "en" || saved === "ru" ? saved : "uk";
   } catch (error) {
     return "uk";
   }
@@ -168,10 +169,10 @@ const UI_PHRASES = [
   ["АВТООНОВЛЕННЯ", "UPDATES ITSELF"],
   ["Раз на тиждень Daymark просить зважитись. Нова вага оновлює той самий план, меню й ідеї їжі.", "Once a week Daymark asks you to weigh in. The new weight updates the same plan, menu, and food ideas."],
   ["Одна цифра на цей тиждень.", "One number for this week."],
-  ["Краще зранку, в схожих умовах. Від неї оновиться план, а меню й ідеї їжі візьмуть ту саму цифру.", "Morning works best, in similar conditions. The plan updates from it, and the menu and food ideas use the same number."],
+  ["Зважуйся зранку, в схожих умовах. Після цього план і меню перерахуються.", "Morning works best, in similar conditions. The plan updates from it, and the menu and food ideas use the same number."],
   ["Зберегти вагу", "Save weight"],
   ["Час зважитись", "Time to weigh in"],
-  ["Одна ранкова цифра. План, меню й ідеї їжі оновляться від неї.", "One morning number. The plan, menu, and food ideas update from it."],
+  ["Зважся зранку. План і меню перерахуються.", "One morning number. The plan, menu, and food ideas update from it."],
   ["Внести вагу", "Log weight"],
   ["Зважитись", "Weigh in"],
   ["РАЗ НА ТИЖДЕНЬ", "ONCE A WEEK"],
@@ -269,7 +270,18 @@ const UI_FEMALE = [
   ["Стати сильнішою", "Стати сильнішою"],
   ["Стати витривалішою", "Стати витривалішою"],
   ["ти зробив", "ти зробила"],
-  ["ти обрав", "ти обрала"]
+  ["ти обрав", "ти обрала"],
+  ["Не впевнена / не впевнений", "Не впевнена"],
+  ["не їла / не їв", "не їла"],
+  ["не їв / не їла", "не їла"],
+  ["відзначив / відзначила", "відзначила"],
+  ["відзначила / відзначив", "відзначила"],
+  ["тренувався / тренувалась", "тренувалась"],
+  ["вніс / внесла", "внесла"],
+  ["Подбав / подбала", "Подбала"],
+  ["що ти їла чи їв", "що ти їла"],
+  ["задав(-ла) сам(-а)", "задала сама"],
+  ["ти задав сам", "ти задала сама"]
 ];
 
 const UI_MALE = [
@@ -285,10 +297,28 @@ const UI_MALE = [
   ["Відновився / відновилася", "Відновився"],
   ["сама / сам", "сам"],
   ["Стати сильнішою", "Стати сильнішим"],
-  ["Стати витривалішою", "Стати витривалішим"]
+  ["Стати витривалішою", "Стати витривалішим"],
+  ["Не впевнена / не впевнений", "Не впевнений"],
+  ["не їла / не їв", "не їв"],
+  ["не їв / не їла", "не їв"],
+  ["відзначив / відзначила", "відзначив"],
+  ["відзначила / відзначив", "відзначив"],
+  ["тренувався / тренувалась", "тренувався"],
+  ["вніс / внесла", "вніс"],
+  ["Подбав / подбала", "Подбав"],
+  ["що ти їла чи їв", "що ти їв"],
+  ["що готова купити", "що готовий купити"],
+  ["Ти обрала меню", "Ти обрав меню"],
+  ["що їла сьогодні", "що їв сьогодні"],
+  ["нічого не їла чи не рухалася", "нічого не їв чи не рухався"],
+  ["Я зробила достатньо", "Я зробив достатньо"],
+  ["що побула з собою", "що побув із собою"],
+  ["ти так обрала", "ти так обрав"],
+  ["задав(-ла) сам(-а)", "задав сам"]
 ];
 
-function uiSwap(text, from, to) {
+/* strict (English phrases): the phrase must end the fragment. loose (Ukrainian address forms): it may sit mid-sentence, only not mid-word. */
+function uiSwap(text, from, to, loose) {
   if (!from || from === to || text.indexOf(from) < 0) return text;
   const letters = /[0-9A-Za-z\u0400-\u04FF\u2019']/u;
   const words = /[A-Za-z\u0400-\u04FF\u2019']/u;
@@ -299,7 +329,7 @@ function uiSwap(text, from, to) {
     if (at < 0) return out + text.slice(index);
     const before = at > 0 ? text[at - 1] : "";
     let afterAt = at + from.length;
-    while (text[afterAt] === " " || text[afterAt] === "\u00a0") afterAt += 1;
+    while (!loose && (text[afterAt] === " " || text[afterAt] === "\u00a0")) afterAt += 1;
     const after = text[afterAt] || "";
     if ((before && letters.test(before)) || (after && words.test(after))) {
       out += text.slice(index, at + 1);
@@ -314,7 +344,7 @@ function uiSwap(text, from, to) {
 
 function voiceUk(text) {
   const pairs = (uiSex() === "female" ? UI_FEMALE : uiSex() === "male" ? UI_MALE : []).slice().sort((a, b) => b[0].length - a[0].length);
-  return pairs.reduce((value, pair) => uiSwap(value, pair[0], pair[1]), text);
+  return pairs.reduce((value, pair) => uiSwap(value, pair[0], pair[1], true), text);
 }
 
 function translateUi(text) {
@@ -324,7 +354,8 @@ function translateUi(text) {
 
 function present(text) {
   const value = String(text == null ? "" : text);
-  if (uiLang() === "en") return translateUi(value);
+  /* English and Russian are put on the drawn screen by i18n.js; here only the Ukrainian address form is chosen. */
+  if (uiLang() !== "uk") return value;
   return voiceUk(value);
 }
 
@@ -356,21 +387,15 @@ if (typeof toast === "function") {
 }
 
 function applyChrome() {
-  document.documentElement.lang = uiLang() === "en" ? "en" : "uk";
-  const close = $("closeModal");
-  if (close) close.setAttribute("aria-label", uiLang() === "en" ? "Close" : "Закрити");
-  const profile = document.querySelector(".header-profile");
-  if (profile) {
-    profile.setAttribute("aria-label", uiLang() === "en" ? "My profile" : "Мій профіль");
-    profile.textContent = uiLang() === "en" ? "Me" : "Я";
-  }
+  document.documentElement.lang = uiLang();
 }
 
 if (typeof profileView === "function") {
   const profileBeforeLocale = profileView;
   profileView = function () {
     const sex = uiSex();
-    const bar = '<section class="lang-bar"><span>МОВА</span><div><button type="button" data-set-lang="uk" class="' + (uiLang() === "uk" ? "on" : "") + '">Українська</button><button type="button" data-set-lang="en" class="' + (uiLang() === "en" ? "on" : "") + '">English</button></div><span>СТАТЬ</span><div><button type="button" data-set-sex="female" class="' + (sex === "female" ? "on" : "") + '">Жінка</button><button type="button" data-set-sex="male" class="' + (sex === "male" ? "on" : "") + '">Чоловік</button></div></section>';
+    const langButton = (code, label) => '<button type="button" data-set-lang="' + code + '" data-keep-lang class="' + (uiLang() === code ? "on" : "") + '">' + label + '</button>';
+    const bar = '<section class="lang-bar"><span>МОВА</span><div>' + langButton("uk", "Українська") + langButton("en", "English") + langButton("ru", "Русский") + '</div><span>СТАТЬ</span><div><button type="button" data-set-sex="female" class="' + (sex === "female" ? "on" : "") + '">Жінка</button><button type="button" data-set-sex="male" class="' + (sex === "male" ? "on" : "") + '">Чоловік</button></div></section>';
     return profileBeforeLocale().replace('<div class="profile-grid">', bar + '<div class="profile-grid">');
   };
 }
@@ -378,9 +403,7 @@ if (typeof profileView === "function") {
 document.addEventListener("click", event => {
   const langButton = event.target.closest("[data-set-lang]");
   if (langButton) {
-    try { localStorage.setItem(LANG_KEY, langButton.dataset.setLang === "en" ? "en" : "uk"); } catch (error) {}
-    applyChrome();
-    if (typeof render === "function") render();
+    if (typeof setUiLang === "function") setUiLang(langButton.dataset.setLang);
     return;
   }
   const sexButton = event.target.closest("[data-set-sex]");

@@ -602,6 +602,12 @@ function markUserId() {
 
 let markRemoteState = "";
 
+/* The server answers in Ukrainian unless the message itself asks for another language. */
+function markLangHint() {
+  const lang = typeof uiLang === "function" ? uiLang() : "uk";
+  return lang === "en" ? "\n(Reply in English.)" : lang === "ru" ? "\n(Отвечай на русском языке.)" : "";
+}
+
 async function markRemoteTurn(text, image) {
   const remote = window.MARK_REMOTE || {};
   if (!remote.url) { markRemoteState = "none"; return null; }
@@ -613,7 +619,7 @@ async function markRemoteTurn(text, image) {
   const response = await fetch(String(remote.url).replace(/\/$/, "") + "/v1/turn", {
     method: "POST",
     headers: { "Content-Type": "application/json", "Authorization": "Bearer " + (remote.secret || "") },
-    body: JSON.stringify({ user: markUserId(), text: String(text || "").slice(0, 600), image: image || null, context: markSpeakContext(), history: history })
+    body: JSON.stringify({ user: markUserId(), text: String(text || "").slice(0, 600) + markLangHint(), lang: typeof uiLang === "function" ? uiLang() : "uk", image: image || null, context: markSpeakContext(), history: history })
   }).catch(error => { markRemoteState = "offline"; throw error; });
   const data = await response.json().catch(() => null);
   markRemoteState = response.status === 401 ? "auth" : data && data.ok ? "ok" : data && data.reason === "quota" ? "quota" : "error";
@@ -790,7 +796,7 @@ async function markHandle(text) {
 
 function markBubble(line) {
   const photo = line.image && String(line.image).indexOf("data:image/") === 0 ? '<img class="mark-photo" alt="Фото в розмові" src="' + line.image + '">' : "";
-  const text = line.text ? "<p>" + esc(line.text).replace(/\n/g, "<br>") + "</p>" : "";
+  const text = line.text ? "<p>" + esc(line.text).replace(/\n/g, "<br>") + "</p>" : (!photo && line.role === "user" && !(line.cards || []).length ? "<p>📷 Фото</p>" : "");
   const cards = (line.cards || []).map(meal => {
     if (meal.kind === "workout") return '<article class="mark-workout"><b>' + esc(meal.name) + "</b><small>" + (meal.minutes ? meal.minutes + " хв" : "") + (meal.tag ? " · " + esc(meal.tag) : "") + '</small><button type="button" data-action="mark-workout" data-id="' + esc(meal.programId || "") + '">Відкрити тренування</button></article>';
     const source = meal.kcalSource === "estimate" ? " · приблизно" : "";
@@ -887,7 +893,7 @@ async function markHear(apply, button) {
   const Speech = window.SpeechRecognition || window.webkitSpeechRecognition;
   if (!Speech) { toast("У цьому браузері скажи текстом. На телефоні слухає застосунок."); return; }
   const recognition = new Speech();
-  recognition.lang = "uk-UA";
+  recognition.lang = appLocale();
   recognition.onresult = event => {
     const text = event.results && event.results[0] && event.results[0][0] && event.results[0][0].transcript;
     if (text) apply(text);

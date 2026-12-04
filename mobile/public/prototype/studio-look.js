@@ -57,7 +57,7 @@
     const ym = selectedDate.slice(0, 7);
     const done = completed(goalItem);
     const days = total(goalItem);
-    return '<section class="studio-calendar"><div class="studio-calendar-head"><div>' + note('МІЙ КАЛЕНДАР / ' + monthTitle(ym).toUpperCase()) + '<h2>Видно кожен твій крок.</h2></div>' + go('journey', 'Увесь шлях', 'studio-text', 'arrow') + '</div><div class="studio-calendar-stats"><div><b>' + done + '</b><span>закреслено з ' + days + '</span></div><div><b>' + Math.max(0, diff(today(), goalItem.end)) + '</b><span>днів до твоєї дати</span></div></div>' + victoryCalendar(goalItem, ym) + '<div class="studio-calendar-foot"><span>Торкнися дати, щоб її закреслити</span>' + action('studio-check', goalItem.checks[selectedDate] ? 'Змінити позначку' : 'Закреслити день', 'studio-primary', 'check') + '</div></section>';
+    return '<section class="studio-calendar"><div class="studio-calendar-head"><div>' + note('МІЙ КАЛЕНДАР / ' + monthTitle(ym).toUpperCase()) + '<h2>Календар цілі</h2></div>' + go('journey', 'Увесь шлях', 'studio-text', 'arrow') + '</div><div class="studio-calendar-stats"><div><b>' + done + '</b><span>закреслено з ' + days + '</span></div><div><b>' + Math.max(0, diff(today(), goalItem.end)) + '</b><span>днів до твоєї дати</span></div></div>' + victoryCalendar(goalItem, ym) + '<div class="studio-calendar-foot"><span>Торкнися дати, щоб її закреслити</span>' + action('studio-check', goalItem.checks[selectedDate] ? 'Змінити позначку' : 'Закреслити день', 'studio-primary', 'check') + '</div></section>';
   };
 
   homeApp = function () {
@@ -72,8 +72,8 @@
     const movement = movementTotals(selectedDate);
     const dayLog = state.logs[selectedDate];
     const slept = sleepDuration(dayLog?.sleep);
-    const shortcut = '<button type="button" class="studio-training-shortcut" data-action="training-home"><span class="training-shortcut-symbol" aria-hidden="true">' + svg('dumbbell') + '</span><span><small>ТРЕНУВАННЯ / НА СЬОГОДНІ</small><strong>Знайти своє заняття</strong><em>Дім, зал або прогулянка · вправи й плеєр</em></span></button>';
-    const pulse = '<section class="studio-pulse"><div class="studio-pulse-head"><div>' + note('РУХ + ВІДНОВЛЕННЯ / ' + (selectedDate === today() ? 'СЬОГОДНІ' : 'ОБРАНИЙ ДЕНЬ')) + '<h2>Твій день у цифрах</h2></div>' + go('move', 'Деталі руху', 'studio-text', 'arrow') + '</div><div class="studio-pulse-grid">' +
+    const shortcut = '<button type="button" class="studio-training-shortcut" data-action="training-home"><span class="training-shortcut-symbol" aria-hidden="true">' + svg('dumbbell') + '</span><span><small>ТРЕНУВАННЯ / НА СЬОГОДНІ</small><strong>Обрати тренування</strong><em>Дім, зал або прогулянка · вправи й плеєр</em></span></button>';
+    const pulse = '<section class="studio-pulse"><div class="studio-pulse-head"><div>' + note('РУХ + ВІДНОВЛЕННЯ / ' + (selectedDate === today() ? 'СЬОГОДНІ' : 'ОБРАНИЙ ДЕНЬ')) + '<h2>Кроки, тренування, сон</h2></div>' + go('move', 'Деталі руху', 'studio-text', 'arrow') + '</div><div class="studio-pulse-grid">' +
       '<button class="studio-pulse-stat steps" data-action="steps"><span class="pulse-symbol">↗</span><small>Кроки</small><b>' + (dayLog?.steps ? num(dayLog.steps) : '—') + '</b><em>' + (dayLog?.steps ? 'внесено за день' : 'Додати кроки') + '</em></button>' +
       '<button class="studio-pulse-stat burnt" data-action="watch-day"><span class="pulse-symbol">✦</span><small>Активні ккал</small><b>' + (movement.activeKcal === null ? '—' : '≈ ' + num(movement.activeKcal)) + '</b><em>' + (movement.activeKcal === null ? 'Ще немає оцінки' : movement.hasDayWatch ? 'з годинника, вручну' : 'за записаним рухом') + '</em></button>' +
       '<button class="studio-pulse-stat workout" data-view="move"><span class="pulse-symbol">' + svg('dumbbell') + '</span><small>Тренування</small><b>' + (movement.sessions ? num(movement.minutes) + ' хв' : '—') + '</b><em>' + (movement.sessions ? movement.sessions + ' ' + (typeof vpPlural === 'function' ? vpPlural(movement.sessions, 'активність', 'активності', 'активностей') : 'активностей') : 'Додати активність') + '</em></button>' +
@@ -82,13 +82,13 @@
     const currentProgram = typeof myPlanActive === 'function' ? myPlanActive() : null;
     const programDates = currentProgram?.food?.days || [];
     const programStatus = programDates.length ? fdate(programDates[0].date, true) + ' — ' + fdate(programDates[programDates.length - 1].date, true) : 'ПЕРСОНАЛЬНИЙ ПЛАН / 7 ДНІВ';
-    const weekly = '<section class="studio-program"><div class="studio-program-head"><span class="studio-program-kicker">' + esc(programStatus) + '</span><span class="studio-program-badge">' + (currentProgram ? 'Моя програма' : 'Почнемо?') + '</span></div><h2>Твоя програма.<br><span>Твій темп.</span></h2><p>' + (currentProgram ? 'Твоє меню та розклад тренувань на тиждень.' : 'Склади програму харчування й тренувань під свою ціль.') + '</p><div class="studio-program-grid"><button type="button" class="studio-program-food" data-action="studio-week-food"><span class="studio-program-picture">' + art('food-bowl') + '<i>01 / ЇЖА</i></span><span class="studio-program-label"><b>Харчування</b><small>Меню, порції та рецепти</small></span><span class="studio-program-arrow">↗</span></button><button type="button" class="studio-program-move" data-action="studio-week-move"><span class="studio-program-picture">' + art(trainArt()) + '<i>02 / РУХ</i></span><span class="studio-program-label"><b>Тренування</b><small>Розклад, вправи й відпочинок</small></span><span class="studio-program-arrow">↗</span></button></div>' + action('my-plan', currentProgram ? 'Відкрити всю програму' : 'Скласти мою програму', 'studio-program-open', 'arrow') + '<small class="studio-program-foot">' + (currentProgram ? 'Меню та заняття можна переглянути окремо.' : 'Коротка анкета → твоя програма на тиждень') + '</small></section>';
+    const weekly = '<section class="studio-program"><div class="studio-program-head"><span class="studio-program-kicker">' + esc(programStatus) + '</span><span class="studio-program-badge">' + (currentProgram ? 'Моя програма' : 'Почнемо?') + '</span></div><h2>Програма<br><span>на цей тиждень</span></h2><p>' + (currentProgram ? 'Твоє меню та розклад тренувань на тиждень.' : 'Склади програму харчування й тренувань під свою ціль.') + '</p><div class="studio-program-grid"><button type="button" class="studio-program-food" data-action="studio-week-food"><span class="studio-program-picture">' + art('food-bowl') + '<i>01 / ЇЖА</i></span><span class="studio-program-label"><b>Харчування</b><small>Меню, порції та рецепти</small></span><span class="studio-program-arrow">↗</span></button><button type="button" class="studio-program-move" data-action="studio-week-move"><span class="studio-program-picture">' + art(trainArt()) + '<i>02 / РУХ</i></span><span class="studio-program-label"><b>Тренування</b><small>Розклад, вправи й відпочинок</small></span><span class="studio-program-arrow">↗</span></button></div>' + action('my-plan', currentProgram ? 'Відкрити всю програму' : 'Скласти мою програму', 'studio-program-open', 'arrow') + '<small class="studio-program-foot">' + (currentProgram ? 'Меню та заняття можна переглянути окремо.' : 'Коротка анкета → твоя програма на тиждень') + '</small></section>';
     return '<div class="studio-home studio-home-v2"><div class="studio-page-heading"><div>' + note('ТВОЯ СТОРІНКА') + '<h1>Мій день</h1></div>' + dateControl() + '</div>' + goalBlock + energy + weekly + shortcut + pulse + homeCalendar(goalItem) + markDoor +
-      '<div class="studio-section-title studio-rhythm-title"><div>' + note('ТЕ, ЩО РОБИТЬ ДЕНЬ ТВОЇМ') + '<h2>Твій ритм <span>✳</span></h2></div>' + action('my-plan', 'План на тиждень', 'studio-text', 'arrow') + '</div><div class="studio-stories">' +
+      '<div class="studio-section-title studio-rhythm-title"><div>' + note('ШВИДКИЙ ПЕРЕХІД') + '<h2>Усі розділи <span>✳</span></h2></div>' + action('my-plan', 'План на тиждень', 'studio-text', 'arrow') + '</div><div class="studio-stories">' +
       artCard('studio-train', 'ТРЕНУВАННЯ', 'Обрати рух', 'Дім, зал і кардіо', theme() === 'ink' ? 'workout-gym' : 'workout-band', 'data-view="move"') +
       artCard('studio-recipes', 'РЕЦЕПТИ', 'Знайти страву', 'Ідеї на сьогодні', 'food-syrnyky', 'data-view="recipes"') + '</div><div class="studio-utilities studio-utilities-v2">' +
       go('supports', 'Мої дії', 'studio-secondary', 'check') + go('sleep', 'Сон', 'studio-secondary', 'clock') + action('wellbeing', 'Медитації', 'studio-secondary', 'sun') + go('coach', 'Підсумок дня', 'studio-secondary', 'bell') + '</div>' +
-      (state.demo ? '<button type="button" class="studio-start-cta" data-action="onboard"><span>Це приклад дня. Налаштуй свою ціль і отримай план.</span><b>Почати ↗</b></button>' : '') + '</div>';
+      '</div>';
   };
 
   foodView = () => '<div class="studio-diary-page"><div class="studio-page-heading"><div>' + note('DAYMARK / ХАРЧУВАННЯ') + '<h1>Моя їжа</h1></div>' + dateControl() + '</div><div class="studio-diary-tools">' + action('photo', 'Фото тарілки', 'studio-primary', 'camera') + action('studio-voice', 'Сказати Марку', 'studio-secondary', 'mic') + action('food-add', 'Знайти продукт', 'studio-secondary', 'plus') + '<button type="button" class="studio-secondary studio-scan" data-action="scan">' + (typeof icon === 'function' ? icon('barcode') : '') + '<span>Штрихкод</span></button>' + '</div>' + diaryDaySummary() + '<h2 class="studio-diary-caption">Додавай у свій прийом їжі</h2><div class="diary-meals">' + DIARY_MEALS.map(([type, name, iconText]) => diaryMealSection(type, name, iconText)).join('') + '</div>' + diaryWaterPanel() + '<div class="studio-diary-end">' + go('recipes', 'Ідеї страв', 'studio-secondary', 'arrow') + action('mark', 'Порада Марка', 'studio-secondary', 'arrow') + '</div></div>';
@@ -115,8 +115,8 @@
   const previousTrainingStudio = trainingStudio;
   trainingStudio = function () {
     let html = previousTrainingStudio();
-    html = html.replace('Тренування<br><em>під твою</em><br>ціль.', 'Твій рух.<br><em>Твій ритм.</em>')
-      .replace('Вдома, у залі чи надворі. Обери план і проходь вправи крок за кроком.', 'Твоя програма на тиждень, заняття на сьогодні й підказки до кожної вправи — в одному місці.')
+    html = html.replace('Тренування<br><em>під твою</em><br>ціль.', 'Тренування<br><em>на тиждень</em>')
+      .replace('Вдома, у залі чи надворі. Обери план і проходь вправи крок за кроком.', 'Програма на тиждень, заняття на сьогодні й підказки до кожної вправи.')
       .replace('<div class="training-cover-count">', '<button type="button" class="training-cover-cta" data-action="training-scroll-list">Обрати заняття</button><div class="training-cover-count">')
       .replace('<section class="training-browse">', '<section class="training-browse"><div class="training-pick-intro"><span>ХОЧЕШ ПОЧАТИ ЗАРАЗ?</span><strong>Обери заняття на сьогодні</strong><small>Подивись вправи й час до старту. Плеєр проведе крок за кроком.</small></div>');
     html = html.replace(/<section class="training-guide-links">[\s\S]*?<\/section>/, '');
@@ -223,9 +223,7 @@
   };
   ['food', 'move'].forEach(kind => {
     actions['studio-week-' + kind] = () => {
-      openMyPlan();
-      const heading = Array.from(document.querySelectorAll('.plan-scroll .mp-block h3')).find(el => kind === 'food' ? el.textContent.startsWith('Їжа на') : el.textContent === 'Рух на тиждень');
-      if (heading) heading.closest('.mp-block').scrollIntoView({ block: 'start' });
+      openMyPlan(kind);
     };
   });
 

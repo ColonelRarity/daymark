@@ -41,6 +41,23 @@ async function open(page) { await page.goto(URL); await page.waitForFunction(() 
 
 async function onboard(page) {
   await open(page);
+  const tap = async selector => { await page.click(selector, { timeout: 3000 }); await wait(350); };
+  if (await page.locator("[data-wf-next]").count()) {
+    await tap("[data-wf-next]");
+    await page.fill('[data-wf-field="body.name"]', "Тест");
+    await tap("[data-wf-next]");
+    await tap('[data-wf-sex="male"]'); await wait(300);
+    await tap('[data-wf-goal="lose"]');
+    await tap("[data-wf-next]");
+    await page.fill('[data-wf-field="body.age"]', "34");
+    await page.fill('[data-wf-field="body.height"]', "180");
+    await page.fill('[data-wf-field="body.weight"]', "92");
+    await page.fill('[data-wf-field="goal.targetWeight"]', "82");
+    await tap("[data-wf-next]");
+    await tap("[data-wf-next]");
+    await wait(500);
+    return;
+  }
   await page.click('[data-start-set="body.sex:male"]');
   await page.evaluate(() => { const set = (field, value) => { const el = document.querySelector('[data-field="' + field + '"]'); if (el) el.value = value; }; set("body.age", 34); set("body.height", 180); set("body.weight", 92); set("goal.targetWeight", 82); });
   for (let step = 0; step < 6; step += 1) {
@@ -67,10 +84,21 @@ async function main() {
 
   /* first run */
   await open(page);
-  await page.locator("button", { hasText: /Далі/ }).last().click(); await wait(400);
-  ok("start: «Далі» without sex stays on step one and points at the field", await page.evaluate(() => startDraft.step === 0 && !!document.querySelector(".start-missing")));
+  ok("welcome: first run opens the welcome, not the questionnaire", await page.evaluate(() => document.getElementById("modal").classList.contains("welcome-flow") && /Привіт/.test(document.getElementById("modalBody").innerText)));
+  await page.click("[data-wf-next]"); await wait(300); await page.click("[data-wf-next]"); await wait(300);
+  await page.click("[data-wf-next]"); await wait(300);
+  ok("welcome: «Далі» without an address stays on that screen", await page.evaluate(() => welcomeStep === 2));
+  await page.reload(); await page.waitForFunction(() => typeof state !== "undefined"); await wait(700);
+  ok("welcome: a reopened app returns to the same screen", await page.evaluate(() => welcomeStep === 2 && document.getElementById("modal").classList.contains("welcome-flow")));
+  await page.evaluate(() => welcomeGo(0)); await wait(600);
   await onboard(page);
-  ok("start: plan is built", await page.evaluate(() => state.profile.sex === "male" && Number(state.settings.calories) > 1500 && !!state.dayPlan), await page.evaluate(() => String(state.settings.calories)));
+  ok("welcome: «він» switches the look to Ink", await page.evaluate(() => document.documentElement.dataset.studio === "ink" && localStorage.getItem("daymark-studio-style") === "ink"));
+  ok("start: plan is built", await page.evaluate(() => state.profile.sex === "male" && state.profile.name === "Тест" && Number(state.settings.calories) > 1500 && !!state.dayPlan && !document.getElementById("modal").open), await page.evaluate(() => String(state.settings.calories)));
+  ok("welcome: home invites to tell about food and movement", await page.evaluate(() => { navigate("today"); return !!document.querySelector('.wf-home [data-action="welcome-rest"]'); }));
+  await page.click('.wf-home [data-action="welcome-rest"]'); await wait(500);
+  ok("welcome: the rest opens on «Як живу і їм»", await page.evaluate(() => document.getElementById("modal").classList.contains("start-flow") && startDraft.step === 1));
+  for (let step = 1; step < 4; step += 1) { await page.locator("[data-start-next]").click({ timeout: 3000 }).catch(() => {}); await wait(700); }
+  ok("welcome: finishing the rest keeps one goal and drops the card", await page.evaluate(() => { navigate("today"); return state.goals.length === 1 && !state.startChoices.meta.welcome && !document.querySelector(".wf-home") && !document.getElementById("modal").open; }), await page.evaluate(() => JSON.stringify({ goals: state.goals.length, welcome: !!state.startChoices.meta.welcome, card: !!document.querySelector(".wf-home"), open: document.getElementById("modal").open, step: startDraft.step, cls: document.getElementById("modal").className })));
 
   /* every screen */
   const views = await page.evaluate(() => { const bad = []; for (const view of Object.keys(VIEW_NAMES)) { try { navigate(view); } catch (error) { bad.push(view + ": " + error.message); continue; } const box = document.getElementById("view"); if (box.innerText.length < 80 || /undefined|NaN|\[object/.test(box.innerText)) bad.push(view); box.querySelectorAll("[data-action]").forEach(el => { if (!actions[el.dataset.action]) bad.push(view + " → " + el.dataset.action); }); } navigate("today"); return bad; });

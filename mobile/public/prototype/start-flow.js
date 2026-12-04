@@ -128,6 +128,11 @@ function sPills(path, options, multi) {
   return '<div class="start-pills">' + options.map(([value, label]) => sPill(path, value, label, multi)).join("") + '</div>';
 }
 
+/* The nine training levels as one tall list: each line is a sentence, so pills in a row would not read. */
+function sLevels() {
+  return '<div class="start-pills start-levels">' + TRAINING_LEVELS.map(([value, label]) => sPill("move.level", value, '<i>' + value + '</i>' + label)).join("") + '</div>';
+}
+
 function sKicker(text, hint) {
   return '<div class="start-kicker">' + text + (hint ? '<small>' + hint + '</small>' : '') + '</div>';
 }
@@ -215,7 +220,7 @@ function startStepMove() {
   const moveBody = wants === "no" ? '<p class="start-lead">Добре. У плані тренувань не буде — лише кроки без норми. Повернути рух можна будь-коли в «Моєму плані».</p>' :
     sKicker("ЩО ПОДОБАЄТЬСЯ") + sPills("move.like", formats, true)
     + sKicker("ЧОГО НЕ ХОЧУ") + sPills("move.dislike", formats, true)
-    + sKicker("ДОСВІД У ЗАЛІ") + sPills("move.gymExperience", [["none", "Не було"], ["some", "Трохи"], ["regular", "Регулярно"]])
+    + sKicker("ТВОЯ ПІДГОТОВКА", "від неї залежить складність вправ") + sLevels()
     + sKicker("ЩО Є З ОБЛАДНАННЯ", "програми лише на тому, що є") + sPills("move.gear", Object.entries(PlanEngine.GEAR), true)
     + sKicker("ДНІВ НА ТИЖДЕНЬ") + sPills("move.days", [[1, "1"], [2, "2"], [3, "3"], [4, "4"], [5, "5"]])
     + sKicker("ТРИВАЛІСТЬ") + sPills("move.minutes", [[15, "15 хв"], [20, "20 хв"], [30, "30 хв"], [45, "45 хв"], [60, "60 хв"]])
@@ -422,7 +427,7 @@ function startHandleControl(target) {
   if (goalButton) { startSet("goal.id", goalButton.dataset.startGoal); startSet("goal.custom", ""); return true; }
   if (setButton) {
     const [path, value] = setButton.dataset.startSet.split(":");
-    const numeric = ["food.meals", "food.cookTime", "move.days", "move.minutes"].includes(path);
+    const numeric = ["food.meals", "food.cookTime", "move.days", "move.minutes", "move.level"].includes(path);
     startSet(path, numeric ? Number(value) : value);
     return true;
   }

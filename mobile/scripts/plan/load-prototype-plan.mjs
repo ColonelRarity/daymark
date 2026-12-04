@@ -36,6 +36,7 @@ export function loadPrototypePlan({ todayIso } = {}) {
   run(between(read("training-flow.js"), "Object.assign(TRAINING_EXERCISES", "\nconst TRAINING_DRAFT_KEY"), "training-flow.js:data");
   run(between(read("training-evolution.js"), "Object.assign(TRAINING_EXERCISES", "\nconst TRAINING_INTENTS"), "training-evolution.js:data");
   run(between(read("training-expansion.js"), "TRAINING_PLANS.push(", "\nconst originalExpanded"), "training-expansion.js:data");
+  run(between(read("exercise-library.js"), "Object.assign(TRAINING_EXERCISES", "\n/* Every exercise shows"), "exercise-library.js:data");
 
   run(read("energy-calc.js"), "energy-calc.js");
   run(read("plan-engine.js"), "plan-engine.js");

@@ -1,0 +1,570 @@
+5001|ODbL 1.0 (attribution, share-alike)|ODbL 1.0 (атрибуция, share-alike)
+5002|Daymark · common product|Daymark · обычный продукт
+5003|own card|своя карточка
+5004|Daymark · typical recipe|Daymark · типовая рецептура
+5005|Venue menu|Меню заведения
+5006|the venue’s public data|публичные данные заведения
+5007|Daymark recipe|Рецепт Daymark
+5008|My product|Мой продукт
+5009|the person’s data|данные человека
+5010|Drink builder|Конструктор напитка
+5011|calculation|расчёт
+5012|your numbers|твои цифры
+5013|Venue data|Данные заведения
+5014|official menu|официальное меню
+5015|Reference table|Справочная таблица
+5016|reference average|среднее справочное
+5017|Average for the product|Среднее для продукта
+5018|±10 %, the cooking method matters|±10 %, способ приготовления важен
+5019|Label · Open Food Facts|Этикетка · Open Food Facts
+5020|entered by the community, check the pack|внесено сообществом, сверь с пачкой
+5021|sum of the ingredients|сумма ингредиентов
+5022|Calculated from the ingredients|Расчёт по составу
+5023|your ingredients, reference values|твой состав, справочные ингредиенты
+5024|Typical recipe|Типовая рецептура
+5025|a range, not the kitchen’s data|диапазон, не данные кухни
+5026|Venue weight · kcal estimate|Вес заведения · оценка ккал
+5027|rough estimate|грубая оценка
+5028|raw|сырое
+5029|cooked|готовое
+5030|dry|сухое
+5031|ready dish|готовое блюдо
+5032|Ciqual 2025 reference|Справочник Ciqual 2025
+5033|USDA reference|Справочник USDA
+5034|=|=
+7258|Sliced white loaf|Батон нарезной
+7259|slice|ломтик
+7260|Sauerkraut|Капуста квашеная
+7261|Salted / pickled cucumbers|Огурцы солёные / маринованные
+7262|cucumber|огурец
+7263|cup|чашка
+7264|Black tea with sugar, 1 tsp per cup|Чай чёрный с сахаром, 1 ч. л. на чашку
+7265|Tea (USDA 173227) plus 5 g of sugar (USDA 169655) per 250 ml. Two spoons is twice as much.|Чай (USDA 173227) плюс 5 г сахара (USDA 169655) на 250 мл. Две ложки — вдвое больше.
+7266|Drinking water|Вода питьевая
+7267|glass|стакан
+7268|half|половинка
+7269|Close in composition to Ukrainian pectin zefir: sugar, protein, little fat. A chocolate coating adds ≈ 40 kcal per half.|По составу близок к украинскому зефиру на пектине: сахар, белок, мало жира. Шоколадная глазурь добавляет ≈ 40 ккал на половинку.
+7270|Filled chocolate candies, average|Конфеты шоколадные с начинкой, среднее
+7271|candy|конфета
+7272|Caramel, hard candies|Карамель, леденцы
+7273|Jelly marmalade|Мармелад желейный
+7274|piece|кусочек
+7275|Coconut milk, canned|Кокосовое молоко, консервированное
+7276|Hard cheese 45 %, average|Сыр твёрдый 45 %, среднее
+7277|An average for hard cheese with 45 % fat in dry matter. A specific brand may differ by ±40 kcal.|Среднее для твёрдого сыра 45 % жира в сухом веществе. Конкретная марка может отличаться на ±40 ккал.
+7278|Soft goat cheese|Сыр козий мягкий
+7279|Salted pork fat (salo)|Сало свиное солёное
+7280|Energy drink, with sugar|Энергетический напиток, с сахаром
+7281|can|банка
+7282|Energy drink, sugar-free|Энергетический напиток без сахара
+7283|Cola, with sugar|Кола, с сахаром
+7284|Cola, sugar-free (zero, light)|Кола без сахара (зеро, лайт)
+7285|Whey protein, powder|Протеин сывороточный, порошок
+7286|scoop|скуп
+7287|An average for concentrate and isolate without flavourings. The numbers on your tub’s label are more exact.|Среднее для концентрата и изолята без вкусовых добавок. На этикетке твоей банки цифры точнее.
+7288|Red / black caviar|Икра красная / чёрная зернистая
+7289|tablespoon|столовая ложка
+7290|Bagel|Бублик
+7291|bagel|бублик
+7292|Clear chicken broth|Бульон куриный, прозрачный
+7293|plate|тарелка
+7294|Potato pancakes (deruny), fried|Драники, жареные
+7295|portion|порция
+7296|Milk crêpes, no filling|Блины на молоке, без начинки
+7297|Korean-style carrot|Морковь по-корейски
+7298|Carrot with oil, sugar and vinegar. The amount of oil decides almost everything.|Морковь с маслом, сахаром и уксусом. Количество масла решает почти всё.
+7299|Sunflower halva|Халва подсолнечная
+7300|An average of labels of Ukrainian sunflower halva. Glazed halva has more.|Среднее этикеток украинской подсолнечной халвы. Глазированная — больше.
+7301|Berry kissel|Кисель ягодный
+7302|Starch, sugar, berries. Without sugar it is half as much.|Крахмал, сахар, ягоды. Без сахара — вдвое меньше.
+7303|Cranberry mors|Морс клюквенный
+7304|Julienne with chicken and mushrooms|Жюльен с курицей и грибами
+7305|cocotte|кокотница
+7306|Pork aspic (kholodets)|Холодец свиной
+7307|Chicken aspic is closer to the lower end, pork with skin to the upper one.|Куриный холодец ближе к нижней границе, свиной со шкуркой — к верхней.
+7308|Cheburek with meat|Чебурек с мясом
+7309|cheburek|чебурек
+7310|Deep-fried. The oil inside is already counted.|Жаренный во фритюре. Масло внутри уже учтено.
+7311|Courgette spread (ikra)|Икра кабачковая
+7312|Glazed curd bar|Сырок глазированный
+7313|curd bar|сырок
+7314|An average of labels. The number from your pack is more exact — enter it as your own product.|Среднее этикеток. Цифра с твоей упаковки точнее — внеси её как свой продукт.
+7315|Muesli with dried fruit, average|Мюсли с сухофруктами, среднее
+7316|Without milk. Baked muesli with honey and nuts is granola, it has its own card.|Без молока. Запечённые мюсли с мёдом и орехами — это уже гранола, у неё отдельная карточка.
+7317|Gingerbread (pryanyk), average|Пряник, среднее
+7318|gingerbread|пряник
+7319|shot|шот
+7320|=|=
+7321|=|=
+7322|=|=
+7323|=|=
+7324|=|=
+7325|=|=
+8950|My mark is already there|Моя отметка уже есть
+8951|See my path|Посмотреть мой путь
+8952|Walks|Прогулки
+8953|Editorial photo of movement|Редакционная фотография движения
+8954|DAYMARK TRAINING / YOUR MOVEMENT|DAYMARK TRAINING / ТВОЁ ДВИЖЕНИЕ
+8955|for your|под твою
+8956|goal.|цель.
+8957|At home, in the gym or outdoors. Choose a plan and do the exercises step by step.|Дома, в зале или на улице. Выбери план и проходи упражнения шаг за шагом.
+8958|IN THE LIBRARY|В БИБЛИОТЕКЕ
+8959|WITH|СО
+8960|ME 🏋️|МНОЙ 🏋️
+8961|Your plan for 7 days.|Твой план на 7 дней.
+8962|Workout collections|Коллекции тренировок
+8963|CHOOSE YOUR FORMAT|ВЫБЕРИ СВОЙ ФОРМАТ
+8964|Where will you|Где будешь
+8965|train?|заниматься?
+8966|First choose a familiar format. Then set the goal and equipment — no need to scroll through every programme.|Сначала выбери знакомый формат. Потом уточни цель и инвентарь — не нужно листать все программы.
+8967|Refine the filters|Уточнить фильтры
+8968|place · goal · equipment ↗|место · цель · инвентарь ↗
+8969|Where do you train?|Где тренируешься?
+8970|What type?|Какой тип?
+8971|What do you have at hand?|Что есть под рукой?
+8972|LIBRARY / FOUND|БИБЛИОТЕКА / НАЙДЕНО
+8973|Each one can be viewed before you start|Каждую можно посмотреть до старта
+8974|· stages:|· этапов:
+8975|There is no programme for this combination yet. Change one filter.|Для такого сочетания пока нет программы. Измени один фильтр.
+8976|Show all ↗|Показать все ↗
+8977|Show more|Показать ещё
+8978|Before you start|Прежде чем начать
+8979|These are examples for adults, not a medical prescription. Start with a load you can manage; sharp pain, dizziness or unusual symptoms are a reason to stop.|Это примеры для взрослых, а не медицинское назначение. Начинай с посильной нагрузки; острая боль, головокружение или необычные симптомы — повод остановиться.
+8980|How did we put these programmes together?|Как мы составили эти программы?
+8981|Volume, time and frequency should be adjusted gradually. With an injury, pregnancy or medical limits, agree the sessions with a specialist. The animated figure is a guide, not a technique check.|Объём, время и частоту стоит подстраивать постепенно. При травме, беременности или медицинских ограничениях согласуй занятия со специалистом. Анимированная модель — ориентир, не проверка техники.
+8982|ACSM: strength training ↗|ACSM: силовые тренировки ↗
+8983|Movement guidelines ↗|Рекомендации по движению ↗
+8984|Today is a day without this support|Сегодня день без этой опоры
+8985|A protein guide in the food plan is needed|Нужен ориентир белка в плане питания
+8986|Waiting for a diary entry|Ждёт записи в дневнике
+8987|Waiting for your entry|Ждёт твоей записи
+8988|Done:|Сделано:
+8989|· goal|· цель
+8990|Updates from the diary|Обновляется из дневника
+8991|food|еды
+8992|movement|движения
+8993|sleep|сна
+8994|mood|состояния
+8995|You mark it by hand|Ты отмечаешь вручную
+8996|Done ✓|Готово ✓
+8997|Done|Выполнено
+8998|Open my supports|Открыть мои опоры
+8999|MY PLAN / TODAY|МОЙ ПЛАН / СЕГОДНЯ
+9000|The actions chosen for your goal. Entries from other sections appear here.|Выбранные действия под твою цель. Записи из других разделов появляются здесь.
+9001|today ↗|сегодня ↗
+9002|Change my supports|Изменить мои опоры
+9003|If the day is hard|Если день трудный
+9004|Your minimum:|Твой минимум:
+9005|Mark this step ↗|Отметить этот шаг ↗
+9006|ACTIONS FOR MY GOAL /|ДЕЙСТВИЯ ПОД МОЮ ЦЕЛЬ /
+9007|MY GOAL ·|МОЯ ЦЕЛЬ ·
+9008|supports done|опор выполнено
+9009|today|сегодня
+9010|Choose your actions|Выбери свои действия
+9011|From the catalogue or your own|Из каталога или свою
+9012|Log your day|Записывай свой день
+9013|Food, movement, sleep or by hand|Еда, движение, сон или вручную
+9014|See the progress|Видишь прогресс
+9015|Here and in the calendar|Здесь и в календаре
+9016|YOUR SET /|ТВОЙ НАБОР /
+9017|ACTIONS|ДЕЙСТВИЙ
+9018|Today’s steps|Сегодняшние шаги
+9019|Tap a support to enter the action or open the linked diary.|Нажми на опору, чтобы внести действие или открыть связанный дневник.
+9020|Set up ↗|Настроить ↗
+9021|All of today’s supports are done · cross off the day in the calendar ↗|Все сегодняшние опоры есть · зачеркнуть день в календаре ↗
+9022|LAST 7 DAYS|ПОСЛЕДНИЕ 7 ДНЕЙ
+9023|How the small steps added up|Как складывались маленькие шаги
+9024|Shown for the current set of supports. Calendar marks are kept separately.|Показано по нынешнему набору опор. Отметки в календаре хранятся отдельно.
+9025|＋ Add or change supports|＋ Добавить или изменить опоры
+9026|A plan for a hard day|План на трудный день
+9027|Food guide|Ориентир питания
+9028|Calories and macros for your goal|Калории и БЖУ для твоей цели
+9029|chosen|выбрано
+9030|My step ·|Мой шаг ·
+9031|How much,|Сколько,
+9032|Take the protein guide from my plan|Брать ориентир белка из моего плана
+9033|Automatically from the diary|Автоматически из дневника
+9034|MY SUPPORTS / SETTINGS|МОИ ОПОРЫ / НАСТРОЙКИ
+9035|FOR THE GOAL:|ПОД ЦЕЛЬ:
+9036|Actions for every day|Действия на каждый день
+9037|Choose a few supports. Food, movement and sleep can be linked to the diaries — no need to mark twice. Mark your own actions by hand.|Выбери несколько опор. Еду, движение и сон можно связать с дневниками — не придётся ставить отметку дважды. Свои действия отмечай вручную.
+9038|already in your set|уже в твоём наборе
+9039|This is your own small action.|Это твоё личное маленькое действие.
+9040|Bring back the set for this goal|Вернуть набор для этой цели
+9041|days in the goal|дней в цели
+9042|Open my calendar ↗|Открыть мой календарь ↗
+9043|🎧 Open meditations and affirmations ↗|🎧 Открыть медитации и аффирмации ↗
+9044|After the session mark this support here by hand.|После сеанса отметь эту опору здесь вручную.
+9045|My steps|Мои шаги
+9046|My steps are saved. The calendar is in place.|Мои шаги сохранены. Календарь на месте.
+9047|entries|записи
+9048|· plan:|· план:
+9049|What to do today|Что сделать сегодня
+9050|My actions|Мои действия
+9051|Open my steps|Открыть мои шаги
+9052|Here are the actions you chose for your day.|Вот действия, которые ты {выбрала|выбрал} для своего дня.
+9053|done ↗|сделано ↗
+9054|See all my steps|Посмотреть все мои шаги
+9055|TODAY /|СЕГОДНЯ /
+9056|of the planned actions are done today|запланированных действий сделано сегодня
+9057|See my goal ↗|Посмотреть мою цель ↗
+9058|MY PLAN FOR TODAY|МОЙ ПЛАН НА СЕГОДНЯ
+9059|What should I do?|Что мне сделать?
+9060|Tap an action: enter it here or in the matching diary.|Нажми на действие: внеси его здесь или в соответствующем дневнике.
+9061|Change these actions|Изменить эти действия
+9062|All steps are done — cross off the day in the calendar ↗|Все шаги есть — зачеркнуть день в календаре ↗
+9063|My progress over the last 7 days|Мой прогресс за последние 7 дней
+9064|Actions done on each day. Calendar marks are kept separately.|Выполненные действия за каждый день. Отметки календаря хранятся отдельно.
+9065|In case of a hard day|На случай трудного дня
+9066|Mark my minimum ↗|Отметить свой минимум ↗
+9067|See the calorie and macro guides|Посмотреть ориентиры калорий и БЖУ
+9068|Set up the step|Настроить шаг
+9069|Protein guide from my plan|Ориентир белка из моего плана
+9070|Take entries from the diary automatically|Брать записи из дневника автоматически
+9071|=|=
+9072|=|=
+9073|=|=
+9074|=|=
+9075|=|=
+9076|=|=
+9077|=|=
+9078|=|=
+9079|options|вариантов
+9080|MY STEPS / SETTINGS|МОИ ШАГИ / НАСТРОЙКИ
+9081|A few actions are enough to start. Keep these or choose your own.|Для начала достаточно нескольких действий. Оставь эти или выбери свои.
+9082|In my plan now|Сейчас в моём плане
+9083|actions|действия
+9084|For example: sleep, a walk, reading…|Например: сон, прогулка, чтение…
+9085|＋ Add another action|＋ Добавить другое действие
+9086|42 options by topic ↓|42 варианта по темам ↓
+9087|Search actions|Поиск действия
+9088|Save my steps|Сохранить мои шаги
+9089|Bring back the suggested steps for this goal|Вернуть предложенные шаги для этой цели
+9090|What is your goal?|Какая твоя цель?
+9091|Choose what you want to achieve. You can change the name and actions.|Выбери то, чего хочешь достичь. Название и действия сможешь изменить.
+9092|When do you start?|Когда начинаешь?
+9093|Set your date. It is a guide for the calendar, not a demand for a perfect result.|Поставь свою дату. Это ориентир для календаря, а не требование идеального результата.
+9094|What will you start with?|С чего начнёшь?
+9095|For the goal “|Под цель «
+9096|” we suggest a few actions. Keep them or change them.|» предлагаем несколько действий. Оставь их или измени.
+9097|My starting actions|Мои стартовые действия
+9098|This is enough to begin|Этого достаточно для начала
+9099|＋ Show other actions|＋ Показать другие действия
+9100|optional ↓|по желанию ↓
+9101|Food, movement, sleep and more ↓|Еда, движение, сон и другое ↓
+9102|action|действие
+9103|actions|действий
+9104|Actions, schedule and guides|Действия, расписание и ориентиры
+9105|Calendar|Календарь
+9106|— the day is crossed off|— день зачёркнут
+9107|— mark the day|— отметить день
+9108|MY CALENDAR|МОЙ КАЛЕНДАРЬ
+9109|The whole path ↗|Весь путь ↗
+9110|Every crossed-off day is one more day when you took a step towards your goal.|Каждый зачёркнутый день — ещё один день, когда ты {сделала|сделал} шаг к цели.
+9111|day|день
+9112|days|дня
+9113|crossed off|зачёркнуто
+9114|until your date|до твоей даты
+9115|mark|отметка
+9116|marks|отметки
+9117|marks|отметок
+9118|this month|в этом месяце
+9119|Crossed off|Зачёркнуто
+9120|Cross off|Зачеркнуть
+9121|Tap to change or remove the mark|Нажми, чтобы изменить или убрать отметку
+9122|One tap and the day is in your calendar|Одно касание — и день в твоём календаре
+9123|MY CALENDAR /|МОЙ КАЛЕНДАРЬ /
+9124|My goals ↗|Мои цели ↗
+9125|GOAL UNTIL|ЦЕЛЬ ДО
+9126|days crossed off|дней зачёркнуто
+9127|in a row now|подряд сейчас
+9128|days until the date|дней до даты
+9129|days in the calendar|дней в календаре
+9130|How does it work?|Как это работает?
+9131|Tap a date to mark the day. Crossed-off days are visible at once; missed ones do not erase your progress.|Нажми на дату, чтобы отметить день. Зачёркнутые дни видно сразу; пропущенные не стирают твой прогресс.
+9132|See my day review ↗|Посмотреть анализ моего дня ↗
+9133|Done|Сделано
+9134|Not entered yet|Ещё не внесено
+9135|Rest day|День отдыха
+9136|Data from the diary|Данные из дневника
+9137|Mark by hand|Отметить вручную
+9138|CALENDAR /|КАЛЕНДАРЬ /
+9139|This day is already in the calendar of the goal “|Этот день уже есть в календаре цели «
+9140|Remove the mark from this day|Убрать отметку с этого дня
+9141|Leave as it is|Оставить как есть
+9142|The day will become a bright mark in the calendar of the goal “|День станет яркой отметкой в календаре цели «
+9143|Yes, cross off the day|Да, зачеркнуть день
+9144|Not now|Не сейчас
+9145|crossed off!|зачёркнуто!
+9146|in your calendar ·|в твоём календаре · ещё
+9147|until the goal date|до даты цели
+9148|Energy today|Энергия сегодня
+9149|My food diary ↗|Мой дневник еды ↗
+9150|LOGGED TODAY|ВНЕСЕНО СЕГОДНЯ
+9151|By|На
+9152|kcal above the guide|ккал больше ориентира
+9153|More|Ещё
+9154|kcal to the guide|ккал до ориентира
+9155|Add your first meal|Добавь первый приём пищи
+9156|% of the daily guide|% от дневного ориентира
+9157|The daily guide is not set|Дневной ориентир не задан
+9158|of the guide|от ориентира
+9159|my own pace|свой темп
+9160|Today, with movement counted|Сегодня с учётом движения
+9161|Guide for the day|Ориентир на день
+9162|not a hard limit|не жёсткий лимит
+9163|Calculate|Посчитать
+9164|Protein · fat · carbs|Белки · жиры · углеводы
+9165|from the logged dishes|по внесённым блюдам
+9166|No estimate:|Без оценки:
+10164|=|=
+10165|=|=
+10166|=|=
+10167|=|=
+10168|=|=
+10169|=|=
+10170|The label in the database gives energy in kJ, so Daymark converted it to kcal. Check it against the pack.|На этикетке в базе энергия указана в кДж, поэтому Daymark пересчитал её в ккал. Сверь с пачкой.
+10171|The calories and macros of this product in Open Food Facts do not match each other. Check the numbers against the pack before logging.|Калории и БЖУ этого товара в Open Food Facts не сходятся между собой. Перед записью сверь цифры с пачкой.
+10172|Protein, fat and carbs of this product in the database add up to more than 100 g. Check the numbers against the pack before logging.|Белки, жиры и углеводы этого товара в базе вместе больше 100 г. Перед записью сверь цифры с пачкой.
+10173|Open Food Facts does not have all the macros for this product. Calories are from the label, check the rest against the pack.|В базе Open Food Facts для этого товара есть не все БЖУ. Калории взяты с этикетки, остальное сверь с пачкой.
+10174|The calories of this product in the database are higher than food can have. Check the numbers against the pack before logging.|Калорийность этого товара в базе больше, чем бывает у еды. Перед записью сверь цифры с пачкой.
+10175|kcal / 100|ккал / 100
+10176|the numbers are worth checking|цифры стоит сверить
+10177|Searching packaged products…|Ищу в фасованных продуктах…
+10178|The packaged database could not be opened right now. Common products and dishes below are still available.|Фасованную базу сейчас не удалось открыть. Обычные продукты и блюда ниже остаются доступными.
+10179|· packaged, from labels:|· фасованные с этикеток:
+10180|Further down the same list are packaged products. The numbers are from the label, so check your pack.|Дальше в этом же списке — продукты из упаковок. Цифры с этикетки, поэтому сверь свою пачку.
+10181|More packaged products ↓|Ещё продукты из упаковок ↓
+10182|No such match in the packaged database.|В фасованной базе такого совпадения нет.
+10183|From a pack|Из упаковки
+10184|Plus|Плюс
+10185|packaged products from Open Food Facts: search by name, brand or barcode.|фасованных продуктов Open Food Facts: ищи название, бренд или штрихкод.
+10186|pizza|пицца
+10187|sushi|суши
+10188|borscht|борщ
+10189|pasta|паста
+10190|cake|торт
+10191|tart|тарт
+10192|rice|рис
+10193|bread|хлеб
+10194|ice cream|мороженое
+10195|hummus|хумус
+10196|falafel|фалафель
+10197|omelette|омлет
+10198|steak|стейк
+10199|fish|рыба
+10200|potato|картофель
+10201|apple|яблоко
+10202|banana|банан
+10203|chocolate|шоколад
+10204|cookies|печенье
+10205|spring roll|спринг-ролл
+10206|dumplings (pelmeni)|пельмени
+10207|French fries|картофель фри
+10208|Upload a photo of the plate. The recogniser will suggest a dish, and you set the weight and calories.|Загрузи фото тарелки. Распознаватель предложит блюдо, а вес и калории уточнишь ты.
+10209|The example button shows a fixed bowl and does not look at your photo. A hint appears after you upload a picture.|Кнопка примера показывает фиксированный боул и не смотрит на твоё фото. Подсказка появляется после загрузки снимка.
+10210|Looking at the photo…|Смотрю на фото…
+10211|It looks like this. Choose the dish and set the weight: the recogniser cannot see grams.|Похоже на это. Выбери блюдо и уточни вес: распознаватель не видит граммы.
+10212|Could not recognise this photo. Find the dish in the database or enter the calories by hand.|Не удалось распознать это фото. Найди блюдо в базе или внеси калории вручную.
+10213|Mostly sitting|В основном сижу
+10214|desk work, commuting by transport, little walking|работа за столом, дорога на транспорте, мало ходьбы
+10215|Sitting, but I walk every day|Сижу, но каждый день хожу
+10216|walks, stairs, housework, 5–8 thousand steps|прогулки, лестница, домашние дела, 5–8 тыс. шагов
+10217|On my feet a lot|Много на ногах
+10218|work standing or moving, 8–12 thousand steps|работа стоя или в движении, 8–12 тыс. шагов
+10219|Physical work|Физическая работа
+10220|you carry things and work with your hands most of the day|переносишь, работаешь руками большую часть дня
+10221|Very heavy physical work|Очень тяжёлый физический труд
+10222|construction, farming, sport as a job|стройка, сельское хозяйство, спорт как работа
+10223|Protein is 1.4 g/kg, not the “athletic” 1.8: there are fewer than two strength sessions a week. It will grow together with them.|Белок 1,4 г/кг, не «спортивные» 1,8: силовых тренировок в неделе меньше двух. Вырастет вместе с ними.
+10224|Protein is capped at 35 % of energy (the upper AMDR limit).|Белок ограничен 35 % энергии (верхняя граница AMDR).
+10225|“Fewer carbs” mode: about 100 g a day, the rest of the energy from fat. This is a choice of mode, not a condition for weight loss; with diabetes, pregnancy or medication — only with a doctor.|Режим «меньше углеводов»: около 100 г в день, остальная энергия — из жиров. Это выбор режима, не условие похудения; при диабете, беременности или лекарствах — только с врачом.
+10226|Carbs are below 100 g because of low energy. Prefer grains, vegetables and fruit so you do not lose fibre.|Углеводов меньше 100 г из-за малой энергии. Отдай предпочтение крупам, овощам и фруктам, чтобы не потерять клетчатку.
+10227|There is too little energy for this protein and fat — carbs came out as zero. The guide is unreliable.|Энергии мало для этого белка и жира — углеводы вышли в ноль. Ориентир ненадёжен.
+10228|Fat is above 35 % of energy — more than the usual range.|Жиров больше 35 % энергии — больше обычного диапазона.
+10229|Carbs are outside the usual range of 45–65 % of energy:|Углеводы вне обычного диапазона 45–65 % энергии:
+10230|%. This follows from protein and fat, it is not an error.|%. Это следствие белка и жира, не ошибка.
+10231|With a diagnosis or medication the diet is led by a doctor or dietitian; this is only an example.|При диагнозе или лекарствах состав рациона ведёт врач или диетолог; здесь только пример.
+10232|pregnancy|беременность
+10233|breastfeeding|грудное вскармливание
+10234|a history of an eating disorder|опыт расстройства пищевого поведения
+10235|age under 18|возраст до 18 лет
+10236|Because of|Из-за
+10237|Daymark does not set a personal calorie number and does not count a deficit. The guide comes from a doctor or dietitian; the diary and gentle movement work as they are.|Daymark не ставит персональную цифру калорий и не считает дефицит. Ориентир даёт врач или диетолог; дневник и спокойное движение работают как есть.
+10238|sex for the formula|пол для формулы
+10239|age|возраст
+10240|height|рост
+10241|weight|вес
+10242|To calculate metabolism at rest we need|Чтобы посчитать обмен в покое, нужно
+10243|. Without it there is no personal number — we do not put in an average.|. Без этого персональной цифры нет — среднее не подставляем.
+10244|Age, weight or height is outside the range the formula was tested for (18–80 years, 35–250 kg, 130–220 cm). The number is very approximate.|Возраст, вес или рост вне диапазона, для которого проверена формула (18–80 лет, 35–250 кг, 130–220 см). Цифра очень приблизительная.
+10245|Body mass index|Индекс массы тела
+10246|is outside the 16–45 range: the formula is unreliable here, a specialist is needed.|вне диапазона 16–45: формула здесь ненадёжна, нужен специалист.
+10247|The desired weight is below the current one, so the guide is calculated for loss.|Желаемый вес ниже текущего, поэтому ориентир рассчитан на снижение.
+10248|The desired weight is above the current one, so the guide is calculated for gain.|Желаемый вес выше текущего, поэтому ориентир рассчитан на набор.
+10249|The desired weight is not below the current one — we keep maintenance.|Желаемый вес не ниже текущего — держим поддержание.
+10250|For this weight and height we do not suggest a loss (BMI below 18.5). The guide is maintenance.|Для этого веса и роста снижение не предлагаем (ИМТ ниже 18,5). Ориентир — поддержание.
+10251|There is a diagnosis or medication: we do not set a deficit or surplus automatically, the number is maintenance as a guide. Agree the pace of weight change with your doctor.|Есть диагноз или лекарства: дефицит или профицит автоматически не ставим, цифра — поддержание для ориентира. Темп изменения веса согласуй с врачом.
+10252|There is a diagnosis or medication: the number is only a maintenance guide; agree the diet with your doctor.|Есть диагноз или лекарства: цифра — только ориентир поддержания; состав рациона согласуй с врачом.
+10253|Everyday movement is not set — “sitting, but I walk every day” is used (×1.4).|Повседневное движение не указано — взято «сижу, но каждый день хожу» (×1,4).
+10254|Metabolism at rest by Mifflin–St Jeor (|Обмен в покое по Mifflin–St Jeor (
+10255|female|женский
+10256|male|мужской
+10257|coefficient): ≈|коэффициент): ≈
+10258|Everyday movement “|Повседневное движение «
+10259|). Workouts are not included here.|). Тренировки сюда не входят.
+10260|Each session (|Каждое занятие (
+10261|min) adds to the day ≈|мин) добавляет ко дню ≈
+10262|kcal — only on the day when it is in the plan or in the diary. If the watch gave its own number, we count that, not the estimate.|ккал — только в тот день, когда оно есть в плане или в дневнике. Если часы дали свою цифру, считаем её, а не оценку.
+10263|By|К
+10264|it would take|нужно было бы
+10265|kg per week — faster than a safe pace|кг в неделю — быстрее безопасного темпа
+10266|. We do not cut calories to meet a date; it is more realistic to change the deadline or the goal.|. Калории под дату не урезаем; реалистичнее — изменить срок или цель.
+10267|it would come to|вышло бы
+10268|kg per week — faster than a reasonable gain|кг в неделю — быстрее разумного набора
+10269|. We keep the pace calm.|. Темп оставляем спокойным.
+10270|Body recomposition: energy at maintenance, higher protein, strength from training. The scale may not move — that is normal.|Изменение состава тела: энергия на поддержание, белок выше, сила из тренировок. Вес на весах может не двигаться — это нормально.
+10271|Pace ≈|Темп ≈
+10272|kg per week as a planning assumption (≈ 7,700 kcal per kg). Real dynamics always differ, so we give no weight forecast for a date.|кг в неделю как плановое допущение (≈ 7 700 ккал на кг). Реальная динамика всегда отличается, поэтому прогноз веса на дату не даём.
+10273|Below|Ниже
+10274|kcal the plan does not go, so the pace is slower: ≈|ккал план не опускаем, поэтому темп медленнее: ≈
+10275|kg per week.|кг в неделю.
+10276|The number is limited to|Цифра ограничена
+10277|An eating window changes only the time of meals, not the energy. If you have diabetes, medication or a pregnancy — see a doctor first.|Окно питания меняет только время приёмов, не энергию. Если есть диабет, лекарства или беременность — сначала врач.
+10278|The guide is not a measured requirement: ±5 % is already inside. After 2–3 weeks of entries and weigh-ins the plan can be corrected by the real dynamics.|Ориентир — не измеренная норма: ±5 % уже внутри. Через 2–3 недели записей и взвешиваний план можно поправить по реальной динамике.
+10279|You set this number yourself. The rest of the plan is counted from it.|Эту цифру ты {задала сама|задал сам}. Остальной план считается от неё.
+10280|Minus|Минус
+10281|kcal with your consent|ккал с твоего согласия
+10282|. You can undo it in the history.|. Можно вернуть в истории.
+10283|First meal|Первый приём
+10284|Second meal|Второй приём
+10285|Snack|Перекус
+10286|Another snack|Ещё перекус
+10287|Beef and pork|Говядина и свинина
+10288|Nuts and peanuts|Орехи и арахис
+10289|Legumes|Бобовые
+10290|Desserts and sweets|Десерты и сладкое
+10291|Exercises at home|Упражнения дома
+10292|Gym|Зал
+10293|Cardio: running, bike, treadmill|Кардио: бег, велосипед, дорожка
+10294|Stretching, yoga, gentle movement|Растяжка, йога, мягкое движение
+10295|Band / loop|Лента / резинка
+10296|Gym machines|Тренажёры в зале
+10297|Knees|Колени
+10298|no deep squats, lunges or jumps|без глубоких приседаний, выпадов и прыжков
+10299|Lower back|Поясница
+10300|no weighted bends or twists|без наклонов с весом и скручиваний
+10301|no overhead presses or push-ups|без жимов над головой и отжиманий
+10302|Heart / blood pressure|Сердце / давление
+10303|no intervals or raised intensity; a pace you can talk at|без интервалов и повышенной интенсивности; темп — разговорный
+10304|Sunday|воскресенье
+10305|Monday|понедельник
+10306|Tuesday|вторник
+10307|Wednesday|среда
+10308|Thursday|четверг
+10309|Friday|пятница
+10310|Saturday|суббота
+10311|allergen|аллерген
+10312|excluded for good|исключено навсегда
+10313|not this week|не на этой неделе
+10314|longer than|дольше
+10315|needs a stove|нужна плита
+10316|not for this meal|не для этого приёма
+10317|fits the meal|вписывается в приём
+10318|enough protein|достаточно белка
+10319|has what you like|есть то, что ты любишь
+10320|products already at home|продукты уже дома
+10321|from this week’s shopping list|из списка покупок этой недели
+10322|less often, as you|реже, как ты
+10323|asked|просил
+10324|asked|просила
+10325|allow dishes from other categories for this meal|разрешить на этот приём блюда из других категорий
+10326|allow longer recipes|разрешить более долгие рецепты
+10327|allow dishes that need a stove|разрешить блюда с плитой
+10328|bring back this week:|вернуть на этой неделе:
+10329|steps in place and dancing|шаги на месте и танцы
+10330|dancing to music|танцы под музыку
+10331|walking outdoors|ходьба на улице
+10332|walking in place at home|ходьба на месте дома
+10333|treadmill|дорожка
+10334|elliptical|эллипс
+10335|rowing machine|гребной тренажёр
+10336|stair climber|лестничный тренажёр
+10337|bicycle|велосипед
+10338|exercise bike|велотренажёр
+10339|running with walking|бег с ходьбой
+10340|missing:|нет:
+10341|the gym is not chosen|зал не выбран
+10342|you do not like the gym|зал не нравится
+10343|you do not want to train at home|дома не хочется
+10344|you do not like outdoors|улица не нравится
+10345|you do not like strength training|силовые не нравятся
+10346|you do not like cardio|кардио не нравится
+10347|you do not like walks|прогулки не нравятся
+10348|too dense for a start|слишком плотно для начала
+10349|chose|выбрал
+10350|chose|выбрала
+10351|wanted|хотел
+10352|wanted|хотела
+10353|with what you have:|с тем, что у тебя есть:
+10354|you|ты
+10355|gym|зал
+10356|at home, as you|дома, как ты
+10357|walks are your format|прогулки — твой формат
+10358|walking is your format|ходьба — твой формат
+10359|strength training is your format|силовые — твой формат
+10360|cardio is your format|кардио — твой формат
+10361|Pain, dizziness or a sudden turn for the worse — stop. This is not “pushing through”.|Боль, головокружение или резкое ухудшение самочувствия — остановись. Это не «преодолеть себя».
+10362|Walking|Ходьба
+10363|Easy start and stretching|Лёгкий старт и растяжка
+10364|There are no workouts in the plan — that was your choice. Steps and walks can be added whenever it suits you.|Тренировок в плане нет — ты так {выбрала|выбрал}. Шаги и прогулки можно добавлять, когда удобно.
+10365|a diagnosis|диагноз
+10366|medication|лекарства
+10367|an injury|травму
+10368|a health condition|состояние здоровья
+10369|we do not assign workouts. Calm walks at a comfortable pace — only if your doctor has already allowed it.|тренировки не назначаем. Спокойные прогулки в комфортном темпе — только если это уже разрешил врач.
+10370|No programme fits these limits and equipment. Relax one condition — or we start with walks.|С этими ограничениями и оборудованием ни одна программа не подошла. Ослабь одно условие — или начнём с прогулок.
+10371|yourself|сам
+10372|=|=
+10373|Taken into account:|Учтено:
+10374|There is a diagnosis, medication or an injury: the load is gentle and with your doctor’s consent. Any session can be replaced with a walk.|Есть диагноз, лекарства или травма: нагрузка мягкая и с согласия врача. Любое занятие можно заменить прогулкой.
+10375|allow programmes with other equipment|разрешить программы с другим инвентарём
+10376|allow another place|разрешить другое место
+10377|allow another format|разрешить другой формат
+10378|the limits stay — we do not relax these|ограничения остаются — это не ослабляем
+10379|gentler programmes|более мягкие программы
+10380|two meals|два приёма
+10381|three meals|три приёма
+10382|four meals|четыре приёма
+10383|five meals|пять приёмов
+10384|two meals with a snack|два приёма с перекусом
+10385|at home|дома
+10386|in the gym|в зале
+10387|outdoors|на улице
+10388|and|и
+10389|You|Ты
+10390|sessions|занятия
+10391|sessions|занятий
+10392|of|по
+10393|with what you have:|с тем, что есть:
+10394|no equipment|без инвентаря
+10395|— so|— поэтому
+10396|all sessions are strength|все занятия силовые
+10397|all sessions are walks|все занятия — прогулки
+10398|all sessions are cardio|все занятия — кардио
+10399|all sessions are gentle|все занятия мягкие
+10400|strength sessions alternate with lighter days|силовые чередуются с более лёгкими днями
+10401|, and there is rest between them.|, и между ними есть отдых.
+10402|You do not want workouts — the plan has none, only steps with no set amount.|Тренировок ты не хочешь — в плане их нет, только шаги без нормы.
+10403|you do not want this week — in the menu|на этой неделе не хочешь — в меню
+10404|this|этого
+10405|them|их
+10406|there is none; we will ask again next week.|нет; на следующей неделе спросим снова.
+10407|Allergy:|Аллергия:
+10408|— such dishes are rejected before ranking, not just moved lower.|— такие блюда отброшены до ранжирования, а не просто опущены ниже.
+10409|Not everything is known about allergens — we call no dish safe; check the ingredients.|Об аллергенах известно не всё — ни одно блюдо не называем безопасным; смотри состав.
+10410|The male sex is already in the number: metabolism at rest is higher than in the female formula.|Мужской пол уже в цифре: обмен в покое выше, чем в женской формуле.
+10411|The female sex is already in the number: metabolism at rest is lower than in the male formula.|Женский пол уже в цифре: обмен в покое ниже, чем в мужской формуле.
+10412|of food is ≈|еды на ≈
+10413|kcal:|ккал:
+10414|There is no personal number (|Персональной цифры нет (

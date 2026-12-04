@@ -1,0 +1,38 @@
+/* Exercise instruction: description, steps, equipment photo, mistakes. White cards read the same in both looks. */
+.xg { display: grid; gap: 10px; margin: 12px 0; text-align: left; }
+.xg-desc { margin: 0; font-size: 14px; line-height: 1.45; color: var(--studio-ink, #262641); }
+.xg section, .xg-more, .xg-gear { background: #fff; border: 1px solid #e2e1e9; border-radius: 16px; color: #262641; }
+.xg section { padding: 13px 15px; }
+.xg h4 { margin: 0 0 7px; font-size: 11px; letter-spacing: 1px; text-transform: uppercase; font-weight: 900; color: #6a6294; }
+.xg ol, .xg ul { margin: 0; padding-left: 20px; }
+.xg li { font-size: 14px; line-height: 1.42; margin: 6px 0; color: #262641; }
+.xg ol li::marker { font-weight: 900; color: #5144e8; }
+.xg p { font-size: 13px; line-height: 1.45; margin: 8px 0 0; color: #3f3f58; }
+.xg-breath { padding-top: 9px; border-top: 1px solid #f0eff5; }
+.xg-watch h4 { color: #8a5a12; }
+.xg-watch h4 + ul + h4, .xg-watch ul + h4 { margin-top: 12px; }
+.xg-watch p { margin-top: 0; }
+.xg-more > summary, .xg-gear > summary { list-style: none; cursor: pointer; }
+.xg-more > summary::-webkit-details-marker, .xg-gear > summary::-webkit-details-marker { display: none; }
+.xg-more > summary { padding: 13px 15px; font-size: 14px; font-weight: 800; display: flex; justify-content: space-between; }
+.xg-more > summary::after, .xg-gear > summary::after { content: "⌄"; color: #6a6294; font-size: 16px; }
+.xg-more[open] > summary::after, .xg-gear[open] > summary::after { content: "⌃"; }
+.xg-more > .xg-watch { padding: 0 15px 13px; }
+.xg-gear { overflow: hidden; }
+.xg-gear > summary { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: 12px; align-items: center; padding: 9px 15px 9px 9px; }
+.xg-gear > summary > img { width: 76px; height: 58px; object-fit: cover; border-radius: 10px; background: #eee; }
+.xg-gear[open] > summary > img { display: none; }
+.xg-gear[open] > summary { padding-left: 15px; }
+.xg-gear summary span { display: grid; gap: 1px; grid-column: 2; }
+.xg-gear summary small { font-size: 10px; letter-spacing: 1px; font-weight: 900; color: #6a6294; }
+.xg-gear summary b { font-size: 14px; line-height: 1.25; }
+.xg-gear summary i { font-style: normal; font-size: 12px; color: #4439a4; font-weight: 700; }
+.xg-gear[open] summary i { display: none; }
+.xg-gear-body { padding: 0 15px 13px; }
+.xg-gear-body img { display: block; width: 100%; height: auto; max-height: 300px; object-fit: cover; border-radius: 12px; background: #eee; }
+.xg-credit { display: block; margin-top: 8px; font-size: 10px; line-height: 1.35; color: #77768a; }
+.show-coach-note.xg-timed { margin-bottom: 0; }
+.show-stage.exercise .show-model-wrap .mx-demo { height: 190px; }
+[data-studio="ink"] .show-stage .show-stop,[data-studio="ink"] .show-stage .show-under { color: var(--studio-muted); }
+
+.xg p.xg-desc { margin: 0; font-size: 14px; color: var(--studio-ink, #262641); }

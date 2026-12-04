@@ -107,10 +107,12 @@ function diaryEditDistanceLE1(a, b) {
   return edits + (a.length - i) + (b.length - j) <= 1;
 }
 
-const diaryHayCache = new WeakMap();
+let diaryHayCache = new WeakMap();
+let diaryHayLang = "uk";
 function diaryHaystack(food) {
+  if (typeof uiLang === "function" && uiLang() !== diaryHayLang) { diaryHayLang = uiLang(); diaryHayCache = new WeakMap(); }
   let hay = diaryHayCache.get(food);
-  if (!hay) { hay = diaryNormalize([food.name, food.originalName, food.brand, food.aliases].filter(Boolean).join(" ")); diaryHayCache.set(food, hay); }
+  if (!hay) { hay = diaryNormalize([food.name, food.originalName, food.brand, food.aliases, typeof tr === "function" && uiLang() !== "uk" ? tr(food.name) : ""].filter(Boolean).join(" ")); diaryHayCache.set(food, hay); }
   return hay;
 }
 
@@ -386,6 +388,13 @@ function diaryPaintOff() {
   catalogFilter.query = previous;
   if (!rows.length) { box.innerHTML = ""; return; }
   box.innerHTML = diaryPresent('<h4>З упаковок · Open Food Facts</h4>' + rows.map(row => diaryFoodButton(offFood(row))).join(""));
+  /* The plain catalogue found nothing, but packaged foods did: do not say "nothing found" above real results. */
+  const empty = document.querySelector("#modalBody .diary-empty");
+  if (empty && empty.querySelector("b")) {
+    empty.querySelector("b").textContent = "Серед звичайних продуктів такого немає. Нижче є товари з упаковок.";
+    const hint = empty.querySelector("p");
+    if (hint) hint.hidden = true;
+  }
 }
 
 function diaryPresent(html) {
@@ -413,6 +422,7 @@ function diaryCard() {
     + '<div class="diary-card-head"><span class="diary-card-visual">' + esc((item && item.emoji) || (food && food.emoji) || "◌") + '</span><div><h3>' + esc(name) + '</h3><small>' + (item ? "запис у прийомі" : esc(diaryKindLabel(food)) + (food.brand && food.brand !== "Звичайний продукт" ? " · " + esc(food.brand) : "")) + '</small></div></div>'
     + '<div class="diary-card-tags"><span class="conf-' + conf[2] + '">' + esc(conf[0]) + '</span>' + (prep ? '<span>' + prep + '</span>' : "") + '<span>' + (unit === "мл" ? "мілілітри" : unit === "порц." ? "порції" : "грами") + '</span>' + (food && food.barcode ? '<span>штрихкод ' + esc(food.barcode) + '</span>' : "") + '</div>'
     + '<p class="diary-note">' + esc(conf[1]) + (estimate ? ". Діапазон: " + num(food.estimateLow) + "–" + num(food.estimateHigh) + " ккал на 100 " + diaryUnit(food) : "") + '.</p>'
+    + (!item && food && (food.suspect || food.fixed) ? '<p class="diary-note' + (food.suspect ? ' diary-warn' : '') + '">' + esc(food.review) + '</p>' : "")
     + '<div class="diary-amount"><label>Скільки, ' + unit + '<input id="diaryGrams" type="number" inputmode="decimal" min="0.1" max="10000" step="any" value="' + esc(String(serving)) + '"></label><div class="diary-presets">' + presets.map(([value, label]) => '<button type="button" data-action="diary-preset" data-value="' + value + '">' + label + '</button>').join("") + '</div></div>'
     + '<div class="diary-card-grid"><div><span>На 100 ' + (unit === "порц." ? "г" : unit) + (food && food.unit === "portion" ? " / порцію" : "") + '</span><b>' + diaryFmt(base.kcal) + ' ккал</b><small>Б ' + diaryFmt(base.p, digits) + ' · Ж ' + diaryFmt(base.f, digits) + ' · В ' + diaryFmt(base.c, digits) + '</small></div><div class="diary-portion"><span>Твоя порція</span><b id="diaryPortionKcal">—</b><small id="diaryPortionMacros"></small></div></div>'
     + '<details class="diary-oil" ' + (fat ? "open" : "") + '><summary>' + (fat ? "Олія або масло зверху · " + num(fat.grams) + " г" : "＋ Олія або масло зверху") + '</summary><p class="diary-note">Лише те, що не враховано в продукті. У смаженому зі словом «смажене» олія вже всередині.</p><div class="diary-oil-row"><select id="diaryFatType">' + Object.entries(FAT_ADDONS).map(([key, value]) => '<option value="' + key + '" ' + ((fat ? fat.type : "sunflower") === key ? "selected" : "") + '>' + value.name + '</option>').join("") + '</select><input id="diaryFatGrams" type="number" inputmode="decimal" min="0" max="200" step="0.5" value="' + (fat ? fat.grams : 0) + '" aria-label="Грамів олії"></label></div><div class="diary-presets small">' + [[0, "немає"], [3, "тонкий шар"], [5, "1 ч. л."], [10, "2 ч. л."], [14, "1 ст. л."]].map(([g, label]) => '<button type="button" data-action="diary-fat-preset" data-value="' + g + '">' + label + '</button>').join("") + '</div></details>'

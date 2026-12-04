@@ -62,3 +62,17 @@
 .mark-cards article.mark-workout{border-left:4px solid #5b3fe0}
 .mark-bubble p{white-space:normal}
 .mark-cards .mark-keep-all{width:100%;margin-top:6px;padding:11px 14px;border:0;border-radius:14px;background:#5b3fe0;color:#fff;font-weight:700;font-size:14px}
+
+/* Dark theme: Mark's cards, composer and sheets keep readable text on dark surfaces. */
+[data-studio="ink"] :is(.mark-cards article,.mark-suggestions button,.snap-card){background:var(--studio-card)!important;color:var(--studio-ink)!important;border-color:var(--studio-line)!important}
+[data-studio="ink"] :is(.mark-cards article b,.mark-suggestions b,.snap-card b){color:var(--studio-ink)!important}
+[data-studio="ink"] :is(.mark-cards article small,.mark-suggestions small,.snap-card p){color:#bdc8df!important}
+[data-studio="ink"] .mark-cards article button{background:#d9fa72!important;color:#171a1c!important}
+[data-studio="ink"] .mark-cards .mark-keep-all{background:#5b3fe0!important;color:#fff!important}
+[data-studio="ink"] .mark-compose{background:transparent!important;border-color:var(--studio-line)!important}
+[data-studio="ink"] .mark-compose textarea,[data-studio="ink"] .mark-key input{background:var(--studio-card)!important;color:var(--studio-ink)!important;border-color:var(--studio-line)!important}
+[data-studio="ink"] .mark-compose textarea::placeholder{color:#8f9bb5!important}
+[data-studio="ink"] .mark-plus{background:#2a3350!important;color:#fff!important}
+[data-studio="ink"] .mark-plus.live{background:#d4533b!important}
+[data-studio="ink"] .mark-pending button,[data-studio="ink"] .snap-types button{background:#2a3350!important;color:#f5f7ff!important}
+[data-studio="ink"] .snap-types button.on{background:#d9fa72!important;color:#171a1c!important}

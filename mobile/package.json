@@ -42,7 +42,7 @@
     "android": "expo run:android",
     "ios": "expo run:ios",
     "web": "expo start --web",
-    "test": "tsx --test src/nutrition/calc.test.ts && node --test scripts/mark/mark-parse.test.mjs scripts/energy/energy-calc.test.mjs scripts/plan/plan-engine.test.mjs",
+    "test": "tsx --test src/nutrition/calc.test.ts && node --test scripts/mark/mark-parse.test.mjs scripts/energy/energy-calc.test.mjs scripts/plan/plan-engine.test.mjs scripts/training/exercise-form.test.mjs",
     "test:e2e": "node scripts/e2e/run-all.mjs"
   },
   "private": true

@@ -132,3 +132,11 @@
   #modal.diary-sheet{height:min(var(--vvh,100dvh),860px);max-height:min(var(--vvh,100dvh),92dvh);border-radius:26px;margin:auto}
   .diary-type-row{max-width:none}
 }
+
+.diary-note.diary-warn{color:#8a3b12;background:#fff3e2;border:1px solid #f4cf9f;border-radius:12px;padding:10px 12px;font-weight:600}
+
+/* Ink look: these cards stay light, so their text must stay dark. */
+[data-studio="ink"] :is(.diary-card-tags span:not([class^="conf-"]),.diary-presets button,.diary-card-grid>div,.diary-oil,.diary-oil-row select,.diary-oil-row input,.diary-card-visual){color:#262641}
+[data-studio="ink"] .diary-card-grid :is(span,small){color:#5c6072}
+[data-studio="ink"] .diary-portion small{color:#3c4a1b}
+[data-studio="ink"] .diary-note.diary-warn{color:#ffd9a8;background:#3a2a1c;border-color:#7a5a30}

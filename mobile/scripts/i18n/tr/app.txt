@@ -1,0 +1,595 @@
+7820|Day assistant|Помощник дня
+7821|What to cook?|Что приготовить?
+7822|My day|Мой день
+7823|My path|Мой путь
+7824|Food|Питание
+7825|Movement|Движение
+7826|Sleep|Сон
+7827|My space|Моё пространство
+7828|My goals|Мои цели
+7829|Breakfast|Завтрак
+7830|Lunch|Обед
+7831|Dinner|Ужин
+7832|Snacks|Перекусы
+7833|Oatmeal, banana, yogurt|Овсянка, банан, йогурт
+7834|Chicken and rice bowl|Боул с курицей и рисом
+7835|Cappuccino with milk|Капучино с молоком
+7836|Alex|Алекс
+7837|A stronger version of me|Более сильная версия себя
+7838|A 10-minute walk and one food entry|10 минут прогулки и одна запись еды
+7839|My evening rhythm|Мой вечерний ритм
+7840|Put the phone away before sleep|Отложить телефон перед сном
+7841|The browser did not save the changes. Download a copy in “My space”.|Браузер не сохранил изменения. Скачай копию в «Моём пространстве».
+7842|The entry has not been written to the file yet. It is still on the screen — try again without closing the day.|Запись ещё не попала в файл. Она осталась на экране — попробуй ещё раз, не закрывая день.
+7843|Today|Сегодня
+7844|Food|Еда
+7845|Food ideas|Идеи еды
+7846|Me|Я
+7847|Previous day|Предыдущий день
+7848|Next day|Следующий день
+7849|DAYMARK / YOUR OWN RHYTHM|DAYMARK / ТВОЙ ЛИЧНЫЙ РИТМ
+7850|h|ч
+7851|My spaces|Мои пространства
+7852|All screens|Все экраны
+7853|mindful eating|еда со вниманием
+7854|steps at your own pace|шагов в своём темпе
+7855|My rhythm|Мой ритм
+7856|time to recover|время на восстановление
+7857|A day for myself|День для себя
+7858|My minimum|Мой минимум
+7859|Ahead|Впереди
+7860|Previous month|Предыдущий месяц
+7861|Next month|Следующий месяц
+7862|My goal|Моя цель
+7863|ACTIVE|АКТИВНА
+7864|days|дней
+7865|Open the path ↗|Открыть путь ↗
+7866|BIG AND SMALL GOALS|БОЛЬШИЕ И МАЛЕНЬКИЕ ЦЕЛИ
+7867|＋ New goal|＋ Новая цель
+7868|How goals work|Как работают цели
+7869|Getting ready for a birthday, coming back to sport, sleep or a habit of your own. Each goal has its own calendar and your own minimum.|Подготовка ко дню рождения, возвращение в спорт, сон или своя привычка. У каждой цели свой календарь и твой собственный минимум.
+7870|Every day is a mark.|Каждый день — отметка.
+7871|MY PATH /|МОЙ ПУТЬ /
+7872|All goals ↗|Все цели ↗
+7873|My calendar|Мой календарь
+7874|📊 Day and week review ↗|📊 Анализ дня и недели ↗
+7875|Days for myself|Дней для себя
+7876|on your path|на твоём пути
+7877|of the days already passed|из уже прошедших дней
+7878|Until your date|До своей даты
+7879|days ahead|дней впереди
+7880|Share ↗|Поделиться ↗
+7881|demo entry|демо-запись
+7882|demo estimate|демо-оценка
+7883|from the label|по этикетке
+7884|from the ingredients|по составу
+7885|of oil|масла
+7886|Your diary starts here.|Здесь начинается твой дневник.
+7887|Add a meal, a coffee or a snack.|Добавь еду, кофе или перекус.
+7888|Food. Without the noise.|Еда. Без лишнего шума.
+7889|FOOD /|ПИТАНИЕ /
+7890|MY CARB GUIDE|МОЙ ОРИЕНТИР УГЛЕВОДОВ
+7891|FLEXIBLE MODE|ГИБКИЙ РЕЖИМ
+7892|IN MY RHYTHM|В МОЁМ РИТМЕ
+7893|🍔 Food and venues|🍔 Еда и заведения
+7894|☕ My drink|☕ Мой напиток
+7895|🍳 Not sure what to eat?|🍳 Не знаешь, что поесть?
+7896|100 ideas for your mood ↗|100 идей под твоё настроение ↗
+7897|Photo of the plate|Фото тарелки
+7898|AI estimate scenario ↗|Сценарий AI-оценки ↗
+7899|Find a product|Найти продукт
+7900|Products and venues ↗|Продукты и заведения ↗
+7901|From the label|По этикетке
+7902|Grams and ingredients ↗|Граммы и состав ↗
+7903|＋ More food or a drink|＋ Ещё еда или напиток
+7904|My water|Моя вода
+7905|l|л
+7906|Mark|Отметить
+7907|One mark is 250 ml. This is a diary, not a prescribed amount.|Одна отметка — 250 мл. Это дневник, а не назначенная норма.
+7908|Reset marks|Сбросить отметки
+7909|You set the calorie guide yourself. Workout burn is not added to “allowed food” automatically.|Ориентир калорий задаёшь ты. Расход на тренировки не добавляем автоматически к «разрешённой еде».
+7910|EXTRA MODE|ДОПОЛНИТЕЛЬНЫЙ РЕЖИМ
+7911|Pause between meals|Пауза между едой
+7912|No timer|Без таймера
+7913|A time count with no “longer is better” goal. End it when you need to.|Отсчёт времени без цели «дольше». Заканчивай, когда тебе нужно.
+7914|End the pause|Завершить паузу
+7915|Start the count|Начать отсчёт
+7916|SLEEP SPACE /|ПРОСТРАНСТВО СНА /
+7917|MY SLEEP THIS NIGHT|МОЙ СОН ЭТОЙ НОЧЬЮ
+7918|Not logged yet|Ещё не записано
+7919|· entered by hand|· внесено вручную
+7920|Add your sleep for this night|Добавь время сна за эту ночь
+7921|Edit sleep|Изменить сон
+7922|＋ Add sleep|＋ Добавить сон
+7923|Last 7 nights|Последние 7 ночей
+7924|hours|часа
+7925|Only logged entries are shown. An empty day means no data.|Показываем только внесённые записи. Пустой день — это отсутствие данных.
+7926|My evening space|Моё вечернее пространство
+7927|your choice|твой выбор
+7928|Took care of my sleep|{Позаботилась|Позаботился} о своём сне
+7929|For example, went to bed on time|Например, {легла|лёг} вовремя
+7930|Why log sleep|Зачем записывать сон
+7931|After a few nights you will see how much you really sleep and on which days you do not get enough.|Через несколько ночей здесь будет видно, сколько ты спишь на самом деле и в какие дни не высыпаешься.
+7932|A goal for sleep|Цель для сна
+7933|Create a separate calendar for your evening rhythm.|Создай отдельный календарь для вечернего ритма.
+7934|＋ Create a goal|＋ Создать цель
+7935|Movement at your pace.|Движение в твоём темпе.
+7936|MOVEMENT SPACE /|ПРОСТРАНСТВО ДВИЖЕНИЯ /
+7937|MY STEPS TODAY|МОИ ШАГИ СЕГОДНЯ
+7938|My guide —|Мой ориентир —
+7939|Your own pace, no required amount|Свой темп без обязательной нормы
+7940|＋ Enter steps|＋ Внести шаги
+7941|My movement this week|Моё движение за неделю
+7942|steps|шаги
+7943|Workouts|Тренировок
+7944|on the chosen day|за выбранный день
+7945|Time in motion|Время в движении
+7946|minutes entered|минут внесено
+7947|＋ Add|＋ Добавить
+7948|Entered by hand|Внесено вручную
+7949|Delete activity|Удалить активность
+7950|A walk, the gym, dancing or moving at home.|Прогулка, зал, танцы или движение дома.
+7951|Add your activity.|Добавь свою активность.
+7952|Not only workouts.|Не только тренировки.
+7953|Mark any movement you choose for yourself.|Отмечай любое движение, которое выбираешь для себя.
+7954|I moved today|Сегодня было моё движение
+7955|A walk counts too|Прогулка тоже считается
+7956|Profile and settings|Профиль и настройки
+7957|MY SPACE / SETTINGS|МОЁ ПРОСТРАНСТВО / НАСТРОЙКИ
+7958|Start my goal|Начать свою цель
+7959|My calorie and macro plan|Мой план калорий и БЖУ
+7960|Calculate from my data and activity|Рассчитать по параметрам и активности
+7961|My context and assistant|Мой контекст и помощник
+7962|Activity, body data, macros and tips|Активность, параметры, БЖУ и подсказки
+7963|My profile|Мой профиль
+7964|Calories from your plan|Калории из твоего плана
+7965|Open my plan ↗|Открыть мой план ↗
+7966|Step guide|Ориентир шагов
+7967|Food focus|Фокус питания
+7968|Regular diary|Обычный дневник
+7969|Flexible mode|Гибкий режим
+7970|Carb focus / keto|Акцент на углеводах / кето
+7971|Changes what the screen focuses on. Does not prescribe a diet.|Меняет фокус интерфейса. Не назначает рацион.
+7972|Save settings|Сохранить настройки
+7973|Small win animation|Анимация маленькой победы
+7974|Celebrate a marked day|Праздновать отмеченный день
+7975|Animation|Анимация
+7976|Pause-between-meals timer|Таймер паузы между едой
+7977|An optional mode, no imposed schedule|Необязательный режим, без навязанного расписания
+7978|Pause timer|Таймер паузы
+7979|Not connected|Не подключено
+7980|Details ↗|Подробнее ↗
+7981|Weight, steps, workouts and sleep from Apple Health fill in by themselves. Everything can also be entered by hand.|Вес, шаги, тренировки и сон из Apple Health подставляются сами. Всё можно внести и вручную.
+7982|DAYMARK PLUS / CONCEPT|DAYMARK PLUS / КОНЦЕПЦИЯ
+7983|More room|Больше пространства
+7984|for your goals.|для твоих целей.
+7985|See the concept ↗|Посмотреть концепт ↗
+7986|Start from a clean sheet|Начать с чистого листа
+7987|The storage refused to save. Download a copy so you do not lose your data.|Хранилище не разрешило запись. Скачай копию, чтобы не потерять данные.
+7988|The storage file is unavailable. Entries are kept only until the app is closed. Download a copy.|Файл хранилища недоступен. Записи хранятся только до закрытия приложения. Скачай копию.
+7989|A file in the app storage|Файл в хранилище приложения
+7990|· saved at|· сохранено в
+7991|· there are unsaved changes|· есть несохранённые изменения
+7992|· everything is saved|· всё записано
+7993|· the main file was damaged, restored from the backup|· основной файл был повреждён, восстановлено из резервной копии
+7994|Saving in this browser works.|Сохранение в этом браузере работает.
+7995|Found a copy that could not be read. It has not been erased.|Найдена копия, которую не удалось прочитать. Она не стёрта.
+7996|Download it as a file|Скачать её файлом
+7997|My data|Мои данные
+7998|They live only on this device and are not synced between phones. A copy is a file you can restore here.|Живут только на этом устройстве. Между телефонами не синхронизируются. Копия — это файл, который можно восстановить здесь.
+7999|Download a copy|Скачать копию
+8000|Restore|Восстановить
+8001|Demo|Демонстрация
+8002|Personal space|Личное пространство
+8003|The photo is still loading|Фото ещё готовится
+8004|One more day for yourself.|Ещё один день для себя.
+8005|This day is outside your goal period|Этот день вне периода твоей цели
+8006|YOUR MARK /|ТВОЯ ОТМЕТКА /
+8007|This day is already yours.|Этот день уже твой.
+8008|A small step.|Маленький шаг.
+8009|A big difference.|Большое значение.
+8010|This day is|Этот день —
+8011|in your favour.|в твою пользу.
+8012|You decide what counted as your step today. You do not have to do everything.|Ты решаешь, что сегодня было твоим шагом. Необязательно выполнить всё.
+8013|My day for myself|Мой день для себя
+8014|My minimum is done|Мой минимум выполнен
+8015|Update the mark|Обновить отметку
+8016|Cross off the day ↗|Зачеркнуть день ↗
+8017|Remove the mark|Убрать отметку
+8018|Feel better every day|Чувствовать себя лучше каждый день
+8019|10 minutes of movement and one food entry|10 минут движения и одна запись еды
+8020|Sunflower oil|Подсолнечное масло
+8021|of sunflower oil|подсолнечного масла
+8022|of olive oil|оливкового масла
+8023|of rapeseed oil|рапсового масла
+8024|Avocado oil|Масло авокадо
+8025|of avocado oil|масла авокадо
+8026|Corn oil|Кукурузное масло
+8027|of corn oil|кукурузного масла
+8028|Coconut oil|Кокосовое масло
+8029|of coconut oil|кокосового масла
+8030|of butter|сливочного масла
+8031|Clarified butter / ghee|Топлёное масло / гхи
+8032|of ghee|масла гхи
+8033|Lard|Смалец
+8034|of lard|смальца
+8035|Frying|Жарка
+8036|Salad dressing|Заправка салата
+8037|Added to the finished dish|Добавлено в готовое блюдо
+8038|FROM THE LABEL / CALCULATION|ПО ЭТИКЕТКЕ / РАСЧЁТ
+8039|MY DIARY / ENTRY|МОЙ ДНЕВНИК / ЗАПИСЬ
+8040|Your entry.|Твоя запись.
+8041|Add it to your day.|Добавь в свой день.
+8042|What did you eat?|Что ты {съела|съел}?
+8043|Meal|Приём пищи
+8044|Portion,|Порция,
+8045|The values below are per 100 g / ml|Значения ниже — на 100 г / мл
+8046|Calories|Калории
+8047|Not set|Не указано
+8048|＋ Count oil or butter|＋ Учесть масло
+8049|Add to the calories of my portion|Добавить к калориям моей порции
+8050|How it was used|Как использовано
+8051|Oil / butter|Масло растительное / сливочное
+8052|How much ended up in your portion, g|Сколько попало именно в твою порцию, г
+8053|A thin layer|Тонкий слой
+8054|1 tsp|1 ч. л.
+8055|2 tsp|2 ч. л.
+8056|1 tbsp|1 ст. л.
+8057|2 tbsp|2 ст. л.
+8058|Count not all the oil in the pan but roughly what stayed in your portion. To be exact, weigh the bottle or the butter before and after cooking.|Учитывай не всё масло со сковороды, а примерно то, что осталось в твоей порции. Для точности взвесь бутылку или масло до и после готовки.
+8059|In my portion|В моей порции
+8060|Save as a usual dish|Сохранить как привычное блюдо
+8061|Save the entry ↗|Сохранить запись ↗
+8062|Delete the entry|Удалить запись
+8063|Guide: average|Ориентир: среднее
+8064|· counted|· учтено
+8065|. Check the actual weight|. Уточни фактический вес
+8066|and the sauce.|и соус.
+8067|No estimate|Без оценки
+8068|Oil / butter: +|Масло: +
+8069|Dish|Блюдо
+8070|AI PHOTO / SCENARIO|AI ФОТО / СЦЕНАРИЙ
+8071|Take a photo.|Сфотографируй.
+8072|Remember your taste.|Запомни свой вкус.
+8073|Upload a photo for the entry or see what an estimate will look like. Recognition is not connected here.|Загрузи фото для записи или посмотри, как будет выглядеть оценка. Распознавание здесь не подключено.
+8074|Food, coffee or a label|Еда, кофе или этикетка
+8075|From the camera or gallery · kept on the device|С камеры или из галереи · хранится на устройстве
+8076|See an AI estimate example ↗|Посмотреть пример AI-оценки ↗
+8077|The example does not analyse the uploaded photo. A real AI estimate needs a separate service.|Пример не анализирует загруженное фото. Реальной AI-оценке нужен отдельный сервис.
+8078|Choose a photo up to 25 MB|Выбери фото до 25 МБ
+8079|Your uploaded photo|Твоё загруженное фото
+8080|The photo is ready for the entry. Analysis is not connected — calories can be entered by hand.|Фото готово к записи. Анализ не подключён — калории можно внести вручную.
+8081|Add this photo to the entry|Добавить это фото к записи
+8082|Could not open the photo. Try JPG or PNG.|Не удалось открыть фото. Попробуй JPG или PNG.
+8083|Illustration of a demo bowl|Иллюстрация демонстрационного боула
+8084|Cooked rice|Готовый рис
+8085|Oil / dressing|Масло / заправка
+8086|DEMO / HOW AI WILL WORK|DEMO / КАК БУДЕТ РАБОТАТЬ AI
+8087|FIXED EXAMPLE · NOT A PHOTO ANALYSIS|ФИКСИРОВАННЫЙ ПРИМЕР · НЕ АНАЛИЗ ФОТО
+8088|Chicken bowl.|Боул с курицей.
+8089|Chicken · 120 g|Курица · 120 г
+8090|Rice · 150 g|Рис · 150 г
+8091|ESTIMATED ENERGY OF THE PORTION|ПРИМЕРНАЯ ЭНЕРГИЯ ПОРЦИИ
+8092|Depends on the weight and the dressing. This is a demo range, not a guaranteed margin.|Зависит от веса и заправки. Это демонстрационный диапазон, не гарантированная погрешность.
+8093|Oil, sauce and the weight of the finished portion often need checking. Change the grams and see the recalculation.|Масло, соус и вес готовой порции часто нужно уточнять. Измени граммы и посмотри на пересчёт.
+8094|Add the demo example to the diary|Добавить демо-пример в дневник
+8095|Chicken ·|Курица ·
+8096|Rice ·|Рис ·
+8097|FOOD / MY ENTRY|ПИТАНИЕ / МОЯ ЗАПИСЬ
+8098|What is easier for you?|Как тебе удобнее?
+8099|The full choice: from a coffee on the go to a weighed portion.|Полный выбор: от кофе на ходу до взвешенной порции.
+8100|By photo|По фото
+8101|Upload / AI scenario|Загрузить / сценарий AI
+8102|Product search|Поиск продукта
+8103|Products, cafés and restaurants|Продукты, кафе и рестораны
+8104|Grams and values per 100 g|Граммы и значения на 100 г
+8105|Quick entry|Быстрая запись
+8106|Name and calories of the portion|Название и калории порции
+8107|My usual dishes|Мои привычные блюда
+8108|CARD / YOUR STORY|КАРТОЧКА / ТВОЯ ИСТОРИЯ
+8109|A path worth|Путём хочется
+8110|sharing.|делиться.
+8111|days for myself. I keep going.|дней для себя. Я продолжаю.
+8112|My pace. My goal.|Мой темп. Моя цель.
+8113|The card has no weight, calories or body photos.|На карточке нет веса, калорий или фотографий тела.
+8114|It shows demo progress.|На ней демонстрационный прогресс.
+8115|Download the card · PNG|Скачать карточку · PNG
+8116|DAYMARK / DEMO CONCEPT|DAYMARK / ДЕМО-КОНЦЕПТ
+8117|Could not create the image|Не удалось создать изображение
+8118|MY SPACES / SWIPE|МОИ ПРОСТРАНСТВА / ЛИСТАЙ
+8119|One you.|Один ты.
+8120|Different sides of life.|Разные стороны жизни.
+8121|Swipe the cards like app screens. Choose the space you want to open.|Листай карточки, как экраны приложений. Выбери пространство, в которое хочешь перейти.
+8122|My set|Мой набор
+8123|Small actions for my goal.|Маленькие действия под мою цель.
+8124|100 ideas|100 идей
+8125|What to cook today?|Что приготовить сегодня?
+8126|Your goal|Твоя цель
+8127|Mark by mark.|Отметка за отметкой.
+8128|Logged in the diary.|Внесено в дневник.
+8129|Steps at your own pace.|Шагов в своём темпе.
+8130|Time to recover.|Время на восстановление.
+8131|SPACE /|ПРОСТРАНСТВО /
+8132|Open the space ↗|Открыть пространство ↗
+8133|DEVICES / NEXT STAGE|УСТРОЙСТВА / СЛЕДУЮЩИЙ ЭТАП
+8134|Your rhythm.|Твой ритм.
+8135|From your devices.|С твоих устройств.
+8136|iPhone steps fill in by themselves. A workout in the diary and the Move ring from the watch raise today’s food number. Direct access to Apple Health is not available on this developer account, so the watch’s active kcal are entered from the Move ring.|Шаги iPhone подставляются сами. Тренировка в дневнике и кольцо Move с часов поднимают сегодняшнюю цифру еды. Прямой доступ к Apple Health на этом аккаунте разработчика недоступен, поэтому активные ккал часов вносятся с кольца Move.
+8137|Steps, workouts and sleep from iPhone and Apple Watch|Шаги, тренировки, сон с iPhone и Apple Watch
+8138|Data from compatible Android apps and devices|Данные совместимых Android-приложений и устройств
+8139|You control the access|Ты управляешь доступом
+8140|In the finished app there is a separate permission for each data type, the source of each entry and a way to turn syncing off.|В готовом приложении — отдельное разрешение на каждый тип данных, источник записи и возможность отключить синхронизацию.
+8141|Later we will read active kcal, steps, workouts and sleep only with the user’s permission. The daily total will already include workouts — nothing is added twice.|В будущем будем считывать активные ккал, шаги, тренировки и сон только с разрешения пользователя. Дневной итог уже будет включать тренировки — повторного добавления не будет.
+8142|Enter the numbers by hand for now ↗|Пока внести показатели вручную ↗
+8143|DAYMARK PLUS / PRICE IDEA|DAYMARK PLUS / ЦЕНОВАЯ ГИПОТЕЗА
+8144|More features.|Больше возможностей.
+8145|The same goal of yours.|Та же твоя цель.
+8146|/ month|/ месяц
+8147|A preliminary price idea. Nothing is ordered or charged here.|Предварительная идея цены. Здесь нет оформления или списания денег.
+8148|Several goals and your own calendars|Несколько целей и свои календари
+8149|Extended summaries and story designs|Расширенные итоги и оформление историй
+8150|Saved dishes and quick repeat|Сохранённые блюда и быстрый повтор
+8151|AI estimate — the limit and cost are still being checked|AI-оценка — лимит и стоимость ещё проверяются
+8152|The basic idea: the calendar and the manual diary stay available. Every screen can be viewed without a subscription.|Базовая идея: календарь и ручной дневник остаются доступными. Все экраны можно смотреть без подписки.
+8153|Keep testing ↗|Продолжить тестировать ↗
+8154|SLEEP / MANUAL ENTRY|СОН / ЗАПИСЬ ВРУЧНУЮ
+8155|How was|Как прошла
+8156|your night?|твоя ночь?
+8157|When I went to bed|Когда {легла|лёг}
+8158|When I woke up|Когда {проснулась|проснулся}
+8159|How I feel|Моё ощущение
+8160|Rested|{Восстановилась|Восстановился}
+8161|As usual|Обычно
+8162|I want more rest|Хочется ещё отдохнуть
+8163|Entry for|Запись для
+8164|. Going past midnight is taken into account. Sleep phases are not detected without a device.|. Учитываем переход через полночь. Фазы сна без устройства не определяем.
+8165|Save sleep ↗|Сохранить сон ↗
+8166|MOVEMENT / STEPS|ДВИЖЕНИЕ / ШАГИ
+8167|Every step|Каждый шаг
+8168|goes into your story.|в твою историю.
+8169|Steps on|Шагов за
+8170|iPhone steps fill in by themselves if you allow Motion & Fitness. Your own number replaces them for this day.|Шаги iPhone подставляются сами, если разрешишь движение и фитнес. Своя цифра заменяет их на этот день.
+8171|Save|Сохранить
+8172|MOVEMENT / MY ACTIVITY|ДВИЖЕНИЕ / МОЯ АКТИВНОСТЬ
+8173|Gym, a walk, dancing…|Зал, прогулка, танцы…
+8174|What was|Что было
+8175|your movement?|твоим движением?
+8176|Activity|Активность
+8177|We record the duration. We do not invent burned calories without data.|Длительность записываем. Потраченные калории без данных не выдумываем.
+8178|Add activity ↗|Добавить активность ↗
+8179|This copy is not supported|Копия не поддерживается
+8180|Invalid number|Некорректное число
+8181|Invalid identifier|Некорректный идентификатор
+8182|Invalid food|Некорректная еда
+8183|Invalid goal|Некорректная цель
+8184|Duplicate goal|Повтор цели
+8185|Too many dates|Слишком много дат
+8186|Invalid day|Некорректный день
+8187|Invalid sleep|Некорректный сон
+8188|Replace the current data with the copy from|Заменить текущие данные копией от
+8189|? The current data will first be saved as a separate copy.|? Текущие данные перед этим сохранятся отдельной копией.
+8190|The copy is restored. Reloading…|Копия восстановлена. Перезагружаем…
+8191|Replace the current data with the copy?|Заменить текущие данные копией?
+8192|The copy is restored|Копия восстановлена
+8193|Could not read the DAYMARK copy. The current data is kept.|Не удалось прочитать копию DAYMARK. Текущие данные сохранены.
+8194|Breakfasts|Завтраки
+8195|Lunches|Обеды
+8196|Dinners|Ужины
+8197|Desserts|Десерты
+8198|Any base|Любая основа
+8199|Chicken and turkey|Курица и индейка
+8200|Beef and pork|Говядина и свинина
+8201|Fish|Рыба
+8202|Seafood|Морепродукты
+8203|Cheese and dairy|Сыр и молочное
+8204|Omelettes and egg dishes|Омлеты и блюда с яйцом
+8205|No meat or fish|Без мяса и рыбы
+8206|g · F|г · Ж
+8207|g · C|г · У
+8208|The yield is the sum of the raw ingredients, with no invented cooking loss. Estimated from the ingredients, not from a photo.|Выход — сумма сырых ингредиентов, без выдуманных потерь при готовке. Оценка по составу, не по фото.
+8209|Generated illustration:|Сгенерированная иллюстрация:
+8210|=|=
+8211|=|=
+8212|=|=
+8213|=|=
+8214|Open the recipe:|Открыть рецепт:
+8215|kcal / portion|ккал / порция
+8216|ingredients|ингредиентов
+8217|No stove|Без плиты
+8218|Remove from saved|Убрать из сохранённых
+8219|Save the recipe|Сохранить рецепт
+8220|NEW SPACE / 100 FOOD IDEAS|НОВОЕ ПРОСТРАНСТВО / 100 ИДЕЙ ДЛЯ ЕДЫ
+8221|“So what shall we|«А что сегодня
+8222|cook today?”|приготовить?»
+8223|Home food, quick breakfasts and something sweet. Open the one that fits your mood.|Домашняя еда, быстрые завтраки и что-нибудь сладкое. Открой вариант под своё настроение.
+8224|Find my dish|Найти своё блюдо
+8225|SOMETHING|ЧТО-ТО
+8226|TASTY ↗|ВКУСНЕНЬКОЕ ↗
+8227|What shall we cook today?|Что приготовим сегодня?
+8228|100 IDEAS / PICK YOUR OWN|100 ИДЕЙ / ВЫБИРАЙ ПОД СЕБЯ
+8229|My shopping|Мои покупки
+8230|ORDINARY PRODUCTS. NEW COMBINATIONS.|ОБЫЧНЫЕ ПРОДУКТЫ. НОВЫЕ СОЧЕТАНИЯ.
+8231|Out of ideas?|Идеи закончились?
+8232|The dishes are not.|Блюда — нет.
+8233|Do not want fish? Choose meat. No time? Find something for 10 minutes. Or let us choose.|Не хочешь рыбу? Выбери мясо. Нет времени? Найди что-нибудь на 10 минут. Или доверь выбор нам.
+8234|🎲 Choose for me|🎲 Выбрать за меня
+8235|options for|вариантов для
+8236|your rhythm|твоего ритма
+8237|All ideas|Все идеи
+8238|♡ Saved|♡ Сохранённые
+8239|⚙ Fit it to me|⚙ Подобрать под себя
+8240|Products · time · wishes|Продукты · время · пожелания
+8241|Your dish.|Твоё блюдо.
+8242|Your wishes.|Твои пожелания.
+8243|Reset|Сбросить
+8244|What do you feel like?|Чего хочется?
+8245|How much time is there?|Сколько есть времени?
+8246|Any time|Любое время
+8247|Up to 10 minutes|До 10 минут
+8248|Up to 20 minutes|До 20 минут
+8249|Up to 30 minutes|До 30 минут
+8250|Today without…|Сегодня без…
+8251|Fish|Рыбы
+8252|Dairy|Молочных продуктов
+8253|Eggs|Яиц
+8254|Nuts and peanuts|Орехов и арахиса
+8255|By the listed ingredients. For ready-made products check the label.|По указанному составу. Для готовых продуктов проверяй этикетку.
+8256|Already at home|Уже есть дома
+8257|We will find dishes with all the chosen products.|Найдём блюда со всеми выбранными продуктами.
+8258|A product from the fridge|Продукт из холодильника
+8259|Add a product…|Добавить продукт…
+8260|Name or products: cottage cheese, lavash, chicken…|Название или продукты: творог, лаваш, курица…
+8261|Search food ideas|Поиск идей еды
+8262|All collections|Все подборки
+8263|⚡ Up to 15 min|⚡ До 15 мин
+8264|More protein|Больше белка
+8265|Home classics|Домашняя классика
+8266|Something sweet|Хочется сладкого
+8267|Simple products|Простые продукты
+8268|Choose for me 🎲|Выбрать за меня 🎲
+8269|A collection of ideas for 1 portion. Each dish has its own generated illustration; the look and serving may differ. ≈ Calories are calculated from the ingredients and are a guide: brand, fat content and the amount of oil affect the result.|Коллекция идей на 1 порцию. У каждого блюда своя сгенерированная иллюстрация; вид и подача могут отличаться. ≈ Калории рассчитаны по составу, это ориентир: бренд, жирность и количество масла влияют на результат.
+8270|Ideas found:|Найдено идей:
+8271|No ideas for this combination yet.|Для такого сочетания пока нет идей.
+8272|Try removing one product or allowing more cooking time.|Попробуй убрать один продукт или увеличить время приготовления.
+8273|Show the whole collection|Показать всю коллекцию
+8274|More ideas ·|Ещё идеи ·
+8275|ahead ↓|впереди ↓
+8276|FOOD IDEAS /|ИДЕИ ДЛЯ ЕДЫ /
+8277|Illustration of this very dish|Иллюстрация именно этого блюда
+8278|min of prep and cooking|мин подготовки и приготовления
+8279|Portions|Порций
+8280|♥ Saved|♥ Сохранено
+8281|♡ Save|♡ Сохранить
+8282|What you need|Что нужно
+8283|Weight before cooking. Beans and chickpeas are cooked, canned food is drained.|Вес до приготовления. Фасоль и нут — готовые, консервы — без жидкости.
+8284|Cooking without the rush|Готовим без суеты
+8285|The time is approximate; cooling and resting are listed separately if needed. Salt, water and the usual spices are to taste.|Время примерное; охлаждение и настаивание указаны отдельно, если нужны. Соль, вода и привычные специи — по вкусу.
+8286|To the shopping list|В список покупок
+8287|＋ Add the dish to the diary|＋ Добавить блюдо в дневник
+8288|How are the ≈ calories counted?|Как посчитаны ≈ калории?
+8289|The sum by ingredient weight. 1 egg = 50 g of edible part, 1 ml of milk / kefir / juice ≈ 1 g. The base portion is the whole recipe; the portion choice changes the whole amount. Kcal are rounded to 10.|Сумма по весу ингредиентов. 1 яйцо = 50 г съедобной части, 1 мл молока / кефира / сока ≈ 1 г. Базовая порция — весь указанный рецепт; выбор порций меняет весь объём. Ккал округлены до 10.
+8290|Reference:|Справочник:
+8291|For cottage cheese — a 5% label model (121 kcal/100 g). Lavash is approximated by pita, sour cream by 12–25% cream, minced meat by chicken fillet, berries by raspberries. These are approximate values: check the packaging of your products.|Для творога — модель этикетки 5% (121 ккал/100 г). Лаваш приближён к пите, сметана — к сливкам 12–25%, фарш — к куриному филе; ягоды — к малине. Это приблизительные значения: уточни упаковку своих продуктов.
+8292|DAYMARK · My shopping|DAYMARK · Мои покупки
+8293|Less to remember.|Меньше вспоминать.
+8294|More to enjoy.|Больше наслаждаться.
+8295|Ingredients are combined for the chosen dishes. Mark what you already have or have bought.|Ингредиенты объединены для выбранных блюд. Отмечай то, что уже есть или куплено.
+8296|Open any dish and tap “To the shopping list”.|Открой любое блюдо и нажми «В список покупок».
+8297|Remove the dish from the list|Убрать блюдо из списка
+8298|Copy|Скопировать
+8299|Download the list|Скачать список
+8300|Clear the shopping list|Очистить список покупок
+8301|MY LIST /|МОЙ СПИСОК /
+8302|PRODUCTS|ПРОДУКТОВ
+8303|No dishes with these filters yet. Try removing one wish.|С этими фильтрами пока нет блюд. Попробуй убрать одно пожелание.
+8304|Energy today ↗|Энергия сегодня ↗
+8305|kcal logged|ккал внесено
+8306|the guide is already reached|ориентир уже достигнут
+8307|to my guide|до моего ориентира
+8308|My own|Свой
+8309|pace.|темп.
+8310|no set amount|без заданной нормы
+8311|My diary|Мой дневник
+8312|kcal · change|ккал · изменить
+8313|Add my guide|Добавить свой ориентир
+8314|No estimate yet:|Ещё без оценки:
+8315|entries. The total is incomplete.|записей. Итог неполный.
+8316|Enter food by hand|Внести еду вручную
+8317|Take a photo|Сфотографируй
+8318|Food, a drink or a label|Еду, напиток или этикетку
+8319|Enter|Внести
+8320|Mon|Пн
+8321|Tue|Вт
+8322|Wed|Ср
+8323|Thu|Чт
+8324|Fri|Пт
+8325|Sat|Сб
+8326|Sun|Вс
+8327|— my small win|— моя маленькая победа
+8328|MY PATH|МОЙ ПУТЬ
+8329|Small wins.|Маленькие победы.
+8330|marks ↗|отметок ↗
+8331|This week|Эта неделя
+8332|Collapse ↑|Свернуть ↑
+8333|The whole month ↓|Весь месяц ↓
+8334|This day is already yours!|Этот день уже твой!
+8335|Cross off the day|Зачеркнуть день
+8336|· one more small win|· ещё одна маленькая победа
+8337|· mark your step|· отметь свой шаг
+8338|Change or remove the mark|Изменить или убрать отметку
+8339|My minimum is done today|Сегодня мой минимум выполнен
+8340|Progress is not reset|Без обнуления прогресса
+8341|TODAY|СЕГОДНЯ
+8342|Hi,|Привет,
+8343|My set for my goal|Мой набор под мою цель
+8344|For your rhythm|Для твоего ритма
+8345|All spaces ↗|Все пространства ↗
+8346|What do I eat?|Что я ем?
+8347|Got a label?|Есть этикетка?
+8348|Calculate the portion|Рассчитай порцию
+8349|100 tasty ideas|100 вкусных идей
+8350|My win|Моя победа
+8351|A card for Stories|Карточка для Stories
+8352|Diary|Дневник
+8353|MY GUIDE / OPTIONAL|МОЙ ОРИЕНТИР / ПО ЖЕЛАНИЮ
+8354|Your own|Твой собственный
+8355|guide.|ориентир.
+8356|You can enter your own guide or calculate a starting estimate from your data and activity.|Можно внести свой ориентир или рассчитать стартовую оценку по параметрам и активности.
+8357|📐 Calculate for me|📐 Рассчитать для меня
+8358|kcal per day|ккал в день
+8359|Can be left empty|Можно оставить пустым
+8360|Save the guide|Сохранить ориентир
+8361|The day is marked. One more step for yourself!|День отмечен. Ещё один шаг для себя!
+8362|Your step is done!|Твой шаг — есть!
+8363|A small win!|Маленькая победа!
+8364|This day is a part of your path.|Этот день — частичка твоего пути.
+8365|The mark is removed. Your path is saved.|Отметка убрана. Твой путь сохранён.
+8366|The list already has 100 dishes|В списке уже 100 блюд
+8367|Ingredients added to the shopping list|Ингредиенты добавлены в покупки
+8368|Enter the weight of the portion you ate|Укажи вес съеденной порции
+8369|Idea:|Идея:
+8370|. Chosen in the recipe:|. В рецепте выбрано
+8371|portions. Calories and macros are already filled in roughly from the recipe. Check the weight you actually ate and your own products.|порц. Калории и БЖУ уже подставлены примерно по рецепту. Уточни фактически съеденный вес и свои продукты.
+8372|Clear the shopping list? Saved recipes will stay.|Очистить список покупок? Сохранённые рецепты останутся.
+8373|The list is copied|Список скопирован
+8374|Could not copy. Try downloading the list.|Не удалось скопировать. Попробуй скачать список.
+8375|There can be up to 30 goals|Может быть до 30 целей
+8376|The mark is removed. Your path goes on.|Отметка убрана. Твой путь продолжается.
+8377|Delete this entry?|Удалить эту запись?
+8378|This day already has 100 entries|В этом дне уже 100 записей
+8379|Chicken bowl · demo|Боул с курицей · демо
+8380|A demo example was added, not a photo analysis|Добавлен демонстрационный пример, не анализ фото
+8381|Delete the activity?|Удалить активность?
+8382|There is no damaged copy|Повреждённой копии нет
+8383|Start from a clean sheet? The current entries will be saved as a separate copy on this device, and the app will open the first sign-in.|Начать с чистого листа? Текущие записи сохранятся отдельной копией на этом устройстве, а приложение откроет первый вход.
+8384|Choose a day within this goal that has already come.|Выбери день в пределах этой цели, который уже наступил.
+8385|Your small step is saved|Твой маленький шаг сохранён
+8386|Daily numbers updated without double counting|Дневные показатели обновлены без двойного добавления
+8387|Your feeling is noted|Твоё ощущение учтено
+8388|My context is saved. Tips are updated.|Мой контекст сохранён. Подсказки обновлены.
+8389|The guide is updated|Ориентир обновлён
+8390|Choose a period from one day to two years.|Выбери период от одного дня до двух лет.
+8391|Choose at least one support for your goal.|Выбери хотя бы одну опору для своей цели.
+8392|Your path is created. Start at your own pace.|Твой путь создан. Начинай в своём темпе.
+8393|Nutrition values were changed by hand after the source was chosen.|Пищевые значения изменены вручную после выбора источника.
+8394|An entry with oil / butter is in the diary|Запись с маслом в дневнике
+8395|The entry is in your diary|Запись в твоём дневнике
+8396|Settings saved|Настройки сохранены
+8397|The start and end times must differ.|Время начала и окончания должны различаться.
+8398|Sleep is added to your story|Сон добавлен в твою историю
+8399|Steps saved|Шаги сохранены
+12305|DAYMARK, home|DAYMARK, главная
+12306|Main navigation|Главная навигация
+12307|All spaces|Все пространства
+12308|Share progress|Поделиться прогрессом
+12309|App navigation|Навигация приложения
+12310|Close|Закрыть
+12311|DAYMARK — a goal, day by day|DAYMARK — цель за днём
+12312|A LITTLE MORE|НЕМНОГО БОЛЬШЕ ВОЗМОЖНОСТЕЙ
+12313|No limits.|Без границ.
+12314|Open DAYMARK Plus|Открыть DAYMARK Plus
+12315|Demo · an example of your day.|Демо · пример твоего дня.
+12316|Demo data is shown now.|Сейчас показываем демо-данные.
+12317|Start my goal ↗|Начать свою цель ↗
+12318|DAYMARK / a goal, day by day|DAYMARK / цель за днём
+12319|Entries live on this device|Записи живут на этом устройстве

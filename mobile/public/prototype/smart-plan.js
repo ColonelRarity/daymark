@@ -25,7 +25,9 @@ function planInputFromState() {
   if (profile.targetWeight !== undefined && profile.targetWeight !== "") answers.goal.targetWeight = profile.targetWeight;
   if (profile.sex === "male" || profile.sex === "female") answers.body.sex = profile.sex;
   const current = typeof goal === "function" ? goal() : null;
-  if (!answers.goal.deadline && current && validDate(current.end) && current.end > today()) answers.goal.deadline = current.end;
+  /* The goal's own end date is a default, not an answer. It sets the pace only for old data that has no answers at all;
+     otherwise a weigh-in would quietly tighten the plan to a deadline nobody chose. */
+  if (!state.startChoices && !answers.goal.deadline && current && validDate(current.end) && current.end > today()) answers.goal.deadline = current.end;
   return answers;
 }
 
@@ -144,7 +146,7 @@ function computeSmartPlan(source, options) {
 }
 
 /* The guide card: number, delta, macros, and why. Used on the plan screen and the start flow. */
-function smartPlanBody(plan) {
+function smartPlanBody(plan, options) {
   const energy = plan.energy || null;
   const delta = plan.maintenance && plan.calories ? plan.maintenance - plan.calories : 0;
   const deltaLine = plan.calories && plan.maintenance
@@ -153,12 +155,12 @@ function smartPlanBody(plan) {
   const confidence = energy && energy.confidence ? { high: "впевненість висока", mid: "впевненість середня", low: "впевненість низька" }[energy.confidence] : "";
   const number = plan.calories
     ? '<div class="plan-kcal"><small>ОРІЄНТИР НА ДЕНЬ' + (confidence ? ' · ' + confidence.toUpperCase() : '') + '</small><strong>' + num(plan.calories) + '</strong><span>ккал' + (energy && energy.range ? ' · коридор ' + num(energy.range.low) + '–' + num(energy.range.high) : '') + '</span></div>' + deltaLine + '<div class="plan-macros"><b><i>Б</i>' + num(plan.p) + ' г</b><b><i>Ж</i>' + num(plan.f) + ' г</b><b><i>В</i>' + num(plan.c) + ' г</b></div>'
-    : '<div class="plan-kcal quiet"><small>ОРІЄНТИР НА ДЕНЬ</small><strong>—</strong><span>' + esc(plan.missing || (energy && energy.careReason ? "Без автоматичної цифри: " + energy.careReason : "Без автоматичної цифри")) + '</span></div>';
+    : '<div class="plan-kcal quiet"><small>ОРІЄНТИР НА ДЕНЬ</small><strong>—</strong><span>' + esc(plan.missing || (energy && energy.careReason ? "Орієнтир не пораховано: " + energy.careReason : "Орієнтир не пораховано")) + '</span></div>';
   const rows = [["🥗", "Їжа", plan.food], ["🏃", "Рух", plan.move], ["📅", "Темп", plan.pace]].map(([icon, title, text]) => '<div class="start-row"><em>' + icon + '</em><div><b>' + title + '</b><p>' + esc(text) + '</p></div></div>').join("");
   const formula = energy && energy.ok
-    ? '<details class="plan-why"><summary>Звідки цифра? ↗</summary><p>Обмін у спокої за Mifflin–St Jeor (' + (energy.sex === "male" ? "чоловіча формула, +5" : "жіноча формула, −161") + '): ' + num(energy.resting) + ' ккал. Буденний рух ×' + String(energy.pal).replace(".", ",") + ' → підтримання ' + num(energy.maintenance) + '. ' + (energy.delta ? (energy.delta < 0 ? 'Мінус ' : 'Плюс ') + num(Math.abs(energy.delta)) + ' на ' + (energy.purpose === "lose" ? 'зниження' : 'набір') + '. ' : '') + (energy.floored ? 'Нижче ' + num(energy.floor) + ' не опускаємо. ' : '') + 'Б = ' + energy.macros.pPerKg + ' г/кг, Ж = ' + energy.macros.fPerKg + ' г/кг, В — решта. Це приклад розподілу, не припис.</p>' + (energy.assumptions.length ? '<p><b>Припущення:</b> ' + esc(energy.assumptions.join(" ")) + '</p>' : '') + (energy.warnings.length ? '<p><b>Увага:</b> ' + esc(energy.warnings.join(" ")) + '</p>' : '') + '<p>Версія правил: ' + esc(EnergyCalc.VERSION) + '. Перед релізом формули й коефіцієнти перевіряє дієтолог.</p></details>'
+    ? '<details class="plan-why"><summary>Звідки цифра? ↗</summary><p>Обмін у спокої за Mifflin–St Jeor (' + (energy.sex === "male" ? "чоловіча формула, +5" : "жіноча формула, −161") + '): ' + num(energy.resting) + ' ккал. Буденний рух ×' + String(energy.pal).replace(".", ",") + ' → підтримання ' + num(energy.maintenance) + '. ' + (energy.delta ? (energy.delta < 0 ? 'Мінус ' : 'Плюс ') + num(Math.abs(energy.delta)) + ' на ' + (energy.purpose === "lose" ? 'зниження' : 'набір') + '. ' : '') + (energy.floored ? 'Нижче ' + num(energy.floor) + ' не опускаємо. ' : '') + 'Б = ' + energy.macros.pPerKg + ' г/кг, Ж = ' + energy.macros.fPerKg + ' г/кг, В — решта. Це приклад розподілу, не припис.</p>' + (energy.assumptions.length ? '<p><b>Припущення:</b> ' + esc(energy.assumptions.join(" ")) + '</p>' : '') + (energy.warnings.length ? '<p><b>Увага:</b> ' + esc(energy.warnings.join(" ")) + '</p>' : '') + '</details>'
     : "";
-  return number + rows + formula + '<p class="start-note">' + esc(plan.note) + '</p>';
+  return (options && options.bare ? deltaLine : number) + rows + formula + '<p class="start-note">' + esc(plan.note) + '</p>';
 }
 
 /* Training preferences for the library and the training week, from the answers. */
@@ -203,7 +205,7 @@ function applySmartPlan(plan, options) {
     state.settings.style = "balanced";
     state.settings.fasting = false;
   }
-  if (plan.calories !== before && (before || plan.calories)) planHistoryAdd({ kind: "energy", title: plan.calories ? "Орієнтир " + num(plan.calories) + " ккал" : "Без автоматичної цифри", from: before, to: plan.calories, maintenance: plan.maintenance, reason: options && options.reason || (options && options.fresh ? "перший розрахунок" : "перерахунок") });
+  if (plan.calories !== before && (before || plan.calories)) planHistoryAdd({ kind: "energy", title: plan.calories ? "Орієнтир " + num(plan.calories) + " ккал" : "Орієнтир не пораховано", from: before, to: plan.calories, maintenance: plan.maintenance, reason: options && options.reason || (options && options.fresh ? "перший розрахунок" : "перерахунок") });
   if (!options || options.fresh || typeof trainingPrefs === "undefined" || !trainingPrefs.setup) applyTrainingPrefs(plan);
 }
 
@@ -402,28 +404,40 @@ function weighStatusLine() {
 
 function openWeighIn() {
   const current = state.profile && state.profile.weight || "";
-  openModal("МІЙ ПРОГРЕС / ВАГА", '<h2 class="modal-title">Одна цифра<br>на цей тиждень.</h2><p class="modal-sub">Краще зранку, в схожих умовах. Від неї оновиться план, а меню й ідеї їжі візьмуть ту саму цифру.</p><form id="weighForm"><label class="form-label">Вага, кг<input name="weight" type="number" inputmode="decimal" min="35" max="250" step="0.1" value="' + esc(current) + '" required></label><button class="btn blue full" type="submit">Зберегти вагу</button></form>');
+  openModal("МІЙ ПРОГРЕС / ВАГА", '<h2 class="modal-title">Вага цього тижня</h2><p class="modal-sub">Зважуйся зранку, в схожих умовах. Після цього план і меню перерахуються.</p><form id="weighForm"><label class="form-label">Вага, кг<input name="weight" type="number" inputmode="decimal" min="35" max="250" step="0.1" value="' + esc(current) + '" required></label><button class="btn blue full" type="submit">Зберегти вагу</button></form>');
 }
 
-function saveWeighIn(kg) {
+/* One place that takes a new weight, wherever it was typed: the weigh-in, «Мій шлях» or Apple Health.
+   A date earlier than the latest known weight is kept as history and does not move the plan. */
+function recordWeight(kg, date) {
+  const day = validDate(date) && date <= today() ? date : today();
+  const checks = weightChecks();
+  const newest = checks.reduce((latest, item) => item.date > latest ? item.date : latest, "");
+  const same = checks.find(item => item.date === day && item.kind === "check");
+  if (same) same.kg = kg; else checks.push({ date: day, kg, kind: "check" });
+  const bits = ["Вага " + num(kg, 1) + " кг записана."];
+  if (day < newest) return bits;
   const previous = planNumber(state.profile && state.profile.weight, 35, 250);
   const before = Number(state.settings && state.settings.calories) || 0;
-  weightChecks().push({ date: today(), kg, kind: "check" });
   state.profile.weight = String(kg);
   state.startChoices = PlanEngine.normalizeAnswers(state.startChoices || {});
   state.startChoices.body.weight = String(kg);
-  const bits = ["Вага " + num(kg, 1) + " кг записана."];
   if (previous) {
     const delta = Math.round((kg - previous) * 10) / 10;
-    bits.push(delta === 0 ? "З минулого разу без зміни." : "З минулого разу " + (delta > 0 ? "+" : "") + num(delta, 1) + " кг.");
+    bits.push(delta === 0 ? "З минулого разу без змін." : "З минулого разу " + (delta > 0 ? "+" : "") + num(delta, 1) + " кг.");
   }
   const target = planNumber(state.profile.targetWeight, 35, 250);
   if (target) bits.push("До бажаної ваги " + num(Math.abs(target - kg), 1) + " кг.");
-  if (state.dayPlan && !state.dayPlan.manual && !state.dayPlan.care && (state.profile.sex === "male" || state.profile.sex === "female")) {
+  if (previous !== kg && state.dayPlan && !state.dayPlan.manual && !state.dayPlan.care && (state.profile.sex === "male" || state.profile.sex === "female")) {
     applySmartPlan(computeSmartPlan(planInputFromState()), { fresh: false, reason: "нова вага " + num(kg, 1) + " кг" });
     const next = Number(state.settings.calories) || 0;
-    bits.push(next && next !== before ? "Орієнтир тепер " + num(next) + " ккал." : "Денна цифра лишається " + num(next || before) + " ккал.");
+    bits.push(next && next !== before ? "Орієнтир тепер " + num(next) + " ккал." : "Орієнтир лишається " + num(next || before) + " ккал.");
   }
+  return bits;
+}
+
+function saveWeighIn(kg) {
+  const bits = recordWeight(kg, today());
   persist();
   closeModal();
   render();
@@ -558,7 +572,7 @@ homeApp = function () {
   const energy = dayEnergy(selectedDate);
   const session = planSessionToday(plan, selectedDate);
   const detail = energy.extra ? energy.note + " · план " + num(energy.base) + " + " + num(energy.extra) : (session || plan.move);
-  const card = '<section class="day-plan-card"><span>ЇЖА ЦЬОГО ДНЯ</span><div><b>' + (energy.target ? num(energy.target) + " ккал" : "Без автоцифри") + '</b><small>' + esc(detail) + '</small></div><button data-action="plan">Мій план ↗</button></section>' + (weighInDue() ? '<section class="weigh-card"><span>РАЗ НА ТИЖДЕНЬ</span><strong>Час зважитись</strong><p>Одна ранкова цифра. План, меню й ідеї їжі оновляться від неї.</p><button type="button" data-action="weigh-in">Внести вагу</button></section>' : '');
+  const card = '<section class="day-plan-card"><span>ЇЖА ЦЬОГО ДНЯ</span><div><b>' + (energy.target ? num(energy.target) + " ккал" : "Не пораховано") + '</b><small>' + esc(detail) + '</small></div><button data-action="plan">Мій план ↗</button></section>' + (weighInDue() ? '<section class="weigh-card"><span>РАЗ НА ТИЖДЕНЬ</span><strong>Час зважитись</strong><p>Зважся зранку. План і меню перерахуються.</p><button type="button" data-action="weigh-in">Внести вагу</button></section>' : '');
   const at = html.indexOf("energy-card-v2");
   const close = at >= 0 ? html.indexOf("</section>", at) : -1;
   const withCard = close >= 0 ? html.slice(0, close + 10) + card + html.slice(close + 10) : card + html;

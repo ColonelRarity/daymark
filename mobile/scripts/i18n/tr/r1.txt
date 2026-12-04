@@ -1,0 +1,610 @@
+1|Cottage cheese|Творог
+2|g|г
+3|Dairy and eggs|Молочное и яйца
+4|Plain yogurt|Натуральный йогурт
+5|Milk|Молоко
+6|ml|мл
+7|Hard cheese|Твёрдый сыр
+8|Cream cheese|Сливочный сыр
+9|Sour cream|Сметана
+10|Egg|Яйцо
+11|pcs|шт.
+12|Rolled oats|Овсяные хлопья
+13|Grains and pantry|Крупы и бакалея
+14|Wheat flour|Пшеничная мука
+15|Rice, dry|Рис, сухой
+16|Buckwheat, dry|Гречка, сухая
+17|Bulgur, dry|Булгур, сухой
+18|Couscous, dry|Кускус, сухой
+19|Pasta, dry|Макароны, сухие
+20|Wholegrain bread|Цельнозерновой хлеб
+21|Bread and bakery|Хлеб и выпечка
+22|Thin lavash|Тонкий лаваш
+23|Crispbread|Хлебцы
+24|Chicken fillet|Куриное филе
+25|Meat and fish|Мясо и рыба
+26|Turkey fillet|Филе индейки
+27|Beef|Говядина
+28|Lean pork|Нежирная свинина
+29|Minced chicken|Куриный фарш
+30|Salmon fillet|Филе лосося
+31|White fish fillet|Филе белой рыбы
+32|Tuna in its own juice|Тунец в собственном соку
+33|Peeled shrimp|Очищенные креветки
+34|Cooked beans|Готовая фасоль
+35|Canned goods and legumes|Консервы и бобовые
+36|Cooked chickpeas|Готовый нут
+37|Red lentils, dry|Красная чечевица, сухая
+38|Hummus|Хумус
+39|Tofu|Тофу
+40|Canned corn|Консервированная кукуруза
+41|Tomatoes|Помидоры
+42|Vegetables and greens|Овощи и зелень
+43|Cucumber|Огурец
+44|Lettuce and greens|Листья салата и зелень
+45|Cabbage|Капуста
+46|Broccoli|Брокколи
+47|Carrot|Морковь
+48|Onion|Лук
+49|Beetroot|Свёкла
+50|Potatoes|Картофель
+51|Zucchini|Кабачок
+52|Bell pepper|Сладкий перец
+53|Champignons|Шампиньоны
+54|Pumpkin|Тыква
+55|Avocado|Авокадо
+56|Frozen vegetable mix|Замороженная овощная смесь
+57|Banana|Банан
+58|Fruit and berries|Фрукты и ягоды
+59|Apple|Яблоко
+60|Pear|Груша
+61|Berries, fresh or frozen|Ягоды, свежие или замороженные
+62|Orange|Апельсин
+63|Lemon juice|Лимонный сок
+64|Peach|Персик
+65|Kiwi|Киви
+66|Walnuts|Грецкие орехи
+67|Extras|Добавки
+68|Peanut butter|Арахисовая паста
+69|Pumpkin seeds|Семена тыквы
+70|Chia seeds|Семена чиа
+71|Cocoa|Какао
+72|Dark chocolate|Тёмный шоколад
+73|Honey|Мёд
+74|Oil|Растительное масло
+75|Butter|Сливочное масло
+76|Tomato paste|Томатная паста
+77|Mustard|Горчица
+78|Kefir|Кефир
+79|Semolina|Манка
+80|Olives|Оливки
+81|Feta|Фета
+82|Mozzarella|Моцарелла
+83|Shredded coconut|Кокосовая стружка
+84|Berry jam|Ягодный джем
+85|Syrnyky with berries and yogurt|Сырники с ягодами и йогуртом
+86|Mix the cottage cheese, egg and flour|Смешай творог, яйцо и муку
+87|Shape small syrnyky|Сформируй небольшие сырники
+88|Cook in a lightly greased pan until fully done|Приготовь на слегка смазанной сковороде до полной готовности
+89|Add the yogurt and berries|Добавь йогурт и ягоды
+90|Cottage cheese bowl with banana and cocoa|Творожная миска с бананом и какао
+91|Mix the cottage cheese with the yogurt and cocoa|Смешай творог с йогуртом и какао
+92|Add the sliced banana|Добавь нарезанный банан
+93|Oatmeal with banana and nuts|Овсянка с бананом и орехами
+94|Cook the oats in milk following the pack instructions|Свари хлопья на молоке по инструкции на упаковке
+95|Add the banana and chopped nuts|Добавь банан и измельчённые орехи
+96|Overnight oats with berries|Ночная овсянка с ягодами
+97|Mix the oats and yogurt|Смешай хлопья и йогурт
+98|Add the chia and berries|Добавь чиа и ягоды
+99|Put in the fridge overnight: this time is not part of the prep|Поставь в холодильник на ночь: это время не входит в подготовку
+100|Lavash with chicken and cheese|Лаваш с курицей и сыром
+101|Cook the chicken fillet until fully done|Приготовь куриное филе до полной готовности
+102|Put the filling on the lavash|Положи начинку на лаваш
+103|Wrap and brown on both sides|Заверни и подрумянь с обеих сторон
+104|Toast with cheese and tomato|Тост с сыром и помидором
+105|Toast the bread|Подсуши хлеб
+106|Spread the cream cheese|Намажь сливочный сыр
+107|Add the tomato and greens|Добавь помидор и зелень
+108|Turkey and cucumber sandwich|Сэндвич с индейкой и огурцом
+109|Cook the turkey until fully done|Приготовь индейку до полной готовности
+110|Mix the yogurt with the mustard|Смешай йогурт с горчицей
+111|Assemble the sandwich with thin cucumber slices|Собери сэндвич с тонкими ломтиками огурца
+112|Yogurt with oats and peach|Йогурт с овсянкой и персиком
+113|Put the yogurt in a bowl|Выложи йогурт в миску
+114|Add the oats, sliced peach and seeds|Добавь хлопья, нарезанный персик и семена
+115|Omelette in lavash|Омлет в лаваше
+116|Beat the eggs well|Хорошо перемешай яйца
+117|Cook the omelette until fully done|Приготовь омлет до полной готовности
+118|Wrap in lavash with the cheese and tomato|Заверни в лаваш с сыром и помидором
+119|Buckwheat with cottage cheese and vegetables|Гречка с творогом и овощами
+120|Cook the buckwheat following the instructions|Свари гречку по инструкции
+121|Add the cottage cheese to the warm buckwheat|Добавь творог к тёплой крупе
+122|Serve with sliced vegetables|Подавай с нарезанными овощами
+123|Lazy varenyky with berries|Ленивые вареники с ягодами
+124|Mix the cottage cheese, egg and flour|Смешай творог, яйцо и муку
+125|Roll into a rope and slice|Сформируй жгутик и нарежь
+126|Boil in water until done|Отвари в воде до готовности
+127|Add the berries and yogurt|Добавь ягоды и йогурт
+128|Baked oatmeal with apple|Запечённая овсянка с яблоком
+129|Mix the oats, milk and egg|Перемешай хлопья, молоко и яйцо
+130|Add the grated apple|Добавь тёртое яблоко
+131|Transfer to a dish and bake until fully done|Переложи в форму и запеки до полной готовности
+132|Sprinkle with nuts|Посыпь орехами
+133|Crispbread with hummus and cucumber|Хлебцы с хумусом и огурцом
+134|Spread the hummus on the crispbread|Намажь хумус на хлебцы
+135|Add the cucumber and tomato|Добавь огурец и помидор
+136|Cottage cheese bake with banana|Творожная запеканка с бананом
+137|Mix the cottage cheese, mashed banana, egg and semolina|Смешай творог, размятый банан, яйцо и манку
+138|Put in a small dish|Выложи в небольшую форму
+139|Bake until fully done|Запеки до полной готовности
+140|Add the yogurt|Добавь йогурт
+141|Toast with avocado and cottage cheese|Тост с авокадо и творогом
+142|Mash the avocado with the lemon juice|Разомни авокадо с лимонным соком
+143|Add the cottage cheese and put on the toast|Добавь творог и выложи на тосты
+144|Couscous with yogurt and berries|Кускус с йогуртом и ягодами
+145|Cook the couscous following the instructions and cool|Приготовь кускус по инструкции и остуди
+146|Mix with the yogurt|Смешай с йогуртом
+147|Add the berries and honey|Добавь ягоды и мёд
+148|Lavash with cottage cheese and apple|Лаваш с творогом и яблоком
+149|Mix the cottage cheese with the grated apple and yogurt|Смешай творог с тёртым яблоком и йогуртом
+150|Wrap in the lavash|Заверни в лаваш
+151|Warm in a dry pan or bake|Прогрей на сухой сковороде или запеки
+152|Sandwich with a hidden boiled egg|Сэндвич со спрятанным варёным яйцом
+153|Hard-boil the egg|Отвари яйцо вкрутую
+154|Chop finely and mix with the yogurt|Мелко нарежь и смешай с йогуртом
+155|Assemble the sandwich with the cucumber and greens|Собери сэндвич с огурцом и зеленью
+156|Pumpkin oatmeal|Тыквенная овсянка
+157|Grate the pumpkin and stew with a little water|Натри тыкву и потуши с небольшим количеством воды
+158|Add the milk and oats|Добавь молоко и хлопья
+159|Cook until done and sprinkle with seeds|Доведи до готовности и посыпь семенами
+160|Bowl with yogurt, pear and cocoa|Миска с йогуртом, грушей и какао
+161|Mix the yogurt with the cocoa|Перемешай йогурт с какао
+162|Add the pear and oats|Добавь грушу и хлопья
+163|Chicken sandwich with yogurt sauce|Куриный сэндвич с йогуртовым соусом
+164|Cook the fillet until fully done|Приготовь филе до полной готовности
+165|Slice and mix with the yogurt|Нарежь и смешай с йогуртом
+166|Assemble the sandwich with the vegetables|Собери сэндвич с овощами
+167|Buckwheat bowl with mushrooms and cheese|Гречневая миска с грибами и сыром
+168|Cook the buckwheat|Свари гречку
+169|Stew the mushrooms and onion until done|Потуши грибы и лук до готовности
+170|Mix and add the cheese|Перемешай и добавь сыр
+171|Banana pancakes with yogurt|Банановые оладьи с йогуртом
+172|Grind the oats|Измельчи хлопья
+173|Mix with the banana and egg|Смешай с бананом и яйцом
+174|Cook small pancakes until fully done|Приготовь небольшие оладьи до полной готовности
+175|Cream cheese toast with berries|Тост со сливочным сыром и ягодами
+176|Spread the cheese and add the berries|Намажь сыр и добавь ягоды
+177|Add honey if you like|По желанию добавь мёд
+178|Homemade borscht with beans|Домашний борщ с фасолью
+179|Chop the vegetables|Нарежь овощи
+180|Stew the beetroot, carrot and onion with the tomato paste|Потуши свёклу, морковь и лук с томатной пастой
+181|Boil the potatoes and cabbage in water|Свари картофель и капусту в воде
+182|Add the stewed vegetables and cooked beans, cook until done|Добавь овощную зажарку и готовую фасоль, доведи до готовности
+183|Chicken patty, buckwheat and salad|Куриная котлета, гречка и салат
+184|Mix the mince with finely chopped onion and shape a patty|Смешай фарш с мелко нарезанным луком и сформируй котлету
+185|Cook the patty until fully done|Приготовь котлету до полной готовности
+186|Serve with vegetables|Подавай с овощами
+187|Cheese-filled patty with mashed potatoes|Котлета с сыром и картофельным пюре
+188|Hide the cheese inside the patty and cook it until fully done|Спрячь сыр внутри котлеты и приготовь её до полной готовности
+189|Boil the potatoes and mash with the milk|Отвари картофель и разомни с молоком
+190|Finely shred the cabbage for the salad|Тонко нарежь капусту для салата
+191|Turkey with bulgur and vegetables|Индейка с булгуром и овощами
+192|Cook the bulgur|Свари булгур
+193|Stew the turkey until fully done|Потуши индейку до полной готовности
+194|Add the chopped vegetables and cook the dish until done|Добавь нарезанные овощи и доведи блюдо до готовности
+195|Salmon with potatoes and greens|Лосось с картофелем и зеленью
+196|Slice the potatoes and start baking|Нарежь картофель и начни запекать
+197|Add the fish fillet and cook everything until fully done|Добавь филе рыбы и доведи всё до полной готовности
+198|Serve with greens and lemon|Подавай с зеленью и лимоном
+199|White fish with rice and broccoli|Белая рыба с рисом и брокколи
+200|Cook the rice|Свари рис
+201|Cook the fish and broccoli until done|Приготовь рыбу и брокколи до готовности
+202|Add the oil and lemon juice|Добавь масло и лимонный сок
+203|Pasta with chicken and tomatoes|Паста с курицей и томатами
+204|Boil the pasta|Отвари пасту
+205|Cook the chicken until fully done|Приготовь курицу до полной готовности
+206|Stew the tomatoes and onion|Потуши томаты и лук
+207|Mix everything together|Смешай всё вместе
+208|Pasta with tuna|Паста с тунцом
+209|Warm the tomatoes|Прогрей томаты
+210|Add the drained tuna and the pasta|Добавь тунец без жидкости и пасту
+211|Sprinkle with greens|Посыпь зеленью
+212|Chicken soup with rice|Куриный суп с рисом
+213|Boil the chicken until fully done|Свари курицу до полной готовности
+214|Add the rice and chopped vegetables|Добавь рис и нарезанные овощи
+215|Cook until the rice and vegetables are done|Вари до готовности крупы и овощей
+216|Add the greens|Добавь зелень
+217|Lentil soup with tomatoes|Чечевичный суп с томатами
+218|Stew the onion and carrot|Потуши лук и морковь
+219|Add the rinsed lentils, tomatoes and water|Добавь промытую чечевицу, томаты и воду
+220|Cook until soft|Вари до мягкости
+221|Blend if you like|По желанию измельчи
+222|Okroshka with chicken on kefir|Окрошка с курицей на кефире
+223|Boil the chicken and potatoes separately until fully done and cool|Отдельно отвари курицу и картофель до полной готовности и остуди
+224|Chop all the ingredients|Нарежь все продукты
+225|Add the kefir and greens|Добавь кефир и зелень
+226|Serve chilled|Подавай охлаждённой
+227|Beef with buckwheat|Говядина с гречкой
+228|Stew the beef with the vegetables until fully done and tender|Потуши говядину с овощами до полной готовности и мягкости
+229|Cook the buckwheat separately|Отдельно свари гречку
+230|Serve together|Подавай вместе
+231|Homemade bowl with chicken and rice|Домашний боул с курицей и рисом
+232|Assemble the bowl and add the yogurt|Собери миску и добавь йогурт
+233|Turkey meatballs and mash|Тефтели из индейки и пюре
+234|Mince the turkey and onion|Измельчи индейку и лук
+235|Shape the meatballs and cook until fully done|Сформируй тефтели и приготовь до полной готовности
+236|Boil the potatoes and mash with the milk|Отвари картофель и разомни с молоком
+237|Lavash with beef and vegetables|Лаваш с говядиной и овощами
+238|Slice the beef thinly and cook until fully done|Нарежь говядину тонко и приготовь до полной готовности
+239|Wrap everything in the lavash with the yogurt|Заверни всё в лаваш с йогуртом
+240|Brown if you like|По желанию подрумянь
+241|Potatoes with beans and vegetables|Картофель с фасолью и овощами
+242|Chop the potatoes and vegetables|Нарежь картофель и овощи
+243|Stew until done|Туши до готовности
+244|Add the cooked beans and warm through|Добавь готовую фасоль и прогрей
+245|Rice with shrimp and vegetables|Рис с креветками и овощами
+246|Cook the vegetables and shrimp until fully done|Приготовь овощи и креветки до полной готовности
+247|Mix with the rice|Смешай с рисом
+248|Add the lemon|Добавь лимон
+249|Buckwheat with mushrooms and beans|Гречка с грибами и фасолью
+250|Stew the mushrooms with the onion|Потуши грибы с луком
+251|Add the cooked beans and mix with the buckwheat|Добавь готовую фасоль и смешай с крупой
+252|Chicken salad with crispbread|Салат с курицей и хлебцами
+253|Chop and add the vegetables|Нарежь и добавь овощи
+254|Dress with the yogurt|Заправь йогуртом
+255|Serve with the crispbread|Подавай с хлебцами
+256|Pork with potatoes and cabbage salad|Свинина с картофелем и капустным салатом
+257|Cook the pork and potatoes until fully done|Приготовь свинину и картофель до полной готовности
+258|Finely shred the cabbage and carrot|Тонко нарежь капусту и морковь
+259|Add the oil and serve together|Добавь масло и подавай вместе
+260|Vegetable stew with chicken|Овощное рагу с курицей
+261|Add the chopped vegetables and a little water|Добавь нарезанные овощи и немного воды
+262|Stew until the vegetables are done|Туши до готовности овощей
+263|Bulgur with chickpeas and feta|Булгур с нутом и фетой
+264|Cook the bulgur|Приготовь булгур
+265|Add the cooked chickpeas and chopped tomatoes|Добавь готовый нут и нарезанные томаты
+266|Sprinkle with feta and add the oil|Посыпь фетой и добавь масло
+267|One-tray chicken with vegetables|Курица с овощами на одном противне
+268|Chop the fillet and vegetables|Нарежь филе и овощи
+269|Mix with the oil and seasoning|Смешай с маслом и приправами
+270|Spread on a tray and bake until fully done|Разложи на противне и запеки до полной готовности
+271|Turkey with mushrooms in yogurt sauce|Индейка с грибами в йогуртовом соусе
+272|Add the mushrooms and onion|Добавь грибы и лук
+273|At the end add the yogurt and warm gently|В конце добавь йогурт и мягко прогрей
+274|Baked fish with zucchini|Запечённая рыба с кабачком
+275|Put the fish and vegetables in a dish|Выложи рыбу и овощи в форму
+276|Salmon with broccoli|Лосось с брокколи
+277|Spread the fish and broccoli on a tray|Разложи рыбу и брокколи на противне
+278|Add the oil and seasoning|Добавь масло и приправы
+279|Bake until fully done and add the lemon|Запеки до полной готовности и добавь лимон
+280|Tuna and bean salad|Салат с тунцом и фасолью
+281|Drain the tuna and beans|Слей жидкость с тунца и фасоли
+282|Mix and add the oil|Перемешай и добавь масло
+283|Warm bowl with chickpeas and pumpkin|Тёплая миска с нутом и тыквой
+284|Chop and bake the pumpkin|Нарежь и запеки тыкву
+285|Add the cooked chickpeas and warm through|Добавь готовый нут и прогрей
+286|Put on the greens and add the lemon|Выложи на зелень и добавь лимон
+287|Buckwheat with chicken and carrot|Гречка с курицей и морковью
+288|Stew the vegetables and mix everything together|Потуши овощи и смешай всё вместе
+289|Lavash with cheese and greens|Лаваш с сыром и зеленью
+290|Mix the cheeses, greens and yogurt|Перемешай сыры, зелень и йогурт
+291|Wrap the filling in the lavash|Заверни начинку в лаваш
+292|Warm in a pan or bake|Прогрей на сковороде или запеки
+293|Homemade sushi bowl with baked salmon|Домашний суши-боул с запечённым лососем
+294|Cook the rice and cook the fish until fully done|Свари рис и приготовь рыбу до полной готовности
+295|Slice the cucumber and avocado|Нарежь огурец и авокадо
+296|Assemble the bowl and add the lemon juice|Собери миску и добавь лимонный сок
+297|Vegetable omelette with cheese|Овощной омлет с сыром
+298|Stew the vegetables|Потуши овощи
+299|Beat the eggs well and pour over the vegetables|Хорошо перемешай яйца и вылей к овощам
+300|Cook until fully done|Готовь до полной готовности
+301|Add the cheese|Добавь сыр
+302|Baked potato with cottage cheese|Печёный картофель с творогом
+303|Bake the potato until done|Запеки картофель до готовности
+304|Mix the cottage cheese, yogurt and greens|Смешай творог, йогурт и зелень
+305|Cut the potato open and add the filling|Разрежь картофель и добавь начинку
+306|Tofu with rice and vegetables|Тофу с рисом и овощами
+307|Brown the tofu|Подрумянь тофу
+308|Add the vegetables and cook until done|Добавь овощи и доведи до готовности
+309|Stewed cabbage with turkey|Тушёная капуста с индейкой
+310|Add the shredded vegetables and tomato paste|Добавь нашинкованные овощи и томатную пасту
+311|Stew until soft|Туши до мягкости
+312|Chicken patties with vegetable salad|Куриные котлеты с овощным салатом
+313|Mix the mince with the onion|Смешай фарш с луком
+314|Shape the patties and cook until fully done|Сформируй котлеты и приготовь до полной готовности
+315|Add a salad of fresh vegetables|Добавь салат из свежих овощей
+316|Pumpkin cream soup with chickpeas|Крем-суп из тыквы с нутом
+317|Stew the onion with the carrot|Потуши лук с морковью
+318|Add the pumpkin and water and cook|Добавь тыкву и воду и свари
+319|Blend into a cream soup|Измельчи в крем-суп
+320|Add the cooked chickpeas|Добавь готовый нут
+321|Beef with pepper and couscous|Говядина с перцем и кускусом
+322|Cook the thinly sliced beef until fully done|Приготовь тонко нарезанную говядину до полной готовности
+323|Add the pepper and onion|Добавь перец и лук
+324|Cook the couscous separately|Отдельно приготовь кускус
+325|Salad with mozzarella and bread|Салат с моцареллой и хлебом
+326|Slice the tomatoes and mozzarella|Нарежь томаты и моцареллу
+327|Add the greens and oil|Добавь зелень и масло
+328|Serve with toasted bread|Подавай с подсушенным хлебом
+329|Beans with tomatoes and feta|Фасоль с томатами и фетой
+330|Stew the onion and tomatoes|Потуши лук и томаты
+331|Add the cooked beans|Добавь готовую фасоль
+332|Warm through and sprinkle with feta|Прогрей и посыпь фетой
+333|Pasta with mushrooms and yogurt|Паста с грибами и йогуртом
+334|Cook the pasta|Свари пасту
+335|Stew the mushrooms until done|Потуши грибы до готовности
+336|Add the pasta and yogurt|Добавь пасту и йогурт
+337|Warm through and sprinkle with cheese|Прогрей и посыпь сыром
+338|Warm salad with chicken and pumpkin|Тёплый салат с курицей и тыквой
+339|Bake the pumpkin and cook the chicken until fully done|Запеки тыкву и приготовь курицу до полной готовности
+340|Put on the greens|Выложи на зелень
+341|Add the yogurt as a sauce|Добавь йогурт как соус
+342|Chicken salad with yogurt dressing|Куриный салат с йогуртовой заправкой
+343|Mix the yogurt with the mustard and combine the salad|Смешай йогурт с горчицей и соедини салат
+344|Chickpeas with broccoli and lemon|Нут с брокколи и лимоном
+345|Cook the broccoli to the softness you like|Приготовь брокколи до желаемой мягкости
+346|Warm the cooked chickpeas|Прогрей готовый нут
+347|Mix with the lemon, oil and seeds|Смешай с лимоном, маслом и семенами
+348|Yogurt with berries and seeds|Йогурт с ягодами и семенами
+349|Mix the yogurt with the berries|Перемешай йогурт с ягодами
+350|Sprinkle with seeds|Посыпь семенами
+351|Banana with peanut butter|Банан с арахисовой пастой
+352|Slice the banana|Нарежь банан
+353|Add the peanut butter|Добавь арахисовую пасту
+354|Apple, cheese and crispbread|Яблоко, сыр и хлебцы
+355|Slice the apple and cheese|Нарежь яблоко и сыр
+356|Vegetable sticks with hummus|Овощные палочки с хумусом
+357|Cut the vegetables into handy sticks|Нарежь овощи удобными палочками
+358|Serve with the hummus|Подавай с хумусом
+359|Cottage cheese cream with cocoa|Творожный крем с какао
+360|Blend the cottage cheese with the yogurt|Разотри творог с йогуртом
+361|Add the cocoa and honey|Добавь какао и мёд
+362|Mini lavash with turkey|Мини-лаваш с индейкой
+363|Wrap with the cucumber and yogurt in a small lavash|Заверни с огурцом и йогуртом в небольшой лаваш
+364|Pear with yogurt and nuts|Груша с йогуртом и орехами
+365|Slice the pear|Нарежь грушу
+366|Add the yogurt and nuts|Добавь йогурт и орехи
+367|Crispbread with tuna and cucumber|Хлебцы с тунцом и огурцом
+368|Mix the drained tuna with the yogurt|Смешай тунец без жидкости с йогуртом
+369|Put on the crispbread and add the cucumber|Выложи на хлебцы и добавь огурец
+370|Kefir and banana|Кефир и банан
+371|Slice the banana or serve it whole|Нарежь банан или подай целым
+372|Add a glass of kefir|Добавь стакан кефира
+373|Sandwich with hummus and carrot|Сэндвич с хумусом и морковью
+374|Grate the carrot|Натри морковь
+375|Spread the bread with hummus|Намажь хлеб хумусом
+376|Add the carrot and greens|Добавь морковь и зелень
+377|Cottage cheese with peach|Творог с персиком
+378|Mix the cottage cheese with the yogurt|Смешай творог с йогуртом
+379|Add the peach pieces|Добавь кусочки персика
+380|Orange and nuts|Апельсин и орехи
+381|Peel and segment the orange|Очисти и раздели апельсин
+382|Serve with the nuts|Подавай с орехами
+383|Tomatoes with mozzarella|Помидоры с моцареллой
+384|Slice the tomatoes and cheese|Нарежь томаты и сыр
+385|Oat cup with yogurt|Овсяный стаканчик с йогуртом
+386|Mix the yogurt with the oats|Смешай йогурт с хлопьями
+387|Add the berries|Добавь ягоды
+388|Let it rest in the fridge if you like|По желанию дай настояться в холодильнике
+389|Toast with chicken and cream cheese|Тост с курицей и сливочным сыром
+390|Spread the toast with the cheese|Намажь тост сыром
+391|Add the fillet and cucumber|Добавь филе и огурец
+392|Yogurt with kiwi and chia|Йогурт с киви и чиа
+393|Slice the kiwi|Нарежь киви
+394|Mix with the yogurt and chia|Смешай с йогуртом и чиа
+395|Chocolate cottage cheese mousse|Шоколадный творожный мусс
+396|Blend the cottage cheese with the yogurt until creamy|Измельчи творог с йогуртом до кремовой текстуры
+397|Chill if you like|По желанию охлади
+398|Baked apple with cottage cheese|Запечённое яблоко с творогом
+399|Core the apple|Удали сердцевину яблока
+400|Fill with the cottage cheese, nuts and honey|Наполни творогом, орехами и мёдом
+401|Bake until soft|Запеки до мягкости
+402|Banana yogurt dessert|Банановый йогуртовый десерт
+403|Mash the banana|Разомни банан
+404|Dust with cocoa|Посыпь какао
+405|Chia pudding with berries|Чиа-пудинг с ягодами
+406|Mix the chia with the milk and yogurt|Перемешай чиа с молоком и йогуртом
+407|Put in the fridge until thick: the waiting is not part of the prep|Поставь в холодильник до загустения: ожидание не входит в подготовку
+408|Lavash with cherries and cottage cheese|Лаваш с вишнями и творогом
+409|Put on the lavash and add the berries|Выложи на лаваш и добавь ягоды
+410|Wrap and bake until the filling is warm|Заверни и запеки до прогрева начинки
+411|Pear with chocolate and yogurt|Груша с шоколадом и йогуртом
+412|Sprinkle with chopped chocolate|Посыпь измельчённым шоколадом
+413|Cocoa syrnyky|Сырники с какао
+414|Mix the cottage cheese, egg, flour and cocoa|Смешай творог, яйцо, муку и какао
+415|Shape the syrnyky|Сформируй сырники
+416|Cook until fully done|Приготовь до полной готовности
+417|Serve with the yogurt|Подавай с йогуртом
+418|Berry dessert in a glass|Ягодный десерт в стакане
+419|Layer the yogurt, berries and oats|Выложи слоями йогурт, ягоды и хлопья
+420|Add the honey|Добавь мёд
+421|Mini cottage cheese bake with cocoa|Мини-запеканка из творога с какао
+422|Mix all the ingredients|Смешай все ингредиенты
+423|Transfer to a dish|Переложи в форму
+424|Baked banana with chocolate|Запечённый банан с шоколадом
+425|Make a cut in the peeled banana|Надрежь очищенный банан
+426|Add the chocolate pieces and bake until soft|Добавь кусочки шоколада и запеки до размягчения
+427|Yogurt dessert with peach|Йогуртовый десерт с персиком
+428|Slice the peach|Нарежь персик
+429|Mix with the yogurt and chia|Смешай с йогуртом и чиа
+430|Cottage cheese cream with jam|Творожный крем с джемом
+431|Blend the cottage cheese with the yogurt|Измельчи творог с йогуртом
+432|Add the jam on top|Добавь джем сверху
+433|Oat cookies with banana|Овсяное печенье с бананом
+434|Add the oats, nuts and cocoa|Добавь хлопья, орехи и какао
+435|Shape the cookies and bake until done|Сформируй печенье и запеки до готовности
+436|Pumpkin cottage cheese cream|Тыквенный творожный крем
+437|Cook the pumpkin until soft and cool|Приготовь тыкву до мягкости и остуди
+438|Blend with the cottage cheese, yogurt and honey|Измельчи с творогом, йогуртом и мёдом
+439|Apple crumble in a ramekin|Яблочный крамбл в формочке
+440|Slice the apple into the dish|Нарежь яблоко в форму
+441|Mix the oats, butter and honey|Смешай хлопья, масло и мёд
+442|Put the crumble on the apple and bake|Выложи крошку на яблоко и запеки
+443|Cottage cheese bowl with berries and coconut|Творожная миска с ягодами и кокосом
+444|Add the berries and shredded coconut|Добавь ягоды и кокосовую стружку
+446|Omelette with tomatoes and greens|Омлет с помидорами и зеленью
+447|Whisk the eggs with the milk|Взбей яйца с молоком
+448|Add the tomatoes and greens|Добавь помидоры и зелень
+449|Cook under a lid until fully done|Готовь под крышкой до полной готовности
+450|Omelette with mushrooms and cheese|Омлет с грибами и сыром
+451|Fry the mushrooms in the measured oil|Обжарь грибы на отмеренном масле
+452|Add the whisked eggs and cheese|Добавь взбитые яйца и сыр
+453|Fried eggs with toast and cucumber|Яичница с тостом и огурцом
+454|Fry the eggs in the measured oil to the doneness you like|Обжарь яйца на отмеренном масле до желаемой готовности
+455|Brown the bread|Подрумянь хлеб
+456|Serve with the cucumber|Подавай с огурцом
+457|Egg and cheese sandwich|Сэндвич с яйцом и сыром
+458|Hard-boil the egg|Свари яйцо вкрутую
+459|Put the egg, cheese, tomato and greens on the bread|Выложи на хлеб яйцо, сыр, томат и зелень
+460|Close the sandwich|Сложи сэндвич
+461|Classic syrnyky with sour cream|Классические сырники со сметаной
+462|Cook in the measured oil until fully done|Приготовь на отмеренном масле до полной готовности
+463|Serve with the sour cream|Подай со сметаной
+464|Oat porridge with pumpkin|Овсяная каша с тыквой
+465|Dice the pumpkin finely and boil until soft|Нарежь тыкву мелкими кубиками и отвари до мягкости
+466|Add the milk and oats|Добавь молоко и хлопья
+467|Cook until done and add the honey|Вари до готовности и добавь мёд
+468|Buckwheat porridge with milk and apple|Гречневая каша с молоком и яблоком
+469|Boil the buckwheat until done|Отвари гречку до готовности
+470|Add the warm milk|Добавь тёплое молоко
+471|Serve with the sliced apple|Подавай с нарезанным яблоком
+472|Toast with avocado and egg|Тост с авокадо и яйцом
+473|Cook the egg to the doneness you like|Приготовь яйцо до желаемой готовности
+474|Spread the toast and add the egg|Намажь тост и добавь яйцо
+475|Hot sandwich with cheese and tomato|Горячий бутерброд с сыром и томатом
+476|Put the tomato and cheese on the bread|Выложи томат и сыр на хлеб
+477|Bake or warm under a lid until the cheese melts|Запекай или прогрей под крышкой, пока сыр не расплавится
+478|Borscht with beef|Борщ с говядиной
+479|Boil the beef until fully done|Отвари говядину до полной готовности
+480|Add the potatoes and cabbage|Добавь картофель и капусту
+481|Stew the beetroot, carrot and onion with the paste and measured oil|Потуши свёклу, морковь и лук с пастой и отмеренным маслом
+482|Combine and cook until soft, serve with sour cream|Соедини и довари до мягкости, подай со сметаной
+483|Borscht with chicken|Борщ с курицей
+484|Boil the chicken until fully done|Отвари курицу до полной готовности
+485|Add the potatoes and cabbage|Добавь картофель и капусту
+486|Stew the beetroot, carrot and onion with the paste and oil|Потуши свёклу, морковь и лук с пастой и маслом
+487|Transfer to the pot and finish cooking the vegetables|Переложи в кастрюлю и довари овощи
+488|Meatless borscht with beans|Постный борщ с фасолью
+489|Boil the potatoes and cabbage|Отвари картофель и капусту
+490|Add the cooked beans and vegetables to the soup|Добавь готовую фасоль и овощи в суп
+491|Warm together for a few minutes|Прогрей вместе несколько минут
+492|Green soup with egg|Зелёный суп с яйцом
+493|Boil the potatoes, onion and carrot|Отвари картофель, лук и морковь
+494|Add a generous portion of greens and bring to the boil|Добавь щедрую порцию зелени и доведи до кипения
+495|Boil the egg separately and add to the bowl with sour cream|Свари яйцо отдельно и добавь в тарелку со сметаной
+496|Chicken soup with vermicelli|Куриный суп с вермишелью
+497|Add the potatoes, carrot and onion|Добавь картофель, морковь и лук
+498|Add the dry vermicelli and cook until done|Всыпь сухую вермишель и вари до готовности
+499|Mushroom cream soup|Грибной крем-суп
+500|Stew the mushrooms and onion in the measured butter|Потуши грибы и лук на отмеренном масле
+501|Boil the potatoes until soft|Отвари картофель до мягкости
+502|Blend everything with the milk and some of the broth|Взбей всё с молоком и частью отвара
+503|Heat until hot|Прогрей до горячего состояния
+504|Vegetable soup with rice|Овощной суп с рисом
+505|Add the rinsed dry rice and potatoes to boiling water|Добавь промытый сухой рис и картофель в кипяток
+506|Add the carrot, onion and broccoli|Добавь морковь, лук и брокколи
+507|Cook until done and dress with the measured oil and greens|Вари до готовности и заправь отмеренным маслом и зеленью
+508|Okroshka with egg on kefir|Окрошка с яйцом на кефире
+509|Boil the egg and potatoes and cool|Свари яйцо и картофель и остуди
+510|Chop together with the cucumber and greens|Нарежь вместе с огурцом и зеленью
+511|Pour over the chilled kefir, add the lemon juice|Залей охлаждённым кефиром, добавь лимонный сок
+512|Pumpkin cream soup with seeds|Тыквенный крем-суп с семенами
+513|Bake or stew the pumpkin, carrot and onion with the oil|Запеки или потуши тыкву, морковь и лук с маслом
+514|Blend with the milk and water to the thickness you like|Взбей с молоком и водой до желаемой густоты
+515|Warm through and sprinkle with seeds|Прогрей и посыпь семенами
+516|Tomato, cucumber and onion salad|Салат из помидоров, огурцов и лука
+517|Add the greens and measured oil|Добавь зелень и отмеренное масло
+518|Mix before serving|Перемешай перед подачей
+519|Greek salad with feta|Греческий салат с фетой
+520|Cut the vegetables into large pieces|Нарежь овощи крупными кусочками
+521|Add the feta and olives|Добавь фету и оливки
+522|Dress with the measured oil|Заправь отмеренным маслом
+523|Cabbage salad with carrot|Капустный салат с морковью
+524|Finely shred the cabbage and grate the carrot|Тонко нашинкуй капусту и натри морковь
+525|Lightly crush the cabbage|Слегка помни капусту
+526|Add the lemon juice and oil|Добавь лимонный сок и масло
+527|Beetroot salad with feta|Свекольный салат с фетой
+528|Boil or bake the beetroot ahead and cool|Заранее отвари или запеки свёклу и остуди
+529|Slice and add the feta, nuts and greens|Нарежь и добавь фету, орехи и зелень
+530|Dress with the oil|Заправь маслом
+531|Chicken and avocado salad|Салат с курицей и авокадо
+532|Chop together with the vegetables and avocado|Нарежь вместе с овощами и авокадо
+533|Tuna and egg salad|Салат с тунцом и яйцом
+534|Drain the tuna and chop the vegetables|Слей жидкость с тунца и нарежь овощи
+535|Mix everything with the yogurt dressing|Смешай всё с йогуртовой заправкой
+536|Warm salad with beef and pepper|Тёплый салат с говядиной и перцем
+537|Cook the beef until fully done|Приготовь говядину до полной готовности
+538|Stew the pepper and onion in the measured oil|Потуши перец и лук на отмеренном масле
+539|Put on the greens with the tomatoes|Выложи на зелень с помидорами
+540|Caprese with tomatoes and mozzarella|Капрезе с помидорами и моцареллой
+541|Layer with the greens|Выложи слоями с зеленью
+542|Drizzle with the measured oil|Сбрызни отмеренным маслом
+543|Chickpea and cucumber salad|Салат с нутом и огурцом
+544|Rinse the cooked chickpeas and let the water drain|Промой готовый нут и дай стечь воде
+545|Chop the vegetables and greens|Нарежь овощи и зелень
+546|Mix with the lemon juice and oil|Смешай с лимонным соком и маслом
+547|Pasta with tomato sauce|Макароны с томатным соусом
+548|Boil the dry pasta until done|Отвари сухие макароны до готовности
+549|Stew the onion and tomatoes with the paste in the measured oil|Потуши лук и томаты с пастой на отмеренном масле
+550|Mix and sprinkle with cheese|Смешай и посыпь сыром
+551|Pasta with cheese|Макароны с сыром
+552|Boil the pasta until done|Отвари макароны до готовности
+553|Warm the milk with the butter and cheese into a sauce|Прогрей молоко с маслом и сыром до соуса
+554|Mix with the pasta|Смешай с макаронами
+555|Chicken with rice and vegetables|Курица с рисом и овощами
+556|Boil the rice until done|Отвари рис до готовности
+557|Stew the vegetables with the measured oil and mix|Потуши овощи с отмеренным маслом и смешай
+558|Stewed beef with buckwheat|Тушёная говядина с гречкой
+559|Stew the beef with the onion and carrot until fully done|Туши говядину с луком и морковью до полной готовности
+560|Boil the dry buckwheat separately|Отвари сухую гречку отдельно
+561|Fish with baked potatoes|Рыба с печёным картофелем
+562|Slice the potatoes and coat with part of the oil|Нарежь картофель и смажь частью масла
+563|Bake until soft|Запекай до мягкости
+564|Add the fish and cook until fully done|Добавь рыбу и готовь до полной готовности
+565|Serve with lemon and greens|Подавай с лимоном и зеленью
+566|Turkey meatballs and pasta|Тефтели из индейки и макароны
+567|Mince the turkey with the onion and shape meatballs|Измельчи индейку с луком и сформируй тефтели
+568|Stew in tomato sauce until fully done|Туши в томатном соусе до полной готовности
+569|Boil the pasta and serve together|Отвари макароны и подай вместе
+570|Pork chop with mash|Свиная отбивная с пюре
+571|Boil the potatoes and mash with the milk and butter|Отвари картофель и разомни с молоком и маслом
+572|Cook the pork in the measured oil until fully done|Приготовь свинину на отмеренном масле до полной готовности
+573|Rice with beans in tomatoes|Рис с фасолью в томатах
+574|Boil the dry rice|Отвари сухой рис
+575|Stew the onion and tomatoes with the oil|Потуши лук и томаты с маслом
+576|Add the cooked beans and warm through|Добавь готовую фасоль и прогрей
+577|Serve with the rice|Подавай с рисом
+578|Pasta with chicken and mushrooms|Паста с курицей и грибами
+579|Cook the chicken and mushrooms in the measured oil until fully done|Приготовь курицу и грибы на отмеренном масле до полной готовности
+580|Take off the heat and add the yogurt, then mix with the pasta|Сними с огня и добавь йогурт, затем смешай с пастой
+581|Banana and berry smoothie|Смузи с бананом и ягодами
+582|Put all the ingredients in a blender|Положи все продукты в блендер
+583|Blend until smooth|Взбей до однородности
+584|Serve right away|Подавай сразу
+585|Green smoothie with kiwi|Зелёный смузи с киви
+586|Rinse the greens and peel the fruit|Промой зелень и очисти фрукты
+587|Blend with the water and lemon juice until smooth|Взбей с водой и лимонным соком до однородности
+588|Protein shake with cottage cheese and cocoa|Белковый коктейль с творогом и какао
+589|Blend the banana, milk, cottage cheese and cocoa until smooth|Взбей банан, молоко, творог и какао до гладкой текстуры
+590|Serve chilled|Подавай охлаждённым
+591|Berry shake on kefir|Ягодный коктейль на кефире
+592|Blend the kefir with the berries|Взбей кефир с ягодами
+593|Add the measured honey if you like|По желанию добавь отмеренный мёд
+594|Peach smoothie with yogurt|Персиковый смузи с йогуртом
+595|Blend with the yogurt and milk|Взбей с йогуртом и молоком
+596|Carrot and orange smoothie|Морковно-апельсиновый смузи
+597|Peel the orange and chop the carrot and apple|Очисти апельсин и нарежь морковь с яблоком
+598|Blend with water to the thickness you like|Взбей с водой до желаемой густоты
+599|Iced coffee with milk|Холодный кофе с молоком
+600|Brew and cool strong coffee|Приготовь и остуди крепкий кофе
+601|Mix with the cold milk and ice|Смешай с холодным молоком и льдом
+602|Homemade cocoa with milk|Домашнее какао на молоке
+603|Stir the cocoa into a little warm milk|Размешай какао в небольшом количестве тёплого молока
+604|Add the rest of the milk and warm through|Добавь остальное молоко и прогрей
+605|Add the honey to the warm drink|Добавь мёд в тёплый напиток
+606|Lemon water with herbs|Лимонная вода с зеленью
+607|Slice the lemon|Нарежь лимон
+608|Add to the water with a few leaves of mint or other herbs|Добавь в воду с несколькими листочками мяты или другой зелени
+609|Water|Вода
+610|Drinks|Напитки
+611|Brewed black coffee|Готовый чёрный кофе

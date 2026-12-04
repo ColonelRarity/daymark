@@ -1,0 +1,597 @@
+7734|I sit most of the day, no workouts|Сижу большую часть дня, тренировок нет
+7735|I sit, but often walk|Сижу, но часто гуляю или хожу пешком
+7736|I sit, with light movement or 1 workout a week|Сижу, есть лёгкое движение или 1 тренировка в неделю
+7737|Mostly sitting, I train 2 times a week|В основном сижу, тренируюсь 2 раза в неделю
+7738|Mostly sitting, I train 3 times a week|В основном сижу, тренируюсь 3 раза в неделю
+7739|I walk or stand a lot during the day|Много хожу или стою в течение дня
+7740|I move a lot and train 4–5 times a week|Много двигаюсь и тренируюсь 4–5 раз в неделю
+7741|Physical work or very active days|Физическая работа или очень подвижные дни
+7742|This model needs an age of 19–78, a weight of 30–300 kg, a height of 120–230 cm, the formula parameter and activity. The diary can be kept without the calculation.|Для этой модели нужны возраст 19–78 лет, вес 30–300 кг, рост 120–230 см, параметр формулы и активность. Дневник можно вести без расчёта.
+7743|For pregnancy, breastfeeding or an individual medical diet we do not apply the automatic starting plan. You can enter guides agreed with a specialist.|При беременности, грудном вскармливании или индивидуальном лечебном питании автоматический стартовый план не применяем. Можно внести ориентиры, согласованные со специалистом.
+7744|For the entered height and weight we do not suggest an automatic calorie reduction. You can choose maintenance and discuss your goal individually.|Для введённых роста и веса не предлагаем автоматическое снижение калорий. Можно выбрать поддержание и индивидуально обсудить свою цель.
+7745|The result comes out below 1500 kcal. This general calculator does not form such a starting plan; it is a limit of the product, not a universal personal requirement. Keep your own guides or check them with a specialist.|Результат получается ниже 1500 ккал. В этом общем калькуляторе такой стартовый план не формируем; это ограничение продукта, а не универсальная личная норма. Оставь свои ориентиры или уточни их у специалиста.
+7746|MY PLAN / STARTING ESTIMATE|МОЙ ПЛАН / СТАРТОВАЯ ОЦЕНКА
+7747|For you.|Под тебя.
+7748|With the numbers explained.|С объяснением цифр.
+7749|A guide for an adult, not a measurement of metabolism. The result can be changed; the goal date does not force a faster pace.|Ориентир для взрослого человека, не измерение обмена веществ. Результат можно изменить; дата цели не заставляет ускорять темп.
+7750|Mifflin–St Jeor formula parameter|Параметр формулы Mifflin–St Jeor
+7751|Choose|Выбрать
+7752|Female formula|Женская формула
+7753|Male formula|Мужская формула
+7754|The original study has different coefficients for two groups. If the model does not fit, you can keep manual guides.|В исходном исследовании разные коэффициенты для двух групп. Если модель не подходит, можно оставить ручные ориентиры.
+7755|Usual activity per week|Обычная активность за неделю
+7756|Choose an honest usual rhythm|Выбрать честный обычный ритм
+7757|Includes usual workouts. Calories of logged sessions are not added a second time.|Включает обычные тренировки. Калории записанных сессий не добавляются второй раз.
+7758|Direction|Направление
+7759|Weight maintenance|Поддержание веса
+7760|Gradual loss · start −10%|Постепенное снижение · старт −10%
+7761|Gradual gain · start +5%|Постепенный набор · старт +5%
+7762|Starting macro balance|Стартовый баланс БЖУ
+7763|P 20% · F 30% · C 50%|Б 20% · Ж 30% · У 50%
+7764|P 25% · F 30% · C 45%|Б 25% · Ж 30% · У 45%
+7765|General options within the adult AMDR, not an individual athletic or medical protein requirement.|Общие варианты в пределах взрослых AMDR, не индивидуальная спортивная или лечебная норма белка.
+7766|Pregnancy, breastfeeding or an individual medical plan|Беременность, грудное вскармливание или индивидуальный лечебный план
+7767|Apply the starting guides|Применить стартовые ориентиры
+7768|Method and limits of accuracy|Метод и пределы точности
+7769|: 10 × kg + 6.25 × cm − 5 × age + 5 (male) or −161 (female). Then we multiply by the chosen PAL 1.4 / 1.6 / 1.8 / 2.0. These are general activity categories, not a measurement of your day.|: 10 × кг + 6,25 × см − 5 × возраст + 5 (мужская) или −161 (женская). Затем умножаем на выбранный PAL 1,4 / 1,6 / 1,8 / 2,0. Это общие категории активности, а не измерение твоего дня.
+7770|describes a typical PAL of 1.4–2.5. The NIDDK dynamic model is not reproduced here; we use a simpler starting estimate. −10% and +5% are cautious settings of this product, not an exact forecast of weight change.|описывает типичный PAL 1,4–2,5. Здесь не воспроизводится динамическая модель NIDDK; используем более простую стартовую оценку. −10% и +5% — осторожные настройки этого продукта, не точный прогноз изменения веса.
+7771|AMDR for adults|AMDR для взрослых
+7772|: P 10–35%, F 20–35%, C 45–65%. Individual needs may differ.|: Б 10–35%, Ж 20–35%, У 45–65%. Индивидуальные потребности могут отличаться.
+7773|Start by observing for 2–4 weeks: well-being, completeness of entries, average weight. There is no guaranteed margin or automatically “most exact” number. A personal metabolism assessment needs proper measurements.|Начни с наблюдений в течение 2–4 недель: самочувствие, полнота записей, средние значения веса. Нет гарантированной погрешности или автоматически «самой точной» цифры. Для личной оценки метаболизма нужны соответствующие измерения.
+7774|STARTING GUIDE FOR THE DAY|СТАРТОВЫЙ ОРИЕНТИР НА ДЕНЬ
+7775|Metabolism at rest ≈|Обмен в покое ≈
+7776|· maintenance ≈|· поддержание ≈
+7777|kcal.|ккал.
+7778|10% is taken off maintenance.|От поддержания отнято 10%.
+7779|5% is added to maintenance.|К поддержанию добавлено 5%.
+7780|No change from maintenance.|Без изменения от поддержания.
+7781|Rounded to 10 kcal; grams to whole numbers. One day and a number on the scale do not test the model’s accuracy.|Округлено до 10 ккал; граммы — до целых. Один день и цифра на весах не проверяют точность модели.
+7782|The starting guides are applied. You can change them at your own pace.|Стартовые ориентиры применены. Их можно менять в своём темпе.
+7783|Invalid own database|Некорректная своя база
+7784|Invalid product|Некорректный продукт
+7785|Invalid portion|Некорректная порция
+7786|Invalid supports|Некорректные опоры
+7787|Invalid schedule|Некорректное расписание
+7788|Invalid step|Некорректный шаг
+7789|Invalid marks|Некорректные отметки
+7790|Everyone has|У каждого —
+7791|their own direction.|своё направление.
+7792|Which thought is most like yours? Then we will pick supports for this goal.|Какая мысль больше всего похожа на твою? Потом подберём опоры под эту цель.
+7793|More directions: movement, sleep, study, work and my life|Ещё направления: движение, сон, учёба, работа и моя жизнь
+7794|How should we address you?|Как к тебе обращаться?
+7795|Your name|Твоё имя
+7796|Your goal.|Твоя цель.
+7797|Your horizon.|Твой горизонт.
+7798|My name for the goal|Моё название цели
+7799|Start|Начало
+7800|My date|Моя дата
+7801|mo.|мес.
+7802|My minimum on a hard day|Мой минимум в трудный день
+7803|This is a small manageable action, not required perfection.|Это маленькое посильное действие, а не обязательная идеальность.
+7804|What you|То, на что
+7805|will lean on.|ты будешь опираться.
+7806|We suggest a set for “|Предлагаем набор для «
+7807|”. Keep your supports and feel free to remove the rest.|». Оставь свои опоры, остальное смело убирай.
+7808|· for your goal|· под твою цель
+7809|My step|Мой шаг
+7810|My body data · optional|Мои параметры · по желанию
+7811|My weight goal · optional|Моя цель веса · по желанию
+7812|My own kcal guide, if I already have one|Свой ориентир ккал, если уже есть
+7813|After creating, show a personal calorie and macro calculation|После создания показать персональный расчёт калорий и БЖУ
+7814|The calculation will ask for the data separately. Supports, schedule and guides can be changed later.|Расчёт отдельно уточнит параметры. Опоры, расписание и ориентиры можно менять потом.
+7815|Back|Назад
+7816|Create my path ↗|Создать мой путь ↗
+7817|Next ↗|Дальше ↗
+7818|MY START /|МОЙ СТАРТ /
+7819|OF 3|ИЗ 3
+8851|TO START THE DAY|НА НАЧАЛО ДНЯ
+8852|Tune in to the day|Настроиться на день
+8853|Calmly gather attention, choose your pace and start without hurry.|Спокойно собрать внимание, выбрать свой темп и начать без спешки.
+8854|I can live this day at my own pace.|Я могу прожить этот день в своём темпе.
+8855|LISTEN|СЛУШАЙ
+8856|Get comfortable|Устройся удобно
+8857|Sit or stand the way that is comfortable for you. Feel the support under you. Take a calm breath in and a slow breath out.|Сядь или встань так, как тебе комфортно. Почувствуй опору под собой. Сделай спокойный вдох и медленный выдох.
+8858|REPEAT AFTER MY VOICE|ПОВТОРИ ЗА МОИМ ГОЛОСОМ
+8859|Your phrase for today|Твоя фраза на сегодня
+8860|Choose a direction|Выбери направление
+8861|Think of one thing or feeling you want to give room to today. One intention is enough.|Подумай об одном деле или ощущении, которому хочешь дать место сегодня. Одного намерения достаточно.
+8862|Closing phrase|Завершающая фраза
+8863|It is enough for me to take the next step.|Мне достаточно сделать следующий шаг.
+8864|AFTER A HARD DAY|ПОСЛЕ ТЯЖЁЛОГО ДНЯ
+8865|Breathe out and let the day go|Выдохнуть и отпустить день
+8866|4 min|4 мин
+8867|Stop, ease the tension and not demand of yourself to solve everything now.|Остановиться, ослабить напряжение и не требовать от себя решить всё сейчас.
+8868|I have done enough for today. Now I can rest.|Я {сделала|сделал} достаточно на сегодня. Теперь можно отдохнуть.
+8869|Leave the day behind|Оставь день позади
+8870|Find a comfortable place. Gently unclench your jaw and lower your shoulders if it feels good. There is nothing to prove right now.|Найди удобное место. Мягко разожми челюсть и опусти плечи, если это приятно. Сейчас не нужно ничего доказывать.
+8871|Tell yourself this|Скажи себе это
+8872|Give yourself a pause|Дай себе паузу
+8873|Breathe out slowly. No need to judge this day or fix it right away.|Сделай медленный выдох. Не нужно оценивать этот день или немедленно его исправлять.
+8874|To finish|В завершение
+8875|One hard day does not define me and does not cancel my path.|Один тяжёлый день не определяет меня и не отменяет мой путь.
+8876|WHEN IT IS HARD RIGHT NOW|КОГДА СЕЙЧАС ТРУДНО
+8877|Support yourself and believe in your own strength|Поддержать себя и поверить в свои силы
+8878|Be next to yourself in a hard time and remember: you can move in small steps.|Побыть рядом с собой в непростой период и вспомнить: можно двигаться малыми шагами.
+8879|I can get through this time step by step.|Я могу пройти этот период шаг за шагом.
+8880|Stay in this moment|Побудь в этом мгновении
+8881|Take a comfortable breath in and out. No need to see the whole path ahead — stay just in this minute.|Сделай комфортный вдох и выдох. Не нужно видеть весь путь наперёд — побудь только в этой минуте.
+8882|Repeat at your own pace|Повтори в своём темпе
+8883|Remember your support|Вспомни свою опору
+8884|Recall what has already helped you before: a person, a small action or your own persistence.|Вспомни, что уже помогало тебе раньше: человек, маленькое действие или твоя собственная настойчивость.
+8885|You do not have to be perfect|Тебе не нужно быть {идеальной|идеальным}
+8886|I can ask for support. My next step matters.|Я могу попросить о поддержке. Мой следующий шаг имеет значение.
+8887|THE PHRASE WE WILL REPEAT|ФРАЗА, КОТОРУЮ ПОВТОРИМ
+8888|Go through again|Пройти ещё раз
+8889|View the session|Посмотреть сеанс
+8890|✓ Already done today|✓ Уже пройдено сегодня
+8891|The session is finished|Сеанс завершён
+8892|Thank you for being with yourself. You can come back to this practice any time.|Спасибо, что {побыла|побыл} с собой. Можешь вернуться к этой практике в любой момент.
+8893|Find a few free minutes. Read the script unhurriedly: in the real recording my voice will sound here, and there will be pauses after the phrases to repeat after me.|Найди несколько свободных минут. Прочитай сценарий не торопясь: в настоящей записи здесь будет звучать мой голос, а после фраз будут паузы, чтобы повторить за мной.
+8894|THE PHRASE YOU WILL REPEAT|ФРАЗА, КОТОРУЮ ТЫ ПОВТОРИШЬ
+8895|Start the text demo|Начать текстовое демо
+8896|STEP|ШАГ
+8897|OF|ИЗ
+8898|I repeated it — next|Я {повторила|повторил} — дальше
+8899|Continue|Продолжить
+8900|This is a text demo script — there is no voice recording here yet.|Это текстовый демосценарий — голосовой записи здесь пока нет.
+8901|Close the session|Закрыть сеанс
+8902|A recording in my voice|Запись моим голосом
+8903|Will appear once the audio is recorded|Появится после записи аудио
+8904|AUDIO / SOON|АУДИО / СКОРО
+8905|WHY THESE MEDITATIONS|ЗАЧЕМ ЭТИ МЕДИТАЦИИ
+8906|To calm down.|Чтобы успокоиться.
+8907|To tune in and believe in yourself again.|Чтобы настроиться и снова поверить в себя.
+8908|This is your time to hear my voice, feel support and repeat words that are sometimes so lacking. Choose a session for how you feel.|Это твоё время услышать мой голос, почувствовать поддержку и повторить слова, которых иногда так не хватает. Выбери сеанс под своё состояние.
+8909|BEFORE THE DAY STARTS|ПЕРЕД НАЧАЛОМ ДНЯ
+8910|A positive mood for the day|Позитивный настрой на день
+8911|Instead of a morning rush — three minutes to tune in, gather your thoughts and start the day believing in your strength.|Вместо утренней суеты — три минуты, чтобы настроиться, собраться с мыслями и начать день с верой в свои силы.
+8912|Open the morning session ↗|Открыть утренний сеанс ↗
+8913|Calm down and let the tension go|Успокоиться и отпустить напряжение
+8914|Listen to a calm voice, breathe out and repeat words that help end a hard day without self-criticism.|Послушай спокойный голос, выдохни и повтори слова, которые помогут завершить тяжёлый день без самокритики.
+8915|Open the evening session ↗|Открыть вечерний сеанс ↗
+8916|IN A HARD TIME|В ТРУДНЫЙ ПЕРИОД
+8917|Hear support and believe in yourself|Услышать поддержку и поверить в себя
+8918|When it seems nothing will work out, listen to words of support and repeat after me: “I can get through this time step by step”.|Когда кажется, что ничего не получится, слушай слова поддержки и повторяй за мной: «Я могу пройти этот период шаг за шагом».
+8919|Open the support session ↗|Открыть сеанс поддержки ↗
+8920|No need to wait for a special moment — choose a session when you need calm, mood or support.|Не нужно ждать особого момента — выбирай сеанс тогда, когда тебе нужны спокойствие, настрой или поддержка.
+8921|DAYMARK · MEDITATIONS AND AFFIRMATIONS|DAYMARK · МЕДИТАЦИИ И АФФИРМАЦИИ
+8922|Calm down.|Успокоиться.
+8923|Tune in to the day.|Настроиться на день.
+8924|Believe in yourself again.|Снова поверить в себя.
+8925|Meditations and affirmations in my voice to calm down, even out your emotional state and get a positive mood. Listen and repeat words of support and self-belief. There is no audio yet, for now the sessions can be read.|Медитации и аффирмации моим голосом, чтобы успокоиться, выровнять эмоциональное состояние и получить позитивный настрой. Слушай и повторяй слова поддержки и веры в себя. Аудио ещё нет, пока сеансы можно читать.
+8926|Breathe out after a hard day|Выдохнуть после тяжёлого
+8927|Support yourself in a hard time|Поддержать себя в трудный период
+8928|REPEAT|ПОВТОРЯЙ
+8929|A FEW MINUTES — JUST FOR YOU|НЕСКОЛЬКО МИНУТ — ТОЛЬКО ДЛЯ ТЕБЯ
+8930|IT IS VERY SIMPLE|ЭТО ОЧЕНЬ ПРОСТО
+8931|You listen. I speak. You repeat.|Ты слушаешь. Я говорю. Ты повторяешь.
+8932|Choose what you need|Выбери, что тебе нужно
+8933|Listen to my voice|Слушай мой голос
+8934|Repeat the phrases after me|Повторяй фразы за мной
+8935|You can repeat aloud or silently. If a phrase does not resonate, skip it.|Можно повторять вслух или про себя. Если фраза не откликается — пропусти её.
+8936|CHOOSE YOUR SITUATION|ВЫБЕРИ СВОЮ СИТУАЦИЮ
+8937|What do you need now?|Что тебе нужно сейчас?
+8938|Each session has a short meditation and phrases you repeat after the voice.|В каждом сеансе есть короткая медитация и фразы, которые ты повторяешь за голосом.
+8939|of|из
+8940|sessions today|сеансов сегодня
+8941|No audio yet|Аудио ещё нет
+8942|For now the practices can be read and done step by step. Voice recordings will be added later.|Пока практики можно читать и проходить шаг за шагом. Записи голосом добавим позже.
+8943|TEXT FOR NOW|ПОКА ТЕКСТ
+8944|AUDIO COMING|АУДИО ДОБАВИМ
+8945|These practices are a space for a pause and self-support, not psychotherapy and not a replacement for professional help.|Эти практики — пространство для паузы и самоподдержки, не психотерапия и не замена профессиональной помощи.
+8946|Meditations|Медитации
+8947|MEDITATIONS AND AFFIRMATIONS|МЕДИТАЦИИ И АФФИРМАЦИИ
+8948|Calm down. Tune in. Believe in yourself.|Успокойся. Настройся. Поверь в себя.
+8949|For the morning, a hard day or a hard time|Для утра, тяжёлого дня или трудного периода
+9167|Soups|Супы
+9168|Salads|Салаты
+9169|IDEAS / PICK YOUR OWN|ИДЕЙ / ВЫБИРАЙ ПОД СЕБЯ
+9170|The illustrations show the idea of the dish; the look, ingredients and serving may differ from your products.|Иллюстрации показывают идею блюда; вид, состав и подача могут отличаться от твоих продуктов.
+9171|FOOD IDEAS|ИДЕЙ ДЛЯ ЕДЫ
+9172|ideas for your mood|идей под твоё настроение
+9173|ideas|идей
+9174|Illustration · the serving may differ|Иллюстрация · подача может отличаться
+9175|Oil or butter from the recipe is already counted. Add separately only what was beyond the recipe.|Масло из состава рецепта уже учтено. Отдельно добавляй только то, что было сверх рецепта.
+9176|tasty ideas|вкусных идей
+9201|Animated diagram of the exercise|Анимированная схема упражнения
+9202|Hold the position|Держи позицию
+9203|Calm breathing|Спокойное дыхание
+9204|Breathe in and out|Вдох и выдох
+9357|Dairy|Молочное
+9358|Eggs|Яйца
+9359|Nuts|Орехи
+9360|Wheat / gluten|Пшеница / глютен
+9361|Meat and poultry|Мясо и птица
+9362|Soy|Соя
+9363|Pork|Свинина
+9364|Chicken|Курица
+9365|Mushrooms|Грибы
+9366|Oatmeal|Овсянка
+9367|Bananas|Бананы
+9368|Pasta|Макароны
+9369|Rice|Рис
+9370|FIRST MEAL|ПЕРВЫЙ ПРИЁМ
+9371|SECOND MEAL|ВТОРОЙ ПРИЁМ
+9372|BREAKFAST|ЗАВТРАК
+9373|LUNCH|ОБЕД
+9374|DINNER|УЖИН
+9375|SNACK|ПЕРЕКУС
+9376|ANOTHER SNACK|ЕЩЁ ПЕРЕКУС
+9377|We do not set automatic calories for this plan. The menu can be built without a number.|Для этого плана автоматическую калорийность не ставим. Меню можно собрать без цифры.
+9378|The portions are built for the same number as on the home screen. On a workout day the menu is denser.|Порции собраны под ту же цифру, что на главной. В день с тренировкой меню плотнее.
+9379|First fill in the plan once — and the menu will get your number. For now the dishes have no personal calories.|Сначала заполни план один раз — и меню получит твою цифру. Сейчас блюда без персональной калорийности.
+9380|Your goal:|Твоя цель:
+9381|Change the date ↗|Изменить дату ↗
+9382|01 / YOUR PLAN|01 / ТВОЙ ПЛАН
+9383|The menu will take the number already known.|Меню возьмёт уже известную цифру.
+9384|Sex, age, weight and activity live in one plan. Here it is only taste and convenient movement.|Пол, возраст, вес и активность живут в одном плане. Здесь только вкус и удобное движение.
+9385|An ordinary day ≈|Обычный день ≈
+9386|On a workout day the dishes will be denser. The data can be changed in the plan, not here.|В день с тренировкой блюда будут плотнее. Изменить данные можно в плане, не здесь.
+9387|One questionnaire first.|Сначала одна анкета.
+9388|Without it the menu will be built, but without your calories. After the plan the diary, food ideas and the week use one number.|Без неё меню соберётся, но без твоей калорийности. После плана дневник, идеи еды и неделя берут одну цифру.
+9389|No plan yet|Плана ещё нет
+9390|Sex, age, weight and activity are entered once.|Пол, возраст, вес и активность вводятся один раз.
+9391|Fill in my plan ↗|Заполнить мой план ↗
+9392|PLAN SETTINGS|НАСТРОЙКИ ПЛАНА
+9393|Change the menu and workouts|Изменить меню и тренировки
+9394|Tell us what suits you|Расскажи, что тебе подходит
+9395|02 / FOOD THIS WEEK|02 / ЕДА НА ЭТОЙ НЕДЕЛЕ
+9396|What do you feel like eating?|Что хочется есть?
+9397|Choose familiar products — they will get priority. This does not limit the menu to them only.|Выбери знакомые продукты — они получат приоритет. Это не ограничивает меню только ими.
+9398|Meals|Приёмов пищи
+9399|3 meals|3 приёма
+9400|3 meals + a snack / drink|3 приёма + перекус / напиток
+9401|Time for one dish|Время на одно блюдо
+9402|Up to 15 min|До 15 мин
+9403|Up to 30 min|До 30 мин
+9404|Up to 60 min|До 60 мин
+9405|This week I want more of|На этой неделе больше хочется
+9406|A mix|Разное
+9407|Pasta|Паста
+9408|Meat / poultry|Мясо / птица
+9409|What is already at home?|Что уже есть дома?
+9410|Choose a few|Выбери несколько
+9411|What not to suggest?|Чего не предлагать?
+9412|This is a filter of preferences, not an allergen check. With an allergy always check the ingredients and cross-contact.|Это фильтр предпочтений, не проверка аллергенов. При аллергии всегда проверяй состав и перекрёстный контакт.
+9413|03 / MOVEMENT|03 / ДВИЖЕНИЕ
+9414|What is convenient for you?|Как тебе удобно?
+9415|We will pick programmes from the library. You can change the format or not build workouts automatically.|Мы подберём программы из библиотеки. Ты можешь изменить формат или не составлять тренировки автоматически.
+9416|Where to train|Где заниматься
+9417|Outdoors|На улице
+9418|What I like|Что по душе
+9419|Combine|Сочетать
+9420|Walking / light movement|Ходьба / лёгкое движение
+9421|I am starting|Начинаю
+9422|I train regularly|Тренируюсь регулярно
+9423|Times per week|Раз в неделю
+9424|Time for a workout|Время на тренировку
+9425|I have limits or do not know what load is allowed — do not assign a workout plan automatically|Есть ограничения или не знаю, какая нагрузка разрешена — план тренировок автоматически не назначать
+9426|This is a selection of ready programmes, not a medical recommendation. If there is pain, an injury or contraindications, agree the load with a specialist.|Это подбор из готовых программ, не медицинская рекомендация. Если есть боль, травма или противопоказания, согласуй нагрузку со специалистом.
+9427|Update my week|Обновить мою неделю
+9428|Build my week|Собрать мою неделю
+9429|Swap the dish ↻|Заменить блюдо ↻
+9430|✓ In the diary|✓ Есть в дневнике
+9431|Log after eating +|Внести после еды +
+9432|Can be logged on the day of the meal|Внести можно в день приёма
+9433|Your menu is not made yet.|Твоё меню ещё не составлено.
+9434|Answer a few questions above — you will see seven days with specific dishes and workouts.|Ответь на несколько вопросов выше — увидишь семь дней с конкретными блюдами и тренировками.
+9435|YOUR WEEK /|ТВОЯ НЕДЕЛЯ /
+9436|Plan|План
+9437|for this week|на эту неделю
+9438|kcal. A workout day is built denser.|ккал. День с тренировкой собран плотнее.
+9439|No personal calorie number.|Без персональной цифры калорий.
+9440|The plan’s guide is now|Ориентир плана теперь
+9441|kcal, and this menu is built for|ккал, а это меню собрано под
+9442|. Update the week so the portions match.|. Обнови неделю, чтобы порции сошлись.
+9443|This plan was made for another goal.|Этот план составлен для другой цели.
+9444|This plan was made for the previous seven days.|Этот план составлен на предыдущие семь дней.
+9445|Update it in the settings above.|Обнови его в настройках выше.
+9446|🛒 Shopping for the week ↗|🛒 Покупки на неделю ↗
+9447|All recipes ↗|Все рецепты ↗
+9448|01 / MENU|01 / МЕНЮ
+9449|7 days ·|7 дней ·
+9450|dishes|блюд
+9451|Open the day you need. The plan is not what was eaten — a diary entry is made only after eating.|Открой нужный день. План не равен съеденному — запись в дневник только после еды.
+9452|02 / WORKOUTS|02 / ТРЕНИРОВКИ
+9453|No movement plan assigned|План движения не назначен
+9454|sessions per week|сессии в неделю
+9455|Time and programmes can be changed in the settings. Days without sessions are for recovery or comfortable movement.|Время и программы можно изменить в настройках. Дни без сессий — восстановление или комфортное движение.
+9456|You marked limits. There is no automatic workout plan — first agree the allowed load.|Ты {отметила|отметил} ограничения. Автоматического тренировочного плана нет — сначала согласуй допустимую нагрузку.
+9457|No safe combination of ready programmes was found for these wishes. Change the equipment or the place.|Для этих пожеланий не нашли безопасной комбинации готовых программ. Измени инвентарь или место занятий.
+9458|The recipes and portions are an editable example, not a medical diet. Calories are approximate; cooking, oil and brands change the result. A more exact personal plan needs a specialist.|Рецепты и порции — редактируемый пример, а не лечебный рацион. Калории приблизительны; приготовление, масло и бренды меняют результат. Для более точного личного плана нужен специалист.
+9459|Where does the menu number come from? ↗|Откуда цифра меню? ↗
+9460|The portions are built for the plan’s guide: about|Порции собраны под ориентир плана: около
+9461|kcal on an ordinary day. A planned workout raises only that day, by the same estimate as the number on the home screen. There is no separate formula for the menu.|ккал в обычный день. Запланированная тренировка поднимает только этот день, той же оценкой, что и цифра на главной. Отдельной формулы для меню нет.
+9462|DAYMARK / MY WEEK|DAYMARK / МОЯ НЕДЕЛЯ
+9463|Menu and workouts|Меню и тренировки
+9464|for seven days|на семь дней
+9465|Say what you like, what is already at home and when it is convenient for you to train. We will build seven days — you can change any of them.|Скажи, что любишь, что уже есть дома и когда тебе удобно заниматься. Мы соберём семь дней — ты можешь изменить любой из них.
+9466|days you can|дней, которые можно
+9467|adjust|подстроить
+9468|There are too few recipes for these limits so far. Relax one filter or increase the cooking time.|Для этих ограничений пока мало рецептов. Ослабь один фильтр или увеличь время приготовления.
+9469|The menu and movement for 7 days are saved. You can swap any dish.|Меню и движение на 7 дней сохранены. Можешь заменить любое блюдо.
+9470|There are no other dishes for these wishes. Change the filters above.|По этим пожеланиям других блюд нет. Измени фильтры выше.
+9471|The dish is swapped. The shopping list can be updated.|Блюдо заменено. Список покупок можно обновить.
+9472|SHOPPING / MY WEEK|ПОКУПКИ / МОЯ НЕДЕЛЯ
+9473|Everything for this week.|Всё на эту неделю.
+9474|In one list.|Одним списком.
+9475|The ingredients are put together for all|Ингредиенты составлены для всех
+9476|planned dishes. After a menu swap this list will update. Check what is already at home and compare the amounts with the recipe and the packs.|запланированных блюд. После замены меню этот список обновится. Проверь, что уже есть дома, и сверь количества с рецептом и упаковками.
+9477|DAYMARK · Shopping for 7 days|DAYMARK · Покупки на 7 дней
+9478|My week|Моя неделя
+9479|MENU + WORKOUTS|МЕНЮ + ТРЕНИРОВКИ
+9480|My plan for 7 days|Мой план на 7 дней
+9481|Change dishes and see my week|Изменить блюда и увидеть свою неделю
+9482|Wishes, products, time — we take it all into account|Пожелания, продукты, время — всё учтём
+9483|📅 Build a menu for 7 days|📅 Собрать меню на 7 дней
+9484|📅 Workouts and menu for 7 days|📅 Тренировки и меню на 7 дней
+9485|1 wk|1 нед.
+9486|2 wk|2 нед.
+9487|1 mo|1 мес.
+9488|3 mo|3 мес.
+9489|6 mo|6 мес.
+9490|1 year|1 год
+9491|Shopping for the week is copied|Покупки на неделю скопированы
+9492|Could not copy — download the list.|Не удалось скопировать — скачай список.
+9493|A future meal is not logged yet.|Будущий приём ещё не внесён.
+9494|option|вариант
+9495|options|варианта
+9496|2 meals|2 приёма
+9497|3 meals + a snack|3 приёма + перекус
+9498|3 meals + 2 snacks|3 приёма + 2 перекуса
+9499|No workout plan|Без плана тренировок
+9500|once a week|1 раз в неделю
+9501|2 times a week|2 раза в неделю
+9502|3 times a week|3 раза в неделю
+9503|4 times a week|4 раза в неделю
+9504|5 times a week|5 раз в неделю
+9505|Which products do you want to see in the menu?|Какие продукты хочешь видеть в меню?
+9506|Can be bought later · choose a few|Можно купить позже · выбери несколько
+9507|Choose the number of meals and the products you want to eat this week. You do not need to have them at home — the shopping list is made after the menu is chosen.|Выбери количество приёмов и продукты, которые хочешь есть на этой неделе. Их не обязательно иметь дома — список покупок составим после выбора меню.
+9508|What do you dislike or not want this week?|Что не любишь или не хочешь на этой неделе?
+9509|Excluded products take priority over wishes. This is a filter of preferences, not an allergen check.|Исключённые продукты имеют приоритет над пожеланиями. Это фильтр предпочтений, не проверка аллергенов.
+9510|Movement in an ordinary week|Движение в обычную неделю
+9511|Choose a typical past week, not the most active day. Workouts are already included in this choice; we do not add their calories a second time.|Выбери типичную прошлую неделю, а не самый активный день. Тренировки уже учтены в этом выборе; второй раз их калории не добавляем.
+9512|Choose how many workouts really fit into your week. Zero is a choice too: the menu stays, and movement can be logged by hand.|Выбери, сколько тренировок реально вписывается в твою неделю. Ноль — тоже выбор: меню останется, а движение можно записывать вручную.
+9513|Workouts per week|Тренировок в неделю
+9514|We will build seven days|Мы соберём семь дней
+9515|Say what you like to eat, what you are ready to buy and when it is convenient for you to move.|Скажи, что любишь есть, что {готова|готов} купить и когда тебе удобно двигаться.
+9516|You chose a menu without a workout plan. Movement can be added to the diary on any day.|Ты {выбрала|выбрал} меню без тренировочного плана. Движение можно добавить в дневник в любой день.
+9517|No planned workouts|Без запланированных тренировок
+9518|workouts|тренировки
+9519|workouts|тренировок
+9520|per week|в неделю
+9521|Not logged yet|Ещё не записана
+9522|In the diary for this day|В дневнике за этот день
+9523|You can add a dish or a drink|Можно добавить блюдо или напиток
+9524|Not logged yet|Ещё не записан
+9525|sessions in the diary|сессий в дневнике
+9526|Enter a walk or a workout|Внеси прогулку или тренировку
+9527|From the entered sleep time|По внесённому времени сна
+9528|Log the time and how you feel|Запиши время и самочувствие
+9529|Start with what you ate today|Начни с того, что {ела|ел} сегодня
+9530|One entry will already give more context for tips.|Одна запись уже даст больше контекста для подсказок.
+9531|How do you feel now?|Как чувствуешь себя сейчас?
+9532|Note hunger and energy — the assistant will use your feeling instead of guessing.|Отметь голод и энергию — помощник учтёт твоё ощущение, а не будет догадываться.
+9533|Add sleep if you want|Добавь сон, если хочешь
+9534|After that the tips can take recovery into account too.|После этого подсказки смогут учесть и восстановление.
+9535|Log sleep|Записать сон
+9536|Your day is already visible|Твой день уже видно
+9537|Below are tips based on the entries. They will update if you add or change something.|Ниже — подсказки по записям. Они обновятся, если ты что-то добавишь или изменишь.
+9538|My plan for the week|Мой план на неделю
+9539|BY YOUR ENTRIES ·|ПО ТВОИМ ЗАПИСЯМ ·
+9540|What is already|Что уже есть
+9541|in my day?|в моём дне?
+9542|Food, movement and sleep together. Here you can see what is entered and where to tap next.|Еда, движение и сон — вместе. Здесь видно, что внесено, и куда нажать дальше.
+9543|NEXT STEP|СЛЕДУЮЩИЙ ШАГ
+9544|The assistant works from the entered data and simple rules. It is not an AI chat and not a medical conclusion. A missing entry does not mean you ate nothing or did not move.|Помощник работает по внесённым данным и простым правилам. Это не AI-чат и не медицинский вывод. Отсутствие записи не значит, что ты ничего не {ела или не двигалась|ел или не двигался}.
+9545|Day summary|Итог дня
+9546|Then we multiply by the chosen PAL in the range 1.4–2.0. The levels in between are approximate categories of this app, not an exact measurement of your expenditure.|Затем умножаем на выбранный PAL в диапазоне 1,4–2,0. Промежуточные уровни — приблизительные категории этого приложения, а не точное измерение твоих затрат.
+9569|public domain|общественное достояние
+11263|That is enough food for today. The kitchen is closed, even if the cookies are asking.|На сегодня есть достаточно. Кухня закрыта, даже если печенье просится.
+11264|That is enough food for today. Cross off the day and step away from the fridge.|На сегодня есть достаточно. Зачеркни день и отойди от холодильника.
+11265|The guide is already behind by|Ориентир уже позади на
+11266|kcal. From here it is tea today, not a second round.|ккал. Дальше сегодня чай, не второй раунд.
+11267|Carbs are already|Углеводов уже
+11268|g with a guide of|г при ориентире
+11269|. Next come protein and a vegetable, let the bread sit this one out.|. Дальше белок и овощ, хлеб пусть посидит.
+11270|Steps:|Шагов
+11271|. The sofa is winning today. Ten minutes on foot fix that.|. Диван сегодня в выигрыше. Десять минут пешком это исправляют.
+11272|The day is almost complete, but the calendar is empty. Cross it off.|День почти собран, а в календаре пусто. Зачеркни его.
+11273|I am not a weather forecaster or a stylist. I am the one who remembers the plate. What did you eat today?|Я не синоптик и не стилист. Я тот, кто помнит тарелку. Что сегодня {съела|съел}?
+11274|The day is already crossed off. A second time will not make it tastier.|День уже зачёркнут. Второй раз он от этого вкуснее не станет.
+11275|Crossed off. The day is now in the calendar, even if the compote is still looking for an excuse.|Зачеркнул. День теперь в календаре, даже если компот ещё ищет повод.
+11276|Today is outside the goal, so no cross is placed. Go back to a day that is in the plan.|Сегодня вне цели, поэтому крестик не ставится. Вернись к дню, который в плане.
+11277|Too early to shout “enough”. There are still about|Рано кричать «хватит». До ориентира ещё около
+11278|kcal to the guide. Finish eating, then be a hero.|ккал. Доешь, потом уже геройствуй.
+11279|Yes, that is enough food for today.|Да, на сегодня еды достаточно.
+11280|The day is already crossed off, you can let go of the fridge.|День уже зачёркнут, можешь отпускать холодильник.
+11281|Cross off the day before your hand reaches for the cookies.|Зачеркни день, пока рука не потянулась к печенью.
+11282|A hard day is not cured by one more cookie. Breathe out and tell me what is on the plate.|Тяжёлый день не лечится ещё одним печеньем. Выдохни и скажи, что в тарелке.
+11283|I hear you. We will not wreck the day over this. One honest food entry, and we move on.|Слышу. Срывать день из-за этого не будем. Одна честная запись еды, и едем дальше.
+11284|. That is little for a day that promised something. Ten minutes on foot now are more useful than a speech.|. Этого мало для дня, который что-то обещал. Десять минут пешком сейчас полезнее речи.
+11285|There is movement already:|Движение уже есть:
+11286|steps. If you have strength left, add a walk, not a feat.|шагов. Если остались силы, добавь прогулку, не подвиг.
+11287|Lunch|Ланч
+11288|Drink|Напиток
+11289|diary|дневник
+11290|Logged in “|Записал в «
+11291|Did not find in the database:|Не нашёл в базе:
+11292|To the guide there are about|До ориентира остаётся около
+11293|” is not in the database as one dish. Name its parts: chicken, salad, sauce, croutons. I will take the calories from the products.|» в базе нет одним блюдом. Назови по составляющим: курица, салат, соус, гренки. Калории возьму из продуктов.
+11294|Ask about the day, food or workouts, and I will answer from what is already logged.|Спроси о дне, еде или тренировках, и я отвечу из того, что уже записано.
+11295|Name the dish and the meal. I will count from the database, not from my mood.|Назови блюдо и приём. Я посчитаю по базе, а не по настроению.
+11296|Give me the food straight: “dinner, borscht, half a plate”. I will take grams and calories from the database.|Назови еду прямо: «ужин, борщ, половина тарелки». Граммы и калории возьму из базы.
+11297|Big Mac|Биг Мак
+11298|Pork, baked without oil|Свинина, запечённая без масла
+11299|Beef, stewed|Говядина, тушёная
+11300|Mashed potatoes|Картофельное пюре
+11301|Omelette|Омлет
+11303|an idea for one meal|идея на один приём
+11304|within what is left|в пределах остатка
+11305|There is no calorie guide yet: fill in sex, weight and height in the plan, and I will count what is left.|Ориентира калорий ещё нет: заполни пол, вес и рост в плане, и я буду считать остаток.
+11306|Food: the guide of|Еда: ориентир
+11307|kcal is reached. That is enough eating for today, from here water or tea.|ккал собран. На сегодня есть достаточно, дальше вода или чай.
+11308|Food: the guide is exceeded by|Еда: ориентир превышен на
+11309|kcal. Do not punish yourself with hunger tomorrow, just go back to the plan.|ккал. Не наказывай себя голодом завтра, просто возвращайся к плану.
+11310|Food: eaten|Еда: съедено
+11311|kcal, about|ккал, остаётся около
+11312|. That is|. Это
+11313|about|примерно по
+11314|Protein still needed: about|Белка ещё нужно около
+11315|g: chicken, fish, eggs, cottage cheese.|г: курица, рыба, яйца, творог.
+11316|Carbs are already above the guide, so from here no bread or sweets.|Углеводов уже выше ориентира, поэтому дальше без хлеба и сладкого.
+11317|Movement: there is already a workout (|Движение: тренировка уже есть (
+11318|). A light walk is enough.|). Достаточно лёгкой прогулки.
+11319|Movement: in the plan today is|Движение: в плане сегодня
+11320|. Do it before dinner.|. Сделай её до ужина.
+11321|Movement: steps|Движение: шагов
+11322|. Take a 20–30 minute walk at a brisk pace.|. Пройдись 20–30 минут в бодром темпе.
+11323|, to the guide|, до ориентира
+11324|. A short walk after a meal will do.|. Хватит короткой прогулки после еды.
+11325|Movement: steps for today are done (|Движение: шаги на сегодня собраны (
+11326|). You can add 10 minutes of stretching.|). Можно добавить растяжку на 10 минут.
+11327|Sleep: there is no entry for the night. Aim to go to bed so that you get 7–8 hours.|Сон: записи ночи нет. Целься лечь так, чтобы вышло 7–8 часов.
+11328|Sleep: it was only|Сон: было всего
+11329|h. No hard workout today, and go to bed an hour earlier: lack of sleep drives appetite up.|ч. Сегодня без тяжёлой тренировки и ложись на час раньше: недосып разгоняет аппетит.
+11330|Sleep:|Сон:
+11331|h, that is enough. Keep the same bedtime.|ч, этого достаточно. Держи то же время отбоя.
+11332|, so|, поэтому
+11333|that is about|это около
+11334|Did not find “|В базе не нашёл «
+11335|” in the database. Name the product more simply, for example “boiled buckwheat” or “chicken fillet”.|». Назови продукт проще, например «гречка варёная» или «куриное филе».
+11336|In total about|Всего около
+11337|Did not find:|Не нашёл:
+11338|I did not write this to the diary. If you ate it, tap “Log”.|В дневник я это не писал. Если {съела|съел}, жми «Записать».
+11339|After a short night take a light load.|После короткой ночи бери лёгкую нагрузку.
+11340|A good fit is “|Подходит «
+11341|min.|мин.
+11342|Ideas within what is left:|Идеи в пределах остатка:
+11343|kcal)|ккал)
+11344|Days crossed off:|Зачёркнутых дней:
+11345|kg, goal|кг, цель
+11346|kg. A calm pace is about 0.5 kg a week, so there are roughly|кг. Спокойный темп — это около 0,5 кг в неделю, так что впереди примерно
+11347|weeks ahead.|недель.
+11348|Plan for today.|План на сегодня.
+11349|The day is already crossed off.|День уже зачёркнут.
+11350|When the food matches the guide, cross off the day.|Когда еда сойдётся с ориентиром, зачеркни день.
+11351|How is today going|Что с сегодняшним днём
+11352|Ask about the day or crossing it off|Спроси о дне или зачёркивании
+11353|Diary entry|Запись в дневник
+11354|Dinner, borscht, half a plate|Ужин, борщ, половина тарелки
+11355|Ideas|Идеи
+11356|What to cook from what I have|Что приготовить из того, что есть
+11357|What to cook for dinner?|Что приготовить на ужин?
+11358|Path|Путь
+11359|The goal and crossed-off days|Цель и зачёркнутые дни
+11360|Is today closed?|Закрыт ли сегодняшний день?
+11361|Goal|Цель
+11362|How the goal is holding up|Как держится цель
+11363|How many days are crossed off?|Сколько дней уже зачёркнуто?
+11364|Steps and workouts|Шаги и тренировки
+11365|Did I walk enough today?|Достаточно ли я сегодня {ходила|ходил}?
+11366|How to go to bed today|Как лечь сегодня
+11367|What to do before sleep?|Что сделать перед сном?
+11368|Tip|Совет
+11369|One step for this day|Один шаг на этот день
+11370|What should I do now?|Что мне сделать сейчас?
+11371|Steps|Шаги
+11372|What is left of my steps for today|Что с моими шагами на сегодня
+11373|Which step is still open?|Какой шаг ещё открыт?
+11374|Space|Пространство
+11375|My day in brief|Коротко о моём дне
+11376|What is already logged today?|Что сегодня уже записано?
+11377|Mark’s server did not accept the app key. I am answering from the database on the phone.|Сервер Марка не принял ключ приложения. Отвечаю из базы в телефоне.
+11378|No connection to Mark’s server. I am answering from the database on the phone, I cannot read photos for now.|Нет связи с сервером Марка. Отвечаю из базы в телефоне, фото пока не разберу.
+11379|Mark’s server is not connected. I am answering from the database on the phone.|Сервер Марка не подключён. Отвечаю из базы в телефоне.
+11380|Look at this photo. Name the products, grams and calories with macros.|Посмотри на это фото. Назови продукты, граммы и калории с БЖУ.
+11381|Mark’s limit for today is used up: 6 photos or 40 conversations. You can still log a dish by hand.|На сегодня лимит Марка исчерпан: 6 фото или 40 разговоров. Записать блюдо руками всё ещё можно.
+11382|The photo is in the conversation. The agent did not answer right now, so I am not running it through the old recognition. Write what is on the plate.|Фото в разговоре есть. Агент сейчас не ответил, поэтому я не прогоняю его через старое распознавание. Напиши, что на тарелке.
+11383|Found something similar in the database. Check it and tap “Log” on what really was there.|Нашёл в базе похожее. Проверь и жми «Записать» на том, что действительно было.
+11384|Photo in the conversation|Фото в разговоре
+11385|Open workouts|Открыть тренировки
+11386|· about|· примерно
+11387|Log|Записать
+11388|Log all ·|Записать всё ·
+11389|Attached photo|Прикреплённое фото
+11390|Remove the photo|Убрать фото
+11391|MARK /|МАРК /
+11392|Attach a photo|Прикрепить фото
+11393|Speak|Сказать
+11394|Send|Отправить
+11395|Allow the microphone and speech recognition.|Разреши микрофон и распознавание речи.
+11396|I did not catch the phrase. Try again.|Не расслышал фразу. Попробуй ещё раз.
+11397|Voice is not available right now.|Голос сейчас недоступен.
+11398|In this browser say it in text. On the phone the app listens.|В этом браузере скажи текстом. На телефоне слушает приложение.
+11399|Mark|Марк
+11400|Say dinner, breakfast or how you feel|Скажи ужин, завтрак или как ты себя чувствуешь
+11401|Could not log it.|Не удалось записать.
+11402|Dishes logged:|Записано блюд:
+11403|a full plate|полная тарелка
+11404|half a plate|половина тарелки
+11405|a third of a plate|треть тарелки
+11406|a quarter of a plate|четверть тарелки
+11407|% of a plate|% тарелки
+11408|calories are not estimated yet|калории ещё не оценены
+11409|In the diary.|В дневнике.
+11410|Log in the diary|Записать в дневник
+11411|Sandwich:|Бутерброд:
+11412|MARK / TAKE A PHOTO|МАРК / СФОТОГРАФИРУЙ
+11413|Mark will count|Марк посчитает
+11414|Photo, voice or text. The entry goes into the diary only after you confirm.|Фото, голос или текст. В дневник запись попадает только после подтверждения.
+11415|Tell Mark|Сказать Марку
+11416|Dinner, half a plate, no sour cream|Ужин, половина тарелки, без сметаны
+11417|Camera or gallery · the photo stays on the phone|Камера или галерея · фото остаётся на телефоне
+11418|Voice and text refine the estimate. Calories are approximate, this is not weighing.|Голос и текст уточняют оценку. Калории приблизительны, это не взвешивание.
+11419|Could not read the photo.|Не удалось прочитать фото.
+11420|What is in the photo? Name the products, grams and calories with macros.|Что на фото? Назови продукты, граммы и калории с БЖУ.
+11421|Mark’s photo limit for today is used up. Name the dish in text.|На сегодня лимит фото Марка исчерпан. Назови блюдо текстом.
+11422|Mark looked at the plate. The estimate is approximate.|Марк посмотрел на тарелку. Оценка приблизительная.
+11423|The photo looks like “|На фото похоже на «
+11424|”. Calories are from the database, the portion can be set by voice.|». Калории из базы, порцию можно уточнить голосом.
+11425|Your photo of the plate|Твоё фото тарелки
+11426|Mark is looking at the plate…|Марк смотрит на тарелку…
+11427|I do not see a dish in the photo. Say what it is: “Dinner, borscht, half a plate”.|Не вижу блюдо на фото. Скажи, что это: «Ужин, борщ, половина тарелки».
+11428|I see:|Вижу:
+11429|. It will go into the diary after “Log”.|. В дневник это попадёт после «Записать».
+11430|Did not catch:|Не поймал:
+11431|Say the dish and the meal, for example “dinner, borscht, half a plate”, or take a photo of the plate.|Скажи блюдо и приём, например «ужин, борщ, половина тарелки», или сфотографируй тарелку.
+11432|Logged in “|Записано в «
+11433|Logged:|Записано:
+11434|Mark.|Марк.
+11435|Mark’s voice, text and calories ↗|Голос, текст и калории Марка ↗
+12228|g + traces|г + следы
+12229|g · incomplete data|г · неполные данные
+12230|The whole chosen amount ·|Весь выбранный объём ·
+12231|Per 1 portion: ≈|На 1 порцию: ≈
+12232|ingr.|ингр.
+12233|Cook|Готовить
+12234|DAYMARK / FOOD IDEAS|DAYMARK / ИДЕИ ЕДЫ
+12235|Recipes|Рецепты
+12236|for every day|на каждый день
+12237|Choose a dish, set the number of portions|Выбери блюдо, укажи количество порций
+12238|and cook step by step.|и готовь по шагам.
+12239|Random recipe|Случайный рецепт
+12240|recipes to your taste|рецептов на твой вкус
+12241|A generated serving idea|Сгенерированный вариант подачи
+12242|How are calories and macros calculated?|Как рассчитаны калории и БЖУ?
+12243|The mass of each ingredient × the value per 100 g / 100. We sum without rounding in between. Changing portions changes all ingredients and nutrition proportionally. 1 egg = 50 g without the shell; 1 ml of a milk drink or juice ≈ 1 g.|Масса каждого ингредиента × значение на 100 г / 100. Суммируем без промежуточного округления. Изменение порций пропорционально меняет все ингредиенты и питательность. 1 яйцо = 50 г без скорлупы; 1 мл молочного напитка или сока ≈ 1 г.
+12244|Calories are a calculated estimate, not lab precision. Water loss changes the weight of the finished dish. For a per-100 g value weigh the finished dish. Oil from the recipe is already counted.|Калории — расчётная оценка, не лабораторная точность. Потеря воды меняет вес готового блюда. Для значения на 100 г взвесь готовое блюдо. Масло из состава уже учтено.
+12245|. Cottage cheese: a 5% label model — 121 kcal, P17 / F5 / C1.8 per 100 g. Lavash is approximated by pita, sour cream by 12–25% cream, minced meat by chicken fillet, berries by raspberries. Check your own packs.|. Творог: модель этикетки 5% — 121 ккал, Б17 / Ж5 / У1,8 на 100 г. Лаваш приближён к пите, сметана — к сливкам 12–25%, фарш — к куриному филе, ягоды — к малине. Уточни свои упаковки.
+12246|“+ traces”: the reference lists a trace amount without a number, not zero. Energy may not equal 4P + 9F + 4C because of fibre and rounding.|«+ следы»: справочник указывает следовое количество без числа, не ноль. Энергия может не равняться 4Б + 9Ж + 4У из-за клетчатки и округления.
+12247|g without the shell|г без скорлупы
+12248|Weight of the finished portion|Вес готовой порции
+12249|Chosen:|Выбрано
+12250|portions. Calories are for this whole amount, not per 100 g. Enter the actual weight of the finished dish.|порц. Калории — за весь этот объём, не на 100 г. Укажи фактический вес готового блюда.
+12251|Carbs are a numeric total without trace amounts.|Углеводы — числовой итог без следовых количеств.
+12252|Oil from the recipe is already counted.|Масло из состава уже учтено.
+12253|Cottage cheese 5%|Творог 5%
+12254|Natural yogurt ≈ 1.5%|Натуральный йогурт ≈ 1,5%
+12255|Cream cheese ≈ 21 g fat / 100 g|Сливочный сыр ≈ 21 г жира / 100 г
+12256|Sour cream ≈ 15%|Сметана ≈ 15%
+12257|Kefir ≈ 3.2%|Кефир ≈ 3,2%
+12258|Wash the vegetables from the list and get them ready for cutting.|Промой овощи из состава и подготовь к нарезке.
+12259|Wash fresh fruit and remove inedible parts; rinse and dry fresh berries, prepare frozen ones as the pack says.|Помой свежие фрукты, удали несъедобные части; свежие ягоды промой и обсуши, замороженные подготовь по инструкции на упаковке.
+12260|Rinse and dry the lettuce and herbs.|Листья салата и зелень промой и обсуши.
+12261|For raw meat, fish or shrimp use a separate board and knife.|Для сырого мяса, рыбы или креветок используй отдельную доску и нож.
+12262|The dish may look different from the photo.|Внешний вид блюда может отличаться от фото.

@@ -1,11 +1,11 @@
 /* The account is the person's. The diary copy, when it leaves the phone, goes to their iCloud or Google Drive. */
 function accountCard() {
-  return '<section class="panel account-card"><h2>Мій акаунт</h2><p class="section-sub" id="accountStatus">Щоденник пишеться на цей телефон одразу. Daymark копію собі не забирає і на дані акаунта не претендує. Вхід через Apple і копія в iCloud на цьому Apple ID не підписуються: особистий акаунт розробника їх не дозволяє. Google покладе копію на твій Диск, коли в збірку додадуть клієнт OAuth.</p><div class="account-actions"><button class="btn ghost small-btn" type="button" data-action="account-google">Увійти з Google</button><button class="text-btn" type="button" data-action="account-out">Вийти</button></div></section>';
+  return '<section class="panel account-card"><h2>Мій акаунт</h2><p class="section-sub" id="accountStatus">Щоденник зберігається на цьому телефоні. Daymark не забирає копію собі. Вхід через Apple і Google у цій версії ще не працює.</p><div class="account-actions"><button class="btn ghost small-btn" type="button" data-action="account-google">Увійти з Google</button><button class="text-btn" type="button" data-action="account-out">Вийти</button></div></section>';
 }
 
 const accountProfile = profileView;
 profileView = function () {
-  return accountProfile().replace("<h2>Мої дані</h2>", accountCard() + "<h2>Мої дані</h2>").replace("Живуть лише на цьому пристрої. Між телефонами не синхронізуються. Копія — це файл, який можна відновити тут.", "На телефоні запис лягає у файл одразу. Копія на Google Диск з’явиться після входу, коли в збірці буде клієнт OAuth.");
+  return accountProfile().replace("<h2>Мої дані</h2>", accountCard() + "<h2>Мої дані</h2>").replace("Живуть лише на цьому пристрої. Між телефонами не синхронізуються. Копія — це файл, який можна відновити тут.", "Записи зберігаються на телефоні одразу. Копію можна завантажити файлом і відновити з нього.");
 };
 
 async function accountCall(path) {
@@ -22,7 +22,7 @@ async function accountCall(path) {
 function accountTell(data) {
   if (!data) return;
   if (data.ok && data.provider) toast(data.provider === "apple" ? "Увійшов через Apple. Копія — у твоєму iCloud, якщо він увімкнений." : "Увійшов через Google. Копія — на твоєму Диску.");
-  else if (data.reason === "google-client") toast("Вхід Google у цій збірці ще без клієнта OAuth. Записи лишаються на телефоні.");
+  else if (data.reason === "google-client") toast("Вхід через Google у цій версії ще не працює. Записи лишаються на телефоні.");
   else if (data.reason === "cancelled") toast("Вхід скасовано. Дані на телефоні лишилися.");
   else toast("Не вдалося увійти. Записи на телефоні на місці.");
   const status = document.getElementById("accountStatus");

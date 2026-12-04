@@ -37,7 +37,7 @@ function rhythmOverview(){
   return '<section class="rhythm-hero"><span class="rhythm-eyebrow">ЗА ТВОЇМИ ЗАПИСАМИ · '+fdate(selectedDate).toUpperCase()+'</span><h2>Що вже є<br>в моєму дні?</h2><p>Їжа, рух і сон — разом. Тут видно, що внесено, і куди натиснути далі.</p><div class="rhythm-cards">'+cards.map(c=>'<button data-view="'+c.view+'"><span class="rhythm-icon">'+c.icon+'</span><span><small>'+c.title+'</small><strong>'+c.value+'</strong><em>'+c.caption+'</em></span><b>↗</b></button>').join('')+'</div></section><section class="rhythm-next"><span>НАСТУПНИЙ КРОК</span><h3>'+next.title+'</h3><p>'+next.body+'</p><button '+(next.action?'data-action="'+next.action+'"':'data-view="'+next.view+'"')+'>'+next.label+' ↗</button></section><p class="rhythm-honest">Помічник працює за внесеними даними та простими правилами. Це не AI-чат і не медичний висновок. Відсутній запис не означає, що ти нічого не їла чи не рухалася.</p>';
 }
 const originalRefineCoach=coachView;
-coachView=function(){return originalRefineCoach().replace(/<div class="coach-intro">.*?<\/div><\/div>/,rhythmOverview()).replace('Помічник твого ритму.','Мій ритм.');};
+coachView=function(){return originalRefineCoach().replace(/<div class="coach-intro">.*?<\/div><\/div>/,rhythmOverview()).replace('Помічник твого ритму.','Підсумок дня');};
 const originalRefinePlanModal=planModal;
 planModal=function(){originalRefinePlanModal();const body=$('modalBody');if(body)body.innerHTML=body.innerHTML.replace('Потім множимо на обраний PAL 1,4 / 1,6 / 1,8 / 2,0.','Потім множимо на обраний PAL у діапазоні 1,4–2,0. Проміжні рівні — приблизні категорії цього застосунку, а не точний вимір твоїх витрат.');};
 render();

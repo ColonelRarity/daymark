@@ -54,9 +54,29 @@
     const out = {};
     for (const key of Object.keys(a)) {
       const from = a[key], to = b[key];
+      if (key === "pivot") { if (to) out.pivot = from; continue; }
+      if (key === "arc") { out.arc = from; continue; }
       if (Array.isArray(from)) out[key] = [from[0] + (to[0] - from[0]) * t, from[1] + (to[1] - from[1]) * t];
       else if (key === "en" || key === "ef" || key === "kn" || key === "kf") out[key] = t < 0.5 ? from : to;
       else out[key] = from + (to - from) * t;
+    }
+    /* A body that turns around a fixed point (toes in a push-up, knees in a knee push-up) keeps its
+       length on the way: the hip travels on an arc, not on a straight chord, so the legs do not bend. */
+    if (a.pivot && b.pivot && a.pivot[0] === b.pivot[0] && a.pivot[1] === b.pivot[1]) {
+      const c = a.pivot;
+      const r0 = Math.hypot(a.hip[0] - c[0], a.hip[1] - c[1]), r1 = Math.hypot(b.hip[0] - c[0], b.hip[1] - c[1]);
+      const g0 = Math.atan2(a.hip[1] - c[1], a.hip[0] - c[0]), g1 = Math.atan2(b.hip[1] - c[1], b.hip[0] - c[0]);
+      const r = r0 + (r1 - r0) * t, g = g0 + (g1 - g0) * t;
+      out.hip = [c[0] + Math.cos(g) * r, c[1] + Math.sin(g) * r];
+    }
+    /* A straight limb that swings (a leg raise) keeps its length: the foot goes around the hip. */
+    if (a.arc && b.arc) for (const key of a.arc) {
+      const r0 = Math.hypot(a[key][0] - a.hip[0], a[key][1] - a.hip[1]), r1 = Math.hypot(b[key][0] - b.hip[0], b[key][1] - b.hip[1]);
+      const g0 = Math.atan2(a[key][1] - a.hip[1], a[key][0] - a.hip[0]);
+      let g1 = Math.atan2(b[key][1] - b.hip[1], b[key][0] - b.hip[0]);
+      if (g1 - g0 > Math.PI) g1 -= 2 * Math.PI; else if (g0 - g1 > Math.PI) g1 += 2 * Math.PI;
+      const r = r0 + (r1 - r0) * t, g = g0 + (g1 - g0) * t;
+      out[key] = [out.hip[0] + Math.cos(g) * r, out.hip[1] + Math.sin(g) * r];
     }
     return out;
   }
@@ -212,5 +232,5 @@
   /* pose(base, changes): a key pose is the base stance with only the moved parts named. */
   const pose = (base, changes) => Object.assign({}, base, changes || {});
 
-  root.ExerciseMotion = { html: html, define: (key, move) => { MOVES[key] = move; }, alias: (key, target) => { ALIAS[key] = target; }, has: key => !!(MOVES[key] || (ALIAS[key] && MOVES[ALIAS[key]])), keys: () => Object.keys(MOVES), frame: (key, t) => { const move = resolve(key); return move ? staticMarkup(move) + frameMarkup(move, t) : ""; }, move: resolve, pose: pose, STAND: STAND, FRONT: FRONT, GROUND: GROUND, wake: wake };
+  root.ExerciseMotion = { solve: solve, poseAt: poseAt, LEN: LEN, html: html, define: (key, move) => { MOVES[key] = move; }, alias: (key, target) => { ALIAS[key] = target; }, has: key => !!(MOVES[key] || (ALIAS[key] && MOVES[ALIAS[key]])), keys: () => Object.keys(MOVES), frame: (key, t) => { const move = resolve(key); return move ? staticMarkup(move) + frameMarkup(move, t) : ""; }, move: resolve, pose: pose, STAND: STAND, FRONT: FRONT, GROUND: GROUND, wake: wake };
 })(typeof window !== "undefined" ? window : globalThis);

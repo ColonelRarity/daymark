@@ -242,3 +242,89 @@ test("old v1 start choices are understood", () => {
   assert.equal(answers.move.days, 2);
   assert.deepEqual(plain(answers.move.like), ["walk"]);
 });
+
+test("reason tags describe the workout itself, and dance is never called a walk", () => {
+  const dance = TRAINING_PLANS.find(p => p.id === "home-dance");
+  assert.equal(PlanEngine.programKind(dance), "cardio");
+  assert.equal(PlanEngine.programFocus(dance), "танці під музику");
+  for (const sex of ["female", "male"]) {
+    const answers = { v: 2, goal: { id: "lose" }, body: { sex, age: 35, height: 175, weight: 85 }, food: {}, move: { wants: "yes", like: ["home", "cardio", "walk"], gear: [], days: 4, minutes: 30 }, health: {} };
+    const plan = PlanEngine.build(answers, { startIso: START });
+    for (const s of plan.move.sessions) {
+      const program = TRAINING_PLANS.find(p => p.id === s.id);
+      assert.equal(s.reasons[0], PlanEngine.programFocus(program));
+      if (s.reasons.includes("прогулянки — твій формат")) assert.equal(program.place, "outdoor", s.name);
+    }
+  }
+});
+
+test("men get the classic base and no dance sessions", () => {
+  for (const like of [["home", "cardio"], ["home", "strength"], ["home"], []]) {
+    const answers = { v: 2, goal: { id: "lose" }, body: { sex: "male", age: 35, height: 180, weight: 92 }, food: {}, move: { wants: "yes", like, gear: [], days: 4, minutes: 30 }, health: {} };
+    const plan = PlanEngine.build(answers, { startIso: START });
+    for (const s of plan.move.sessions) assert.ok(!/dance/.test(TRAINING_PLANS.find(p => p.id === s.id).items.map(i => i[0]).join(" ")), s.name);
+    const alternatives = PlanEngine.moveAlternatives(answers, plan.move.sessions, plan.move.sessions[0].weekday);
+    for (const group of alternatives) for (const option of group.options) assert.ok(!/Танці|танці/.test(option.name + option.focus), option.name);
+  }
+  const strength = PlanEngine.build({ v: 2, goal: { id: "lose" }, body: { sex: "male", age: 35, height: 180, weight: 92 }, food: {}, move: { wants: "yes", like: ["home", "strength"], gear: [], days: 3, minutes: 30 }, health: {} }, { startIso: START });
+  assert.ok(strength.move.sessions.some(s => /pushup/.test(TRAINING_PLANS.find(p => p.id === s.id).items.map(i => i[0]).join(" "))), "push-ups in a man's strength week");
+});
+
+test("a session swapped by hand stays, and the other days do not move", () => {
+  const answers = { v: 2, goal: { id: "lose" }, body: { sex: "female", age: 30, height: 165, weight: 70 }, food: {}, move: { wants: "yes", like: ["home", "cardio"], gear: [], days: 3, minutes: 30 }, health: {} };
+  const before = PlanEngine.build(answers, { startIso: START });
+  const day = before.move.sessions[1];
+  const groups = PlanEngine.moveAlternatives(answers, before.move.sessions, day.weekday);
+  const choice = groups.find(g => g.kind === "strength").options[0];
+  assert.ok(!before.move.sessions.some(s => s.id === choice.id));
+  const after = PlanEngine.build(Object.assign({}, answers, { move: Object.assign({}, answers.move, { picks: { [day.weekday]: choice.id } }) }), { startIso: START });
+  const swapped = after.move.sessions.find(s => s.weekday === day.weekday);
+  assert.equal(swapped.id, choice.id);
+  assert.equal(swapped.picked, true);
+  for (const s of before.move.sessions) if (s.weekday !== day.weekday) assert.equal(after.move.sessions.find(x => x.weekday === s.weekday).id, s.id);
+  assert.equal(PlanEngine.check(after).join("; "), "");
+});
+
+/* ---------- nine fitness levels ---------- */
+const tierOf = id => { const p = TRAINING_PLANS.find(x => x.id === id); return Math.max(...p.baseItems.map(i => env.TRAINING_EXERCISES[i[0]].tier || 2), p.tier || 1); };
+const levelAnswers = (level, move = {}, body = {}) => ({ v: 2, goal: { id: "form" }, body: Object.assign({ sex: "male", age: 30, height: 180, weight: 80 }, body), food: {}, move: Object.assign({ wants: "yes", like: ["home", "strength"], gear: [], days: 3, minutes: 30, level }, move), health: {} });
+
+test("every exercise has a level, and no plan goes above the person's level", () => {
+  for (const [id, exercise] of Object.entries(env.TRAINING_EXERCISES)) assert.ok(exercise.tier >= 1 && exercise.tier <= 9, id + " has no level");
+  for (const setup of [{ like: ["home", "strength"], gear: [] }, { like: ["gym", "strength"], gear: ["machine"] }, { like: ["home", "cardio"], gear: [] }, { like: ["home", "strength"], gear: ["dumbbell"] }]) {
+    for (let level = 1; level <= 9; level++) {
+      const plan = PlanEngine.build(levelAnswers(level, setup), { startIso: START });
+      assert.equal(plan.move.sessions.length, 3, "level " + level + " gets a full week: " + JSON.stringify(setup));
+      for (const s of plan.move.sessions) assert.ok(tierOf(s.id) <= level, "level " + level + " got " + s.id + " (" + tierOf(s.id) + ")");
+    }
+  }
+});
+
+test("a newcomer starts with the simplest movements, an athlete gets the hard ones", () => {
+  const ids = level => PlanEngine.build(levelAnswers(level), { startIso: START }).move.sessions.map(s => TRAINING_PLANS.find(p => p.id === s.id).baseItems.map(i => i[0]).join(" ")).join(" ");
+  assert.ok(!/pushup|burpee|lunge|pullup|jack/.test(ids(1)), "newcomer: " + ids(1));
+  assert.ok(/kneepush|inclinepush|airsquat|plank/.test(ids(2)) || !/pushup\b/.test(ids(2)), "old base: " + ids(2));
+  assert.ok(/\bpushup\b/.test(ids(4)), "active at home: " + ids(4));
+  assert.ok(/pistol|clappush|handstand/.test(ids(9)), "olympic level: " + ids(9));
+  const hardest = level => Math.max(...PlanEngine.build(levelAnswers(level, { like: ["gym", "strength"], gear: ["machine"], minutes: 60 }), { startIso: START }).move.sessions.map(s => tierOf(s.id)));
+  assert.ok(hardest(1) <= 1 && hardest(5) >= 5 && hardest(7) >= 6 && hardest(9) >= 8, "gym weeks grow with the level: " + [1, 5, 7, 9].map(hardest));
+  let previous = 0;
+  for (let level = 1; level <= 9; level++) { const now = hardest(level); assert.ok(now >= previous, "a higher level never gets an easier gym week"); previous = now; }
+});
+
+test("the same programme asks more sets of a stronger person", () => {
+  const program = TRAINING_PLANS.find(p => p.id === "home-base-30");
+  const setsAt = level => { env.context.state.startChoices = levelAnswers(level); const sets = program.items.map(i => Number((/^(\d+)\s*×/.exec(i[1]) || [0, 0])[1])).reduce((a, b) => a + b, 0); env.context.state.startChoices = null; return sets; };
+  assert.ok(setsAt(5) > setsAt(3) && setsAt(8) > setsAt(5), [3, 5, 8].map(setsAt).join(" / "));
+  assert.equal(program.items.find(i => i[0] === "warmup")[1], "5 хв");
+});
+
+test("history from the questionnaire is used: easy week, weight, age and old answers", () => {
+  assert.equal(PlanEngine.moveLevel(levelAnswers(6, { intensity: "easy" })), 5);
+  assert.equal(PlanEngine.moveLevel({ v: 2, move: { gymExperience: "regular" } }), 5);
+  assert.equal(PlanEngine.moveLevel({ v: 2, move: { gymExperience: "none", intensity: "easy" } }), 1);
+  for (const body of [{ age: 68 }, { weight: 125, height: 175 }]) {
+    const plan = PlanEngine.build(levelAnswers(6, { like: ["home", "cardio", "strength"] }, body), { startIso: START });
+    for (const s of plan.move.sessions) assert.ok(!/jump|burpee|jack|highknees|clappush|runwalk|mountain/.test(TRAINING_PLANS.find(p => p.id === s.id).baseItems.map(i => i[0]).join(" ")), JSON.stringify(body) + ": " + s.id);
+  }
+});
